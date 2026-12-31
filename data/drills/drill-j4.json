@@ -1,0 +1,26 @@
+{
+  "id": "drill-j4",
+  "day": 4,
+  "skill": "pe",
+  "title": "PE — Briques & connecteurs : Mobilité urbaine",
+  "durationMinutes": 25,
+  "prompt": "Votre mairie envisage d'interdire la circulation automobile dans le centre-ville le week-end. Rédigez un paragraphe d'introduction et un paragraphe d'argumentation nuancée (120 à 160 mots) en utilisant au moins 4 connecteurs logiques variés.",
+  "minWords": 120,
+  "targetConnectors": [
+    "toutefois",
+    "cependant",
+    "en revanche",
+    "bien que",
+    "par conséquent",
+    "en effet",
+    "d'une part",
+    "d'autre part",
+    "malgré"
+  ],
+  "tips": [
+    "Posez clairement le contexte + la problématique dans l'introduction.",
+    "Nuancez votre propos : reconnaissez un avantage avant d'apporter une limite.",
+    "Vérifiez les accords et la ponctuation."
+  ],
+  "modelSample": "Face à l'augmentation du trafic et de la pollution atmosphérique, la municipalité souhaite rendre le centre-ville exclusivement piéton les samedis et dimanches. Certes, cette initiative présente des atouts indéniables pour la qualité de l'air et la sécurité des familles. Toutefois, elle suscite de vives inquiétudes chez les commerçants et les habitants des zones périphériques. En effet, sans un renforcement préalable des transports en commun et des parkings relais gratuits, l'accès au cœur de ville risque de devenir dissuasif. Par conséquent, une mise en œuvre progressive, accompagnée de navettes régulières, semble préférable à une interdiction brutale."
+}

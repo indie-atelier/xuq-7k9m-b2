@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="theme-color" content="#1d4ed8">
+  <title>Delphie — Entraînement DELF B2</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">D</span>
+        <div>
+          <h1>Delphie</h1>
+          <p class="subtitle" id="test-title">Parcours DELF B2 — 30 jours</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="pill" id="topbar-storage-pill" title="État de la sauvegarde">Local</span>
+      </div>
+    </div>
+    <nav class="nav-tabs" aria-label="Navigation Delphie">
+      <button class="tab active" data-tab="home" type="button">Parcours 30j</button>
+      <button class="tab" data-tab="drill" type="button">Atelier</button>
+      <button class="tab" data-tab="errors" type="button">Erreurs <span class="badge" id="badge-errors">0</span></button>
+      <button class="tab" data-tab="bilan" type="button">Bilan <span class="badge" id="badge-total">—/100</span></button>
+      <button class="tab" data-tab="options" type="button">Options</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="panel-home" class="panel active"></section>
+    <section id="panel-drill" class="panel"></section>
+    <section id="panel-errors" class="panel"></section>
+    <section id="panel-bilan" class="panel"></section>
+    <section id="panel-options" class="panel"></section>
+  </main>
+
+  <script src="storage.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "id": "drill-j2",
+  "day": 2,
+  "skill": "co",
+  "title": "CO ciblée — Le droit à la déconnexion",
+  "durationMinutes": 20,
+  "maxListens": 2,
+  "audioFile": "",
+  "segments": [
+    {
+      "speaker": "F",
+      "text": "Bienvenue dans notre chronique Travail & Société. Ce matin, nous nous demandons si le droit à la déconnexion est réellement appliqué dans les entreprises françaises. Pour y répondre, nous recevons Julien Moreau, consultant en organisation du travail."
+    },
+    {
+      "speaker": "M",
+      "text": "Bonjour. Sur le papier, la loi existe depuis plusieurs années et oblige les entreprises de plus de cinquante salariés à négocier des chartes. Pourtant, dans la pratique, près d'un cadre sur deux déclare encore consulter ses messages professionnels le soir ou le week-end."
+    },
+    {
+      "speaker": "F",
+      "text": "Comment expliquer ce décalage entre la règle et la réalité ?"
+    },
+    {
+      "speaker": "M",
+      "text": "Il ne s'agit pas seulement d'une pression explicite de la hiérarchie. Souvent, la surcharge de travail pousse les salariés à anticiper la journée du lendemain par crainte d'être débordés. De plus, sans exemplaireté des managers, une charte reste purement symbolique."
+    },
+    {
+      "speaker": "F",
+      "text": "Certaines entreprises ont-elles trouvé des solutions efficaces ?"
+    },
+    {
+      "speaker": "M",
+      "text": "Oui, celles qui coupent techniquement l'envoi différé des courriels après dix-neuf heures ou qui réorganisent les réunions en journée obtiennent de bien meilleurs résultats que celles qui se contentent d'un simple rappel par affiche."
+    }
+  ],
+  "questions": [
+    {
+      "id": "j2-co-1",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Que constate Julien Moreau concernant l'application du droit à la déconnexion ?",
+      "options": [
+        "Il est désormais respecté par la quasi-totalité des cadres.",
+        "Près de la moitié des cadres consultent encore leurs messages hors horaires.",
+        "La loi n'oblige aucune entreprise à rédiger de charte."
+      ],
+      "answer": 1,
+      "explanation": "Il précise que près d'un cadre sur deux consulte encore ses messages le soir ou le week-end."
+    },
+    {
+      "id": "j2-co-2",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Pourquoi les salariés restent-ils connectés selon le consultant ?",
+      "options": [
+        "Uniquement parce que leurs supérieurs l'exigent par écrit.",
+        "Pour éviter d'être débordés le lendemain et par manque d'exemplarité des managers.",
+        "Parce qu'ils reçoivent une prime pour travailler le week-end."
+      ],
+      "answer": 1,
+      "explanation": "Il cite la crainte d'être débordé face à la surcharge et l'absence d'exemplarité des managers."
+    },
+    {
+      "id": "j2-co-3",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle mesure juge-t-il la plus efficace ?",
+      "options": [
+        "Coller des affiches de sensibilisation dans les couloirs.",
+        "Interdire totalement le télétravail.",
+        "Mettre en place des outils techniques (envoi différé) et réorganiser les réunions."
+      ],
+      "answer": 2,
+      "explanation": "Il oppose les mesures techniques et organisationnelles aux simples rappels par affiche."
+    }
+  ]
+}

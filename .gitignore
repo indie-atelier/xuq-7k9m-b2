@@ -1,0 +1,7 @@
+.env
+tts_key.txt
+*.key
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

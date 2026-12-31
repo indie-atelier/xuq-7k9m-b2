@@ -1,0 +1,45 @@
+{
+  "id": "drill-j3",
+  "day": 3,
+  "skill": "ce",
+  "title": "CE & Justification — Les écrans à l'école : outil ou distraction ?",
+  "durationMinutes": 25,
+  "paragraphs": [
+    "Depuis une décennie, de nombreux établissements scolaires ont investi massivement dans les tablettes numériques et les tableaux interactifs, présentés comme les symboles d'une pédagogie moderne. Pourtant, plusieurs études récentes invitent à nuancer cet enthousiasme. En Suède, pays pionnier de la numérisation scolaire, les autorités ont récemment décidé de réintroduire davantage de manuels papier dès le primaire, constatant un recul de la compréhension de lecture longue chez les élèves.",
+    "Faut-il pour autant bannir tout outil numérique de la classe ? Ce serait une erreur symétrique, estiment les chercheurs en sciences de l'éducation. Le numérique devient précieux lorsqu'il permet d'individualiser le rythme d'apprentissage, d'aider les élèves à besoins particuliers ou de simuler des expériences scientifiques complexes. En revanche, lorsqu'il remplace la prise de notes manuscrite — qui favorise la mémorisation — ou qu'il multiplie les notifications, il fragmente l'attention.",
+    "L'enjeu véritable n'est donc pas de choisir entre le « tout numérique » et le « zéro écran », mais de former les enseignants à un usage raisonné, au service d'objectifs pédagogiques précis."
+  ],
+  "questions": [
+    {
+      "id": "j3-ce-1",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle est la thèse principale défendue dans ce texte ?",
+      "options": [
+        "Il faut supprimer tous les écrans des écoles dès le primaire.",
+        "Le numérique est utile s'il est encadré et adapté à des objectifs pédagogiques précis.",
+        "Les manuels papier sont totalement dépassés face aux tablettes."
+      ],
+      "answer": 1,
+      "explanation": "Le dernier paragraphe résume qu'il faut éviter les deux extrêmes et privilégier un usage raisonné."
+    },
+    {
+      "id": "j3-ce-2",
+      "type": "tf",
+      "points": 2,
+      "prompt": "En Suède, l'expérience du tout numérique a entraîné un retour partiel aux livres papier.",
+      "answer": true,
+      "justificationModel": "« les autorités ont récemment décidé de réintroduire davantage de manuels papier dès le primaire »",
+      "explanation": "C'est explicitement mentionné à la fin du premier paragraphe suite au recul de la lecture longue."
+    },
+    {
+      "id": "j3-ce-3",
+      "type": "tf",
+      "points": 2,
+      "prompt": "Selon les chercheurs, la prise de notes sur tablette améliore mieux la mémoire que l'écriture à la main.",
+      "answer": false,
+      "justificationModel": "« la prise de notes manuscrite — qui favorise la mémorisation »",
+      "explanation": "Le texte affirme l'inverse : c'est la prise de notes manuscrite qui favorise la mémorisation."
+    }
+  ]
+}

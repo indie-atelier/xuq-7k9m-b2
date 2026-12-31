@@ -1,0 +1,19 @@
+{
+  "id": "drill-j5",
+  "day": 5,
+  "skill": "po",
+  "title": "PO — Monologue structuré : Consommation responsable",
+  "durationMinutes": 20,
+  "prompt": "Sujet : « Faut-il taxer davantage les produits importés de loin pour encourager la consommation locale ? » Préparez un plan en 10 minutes puis présentez votre exposé à voix haute pendant 3 minutes.",
+  "tips": [
+    "Problématique : comment concilier transition écologique et pouvoir d'achat ?",
+    "Argument 1 (Pour) : réduire l'empreinte carbone et soutenir les producteurs locaux.",
+    "Argument 2 (Limite) : risque de hausse des prix pour les ménages modestes.",
+    "Préparez votre réponse à la relance : « Mais tout le monde peut-il payer plus cher ? »"
+  ],
+  "relances": [
+    "Ne pensez-vous pas qu'une taxe pénaliserait surtout les ménages modestes ?",
+    "Tous les produits du quotidien peuvent-ils vraiment être fabriqués localement ?",
+    "L'information du consommateur (étiquetage) ne suffirait-elle pas ?"
+  ]
+}

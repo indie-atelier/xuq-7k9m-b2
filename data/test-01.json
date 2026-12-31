@@ -1,0 +1,358 @@
+{
+  "id": "test-01",
+  "title": "Test blanc DELF B2 — N° 1",
+  "level": "B2",
+  "sections": {
+    "co": {
+      "title": "Compréhension de l'oral",
+      "durationMinutes": 30,
+      "maxPoints": 25,
+      "documents": [
+        {
+          "id": "co-long",
+          "title": "Document 1 (long) — Le télétravail à la campagne : miracle ou mirage ?",
+          "type": "long",
+          "maxListens": 2,
+          "points": 18,
+          "audioFile": "",
+          "segments": [
+            {
+              "speaker": "F",
+              "text": "Bonjour à tous et bienvenue dans notre émission Société en mouvement. Aujourd'hui, nous nous intéressons à un phénomène qui a pris de l'ampleur ces dernières années : l'installation de télétravailleurs urbains dans les zones rurales. Pour en parler, nous recevons Marc Delacroix, sociologue et spécialiste de l'aménagement du territoire. Bonjour Marc."
+            },
+            {
+              "speaker": "M",
+              "text": "Bonjour Claire, ravi d'être avec vous."
+            },
+            {
+              "speaker": "F",
+              "text": "Depuis la généralisation du travail à distance, on a beaucoup parlé d'un exode urbain vers les campagnes. Est-ce que ce mouvement est aussi massif qu'on le dit ?"
+            },
+            {
+              "speaker": "M",
+              "text": "Il faut d'abord nuancer les chiffres. On n'assiste pas à un bouleversement démographique brutal, mais plutôt à une accélération de tendances déjà existantes. Ce qui a changé, c'est le profil des nouveaux arrivants : auparavant, il s'agissait surtout de retraités. Aujourd'hui, ce sont davantage des actifs de trente à quarante-cinq ans, souvent en couple avec de jeunes enfants, qui cherchent un cadre de vie plus vert et un logement plus grand."
+            },
+            {
+              "speaker": "F",
+              "text": "Pour les communes rurales, cette arrivée est-elle uniquement une bonne nouvelle ?"
+            },
+            {
+              "speaker": "M",
+              "text": "À première vue, oui : cela permet parfois de maintenir une classe d'école ouverte ou de redynamiser les commerces de proximité. Toutefois, des tensions apparaissent rapidement. Dans certains territoires très attractifs, comme le littoral ou les zones proches des gares TGV, les prix de l'immobilier ont flambé, rendant l'accès au logement difficile pour les habitants locaux aux revenus modestes."
+            },
+            {
+              "speaker": "F",
+              "text": "Et du côté des télétravailleurs eux-mêmes, tout est-il aussi rose qu'ils l'imaginaient ?"
+            },
+            {
+              "speaker": "M",
+              "text": "Pas toujours. Beaucoup sous-estiment deux réalités. Premièrement, la dépendance à la voiture : sans transports en commun fréquents, le moindre déplacement devient contraignant. Deuxièmement, l'isolement professionnel. Travailler seul chez soi à des centaines de kilomètres de son équipe peut peser sur le moral et freiner l'évolution de carrière. C'est pourquoi les tiers-lieux, ces espaces de coworking ruraux, connaissent un véritable essor."
+            },
+            {
+              "speaker": "F",
+              "text": "En somme, le télétravail peut revitaliser certains territoires, mais à condition d'anticiper les besoins en infrastructures. Merci beaucoup Marc Delacroix."
+            }
+          ],
+          "questions": [
+            {
+              "id": "co-1-1",
+              "type": "qcm",
+              "points": 2,
+              "prompt": "Selon Marc Delacroix, quelle est la principale évolution concernant les personnes qui s'installent à la campagne ?",
+              "options": [
+                "Leur nombre total a été multiplié par dix en deux ans.",
+                "Il s'agit désormais davantage de jeunes actifs avec enfants que de retraités.",
+                "Ce sont principalement des étudiants à la recherche de loyers bas."
+              ],
+              "answer": 1,
+              "explanation": "Marc Delacroix précise qu'auparavant il s'agissait surtout de retraités, alors qu'aujourd'hui ce sont davantage des actifs de 30 à 45 ans avec de jeunes enfants."
+            },
+            {
+              "id": "co-1-2",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quel effet positif l'arrivée des télétravailleurs peut-elle avoir sur les communes rurales ?",
+              "options": [
+                "La création immédiate de nouvelles lignes ferroviaires.",
+                "La baisse générale des impôts locaux.",
+                "Le maintien des écoles et le soutien aux commerces locaux."
+              ],
+              "answer": 2,
+              "explanation": "Il indique que cela permet parfois de maintenir une classe d'école ouverte ou de redynamiser les commerces de proximité."
+            },
+            {
+              "id": "co-1-3",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quel problème majeur provoque cet afflux dans certaines zones très recherchées ?",
+              "options": [
+                "Une hausse des prix immobiliers qui pénalise les habitants locaux.",
+                "Une saturation complète des réseaux de téléphonie mobile.",
+                "Un départ massif des médecins vers les grandes villes."
+              ],
+              "answer": 0,
+              "explanation": "Les prix de l'immobilier ont flambé, rendant l'accès au logement difficile pour les habitants locaux aux revenus modestes."
+            },
+            {
+              "id": "co-1-4",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quelle contrainte du quotidien est souvent sous-estimée par les nouveaux arrivants ?",
+              "options": [
+                "Le coût élevé des abonnements Internet.",
+                "La nécessité d'utiliser la voiture pour presque tous les trajets.",
+                "La fermeture des mairies pendant l'été."
+              ],
+              "answer": 1,
+              "explanation": "Il mentionne la dépendance à la voiture en l'absence de transports en commun fréquents."
+            },
+            {
+              "id": "co-1-5",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quel risque professionnel le sociologue associe-t-il au télétravail permanent à distance ?",
+              "options": [
+                "Une baisse automatique du salaire.",
+                "L'isolement et un frein possible à l'évolution de carrière.",
+                "L'obligation de changer de secteur d'activité."
+              ],
+              "answer": 1,
+              "explanation": "Travailler seul loin de son équipe peut peser sur le moral et freiner l'évolution de carrière."
+            },
+            {
+              "id": "co-1-6",
+              "type": "qcm",
+              "points": 4,
+              "prompt": "Pourquoi les tiers-lieux ruraux se développent-ils selon l'invité ?",
+              "options": [
+                "Parce qu'ils offrent un espace de travail partagé qui rompt l'isolement.",
+                "Parce qu'ils sont entièrement gratuits pour les habitants.",
+                "Parce que les employeurs interdisent le travail depuis le domicile."
+              ],
+              "answer": 0,
+              "explanation": "Les tiers-lieux (espaces de coworking ruraux) répondent directement au problème de l'isolement professionnel."
+            }
+          ]
+        },
+        {
+          "id": "co-court",
+          "title": "Document 2 (court) — Le retour de la consigne en verre en supermarché",
+          "type": "court",
+          "maxListens": 1,
+          "points": 7,
+          "audioFile": "",
+          "segments": [
+            {
+              "speaker": "F",
+              "text": "Flash conso. Depuis trois mois, une quarantaine de supermarchés de l'ouest de la France testent un système de consigne pour les bocaux et bouteilles en verre. Le principe est simple : le client paie vingt centimes de plus à l'achat, puis récupère cette somme sous forme de bon d'achat lorsqu'il rapporte l'emballage vide dans une borne installée à l'entrée du magasin. Selon les premiers bilans, près de soixante pour cent des contenants sont rapportés, un résultat jugé très encourageant. Toutefois, les associations de consommateurs rappellent que le lavage et le transport des bouteilles nécessitent une logistique rigoureuse pour que le bilan écologique reste réellement positif."
+            }
+          ],
+          "questions": [
+            {
+              "id": "co-2-1",
+              "type": "qcm",
+              "points": 2,
+              "prompt": "Comment le client récupère-t-il les vingt centimes de consigne ?",
+              "options": [
+                "En espèces à la caisse centrale.",
+                "Sous forme de bon d'achat via une borne en magasin.",
+                "Par virement bancaire mensuel."
+              ],
+              "answer": 1,
+              "explanation": "Le texte précise qu'il récupère cette somme sous forme de bon d'achat dans une borne à l'entrée du magasin."
+            },
+            {
+              "id": "co-2-2",
+              "type": "qcm",
+              "points": 2,
+              "prompt": "Quel est le taux de retour observé après trois mois d'expérimentation ?",
+              "options": [
+                "Environ 20 %.",
+                "Près de 60 %.",
+                "Plus de 90 %."
+              ],
+              "answer": 1,
+              "explanation": "Près de soixante pour cent des contenants sont rapportés."
+            },
+            {
+              "id": "co-2-3",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quelle réserve émettent les associations de consommateurs ?",
+              "options": [
+                "Le prix des produits risque d'augmenter durablement.",
+                "Les bornes sont trop compliquées pour les personnes âgées.",
+                "Le transport et le lavage doivent être bien organisés pour garantir un vrai gain écologique."
+              ],
+              "answer": 2,
+              "explanation": "Elles rappellent que le lavage et le transport exigent une logistique rigoureuse pour que le bilan écologique reste positif."
+            }
+          ]
+        }
+      ]
+    },
+    "ce": {
+      "title": "Compréhension des écrits",
+      "durationMinutes": 60,
+      "maxPoints": 25,
+      "documents": [
+        {
+          "id": "ce-1",
+          "title": "Texte 1 (informatif) — Villes éponges : comment l'urbanisme s'adapte aux pluies extrêmes",
+          "points": 13,
+          "paragraphs": [
+            "Face à la multiplication des épisodes de pluies intenses, de nombreuses métropoles repensent en profondeur leur manière de gérer l'eau. Pendant des décennies, l'urbanisme moderne a privilégié l'imperméabilisation des sols : asphalte, béton et réseaux souterrains chargés d'évacuer l'eau le plus vite possible vers les rivières. Or, lorsque les précipitations dépassent la capacité de ces canalisations, les inondations deviennent inévitables.",
+            "Inspiré par des projets menés en Asie et en Europe du Nord, le concept de « ville éponge » propose une approche inverse : retenir l'eau là où elle tombe. Concrètement, il s'agit de remplacer une partie du bitume par des revêtements perméables, de créer des parcs capables d'absorber les crues temporaires et de multiplier les toitures végétalisées. Ces aménagements ralentissent le ruissellement et permettent à l'eau de s'infiltrer naturellement dans les nappes phréatiques.",
+            "À Lyon comme à Nantes, plusieurs quartiers pilotes ont déjà adopté ces techniques, notamment dans les cours d'école transformées en îlots de fraîcheur. Outre la prévention des inondations, cette végétalisation contribue à réduire les îlots de chaleur lors des canicules estivales. Les urbanistes soulignent toutefois que la transition coûte cher et exige une coordination étroite entre les services de voirie, les paysagistes et les habitants, qui doivent parfois accepter des espaces publics temporairement humides après un orage."
+          ],
+          "questions": [
+            {
+              "id": "ce-1-1",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quelle était la logique de l'urbanisme traditionnel face aux eaux de pluie ?",
+              "options": [
+                "Stocker l'eau dans des parcs urbains.",
+                "Évacuer l'eau rapidement grâce à des sols imperméables et des canalisations.",
+                "Laisser les rivières déborder naturellement en centre-ville."
+              ],
+              "answer": 1,
+              "explanation": "Le premier paragraphe explique que l'urbanisme moderne privilégiait l'imperméabilisation et l'évacuation rapide vers les rivières."
+            },
+            {
+              "id": "ce-1-2",
+              "type": "tf_justify",
+              "points": 4,
+              "prompt": "La « ville éponge » cherche avant tout à accélérer l'écoulement de l'eau vers les égouts.",
+              "answer": false,
+              "justificationModel": "« retenir l'eau là où elle tombe » / « Ces aménagements ralentissent le ruissellement et permettent à l'eau de s'infiltrer naturellement ».",
+              "explanation": "C'est faux : le concept vise au contraire à retenir l'eau sur place et à ralentir le ruissellement."
+            },
+            {
+              "id": "ce-1-3",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quel avantage secondaire apportent ces aménagements ?",
+              "options": [
+                "Ils réduisent la chaleur urbaine pendant l'été.",
+                "Ils suppriment le besoin d'entretien des espaces verts.",
+                "Ils permettent d'élargir les voies de circulation automobile."
+              ],
+              "answer": 0,
+              "explanation": "Le texte précise que cette végétalisation contribue à réduire les îlots de chaleur lors des canicules estivales."
+            },
+            {
+              "id": "ce-1-4",
+              "type": "tf_justify",
+              "points": 3,
+              "prompt": "La mise en place de la ville éponge ne rencontre aucun obstacle financier ou organisationnel.",
+              "answer": false,
+              "justificationModel": "« la transition coûte cher et exige une coordination étroite entre les services de voirie, les paysagistes et les habitants ».",
+              "explanation": "C'est faux : le texte mentionne un coût élevé et la nécessité d'une coordination complexe ainsi que d'une acceptation par les habitants."
+            }
+          ]
+        },
+        {
+          "id": "ce-2",
+          "title": "Texte 2 (argumentatif) — Faut-il interdire les smartphones dans les lycées ?",
+          "points": 12,
+          "paragraphs": [
+            "Déjà interdits dans les écoles et les collèges, les téléphones portables doivent-ils également être bannis des lycées ? La question divise profondément la communauté éducative. Les partisans d'une interdiction stricte mettent en avant la nécessité de préserver la concentration des élèves. Selon eux, les notifications constantes fragmentent l'attention, même lorsque l'appareil reste dans le sac, et favorisent le cyberharcèlement jusque dans la cour de récréation.",
+            "En revanche, de nombreux enseignants et proviseurs jugent cette mesure irréaliste, voire contre-productive. À l'âge du lycée, expliquent-ils, les jeunes sont presque majeurs et doivent apprendre à réguler eux-mêmes leur usage du numérique plutôt que de subir une interdiction générale difficile à faire respecter. Par ailleurs, certains professeurs intègrent volontiers le smartphone dans leurs séances pour réaliser des sondages en direct, enregistrer des exposés ou consulter des ressources documentaires.",
+            "Il n'en demeure pas moins que l'absence de règles claires crée des tensions quotidiennes dans les établissements. Plutôt qu'un interdit absolu, plusieurs chercheurs recommandent d'instaurer des chartes négociées avec les élèves, associant des temps sans écran garantis et une véritable éducation aux mécanismes de captation de l'attention."
+          ],
+          "questions": [
+            {
+              "id": "ce-2-1",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quel argument avancent les défenseurs de l'interdiction au lycée ?",
+              "options": [
+                "Les smartphones coûtent trop cher aux familles.",
+                "Ils nuisent à la concentration et peuvent alimenter le harcèlement en ligne.",
+                "Ils empêchent les lycées d'acheter des ordinateurs."
+              ],
+              "answer": 1,
+              "explanation": "Ils soulignent la fragmentation de l'attention et le cyberharcèlement."
+            },
+            {
+              "id": "ce-2-2",
+              "type": "tf_justify",
+              "points": 3,
+              "prompt": "Tous les enseignants souhaitent exclure complètement le téléphone des activités pédagogiques.",
+              "answer": false,
+              "justificationModel": "« certains professeurs intègrent volontiers le smartphone dans leurs séances pour réaliser des sondages en direct, enregistrer des exposés... »",
+              "explanation": "C'est faux : plusieurs professeurs l'utilisent comme outil pédagogique."
+            },
+            {
+              "id": "ce-2-3",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Pourquoi certains proviseurs doutent-ils de l'efficacité d'une interdiction totale ?",
+              "options": [
+                "Parce que la loi interdit de confisquer un objet personnel.",
+                "Parce qu'elle est difficile à appliquer et n'apprend pas l'autorégulation.",
+                "Parce que les parents s'y opposent systématiquement."
+              ],
+              "answer": 1,
+              "explanation": "Ils estiment que les lycéens doivent apprendre à réguler leur usage et qu'une interdiction générale est difficile à faire respecter."
+            },
+            {
+              "id": "ce-2-4",
+              "type": "qcm",
+              "points": 3,
+              "prompt": "Quelle solution intermédiaire est suggérée en conclusion ?",
+              "options": [
+                "Des chartes élaborées avec les élèves, combinant moments sans écran et éducation au numérique.",
+                "La suppression totale du Wi-Fi dans tous les établissements.",
+                "L'autorisation des téléphones uniquement pendant les cours de langues."
+              ],
+              "answer": 0,
+              "explanation": "Les chercheurs recommandent des chartes négociées avec les élèves, des temps sans écran et une éducation à la captation de l'attention."
+            }
+          ]
+        }
+      ]
+    },
+    "pe": {
+      "title": "Production écrite",
+      "durationMinutes": 60,
+      "maxPoints": 25,
+      "minWords": 250,
+      "prompt": "La mairie de votre ville envisage d'interdire entièrement la circulation automobile dans le centre-ville afin de créer une grande zone piétonne et cyclable. En tant qu'habitant(e), vous écrivez une lettre ouverte au maire pour donner votre avis argumenté sur ce projet. Vous présenterez les avantages attendus, mais aussi les inquiétudes ou conditions nécessaires à la réussite d'une telle mesure (accessibilité, commerces, transports en commun). (250 mots minimum)",
+      "tips": [
+        "Respectez la forme d'une lettre ouverte formelle (en-tête/destinataire, formule d'appel, formule de politesse).",
+        "Structurez votre texte : introduction (contexte + prise de position), 2 à 3 paragraphes argumentés avec exemples et connecteurs logiques, conclusion.",
+        "Vérifiez la longueur : au moins 250 mots (idéalement entre 260 et 320 mots)."
+      ],
+      "rubric": [
+        { "id": "pe-r1", "label": "Respect de la consigne et longueur (≥ 250 mots)", "max": 2 },
+        { "id": "pe-r2", "label": "Correction sociolinguistique (registre formel adapté)", "max": 2 },
+        { "id": "pe-r3", "label": "Capacité à présenter des faits et à argumenter", "max": 6 },
+        { "id": "pe-r4", "label": "Cohérence et cohésion (connecteurs, plan clair)", "max": 4 },
+        { "id": "pe-r5", "label": "Compétence lexicale (étendue et maîtrise du vocabulaire)", "max": 5 },
+        { "id": "pe-r6", "label": "Compétence grammaticale (structures complexes, temps, accords)", "max": 6 }
+      ]
+    },
+    "po": {
+      "title": "Production orale",
+      "prepMinutes": 30,
+      "examMinutes": 20,
+      "maxPoints": 25,
+      "topic": "L'intelligence artificielle à l'école : outil d'émancipation ou menace pour l'esprit critique ?",
+      "stimulus": "Depuis l'arrivée des assistants conversationnels capables de rédiger des dissertations ou de résoudre des exercices en quelques secondes, les établissements scolaires hésitent entre interdiction et intégration. Pour certains pédagogues, ces outils peuvent devenir des tuteurs personnalisés aidant chaque élève à progresser à son rythme. Pour d'autres, ils risquent d'encourager la paresse intellectuelle et de réduire l'effort de réflexion personnelle indispensable à tout apprentissage.",
+      "instructions": [
+        "Préparation (30 min) : dégagez le thème, la problématique et préparez un plan structuré (introduction, 2 parties nuancées, conclusion avec votre opinion personnelle).",
+        "Monologue suivi (5 à 7 min) : présentez votre exposé sans lire vos notes mot à mot.",
+        "Entretien / débat (10 à 13 min) : entraînez-vous à répondre à des objections possibles (ex. : inégalités d'accès, rôle irremplaçable de l'enseignant, évaluation à l'oral)."
+      ],
+      "rubric": [
+        { "id": "po-r1", "label": "Monologue suivi (problématique, plan, argumentation)", "max": 6 },
+        { "id": "po-r2", "label": "Interaction / débat (réactivité, défense d'un point de vue)", "max": 6 },
+        { "id": "po-r3", "label": "Lexique (précision, variété, reformulation)", "max": 5 },
+        { "id": "po-r4", "label": "Morphosyntaxe (phrases complexes, correction)", "max": 5 },
+        { "id": "po-r5", "label": "Maîtrise du système phonologique (fluidité, intonation)", "max": 3 }
+      ]
+    }
+  }
+}
