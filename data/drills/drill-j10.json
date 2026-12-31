@@ -2,13 +2,13 @@
   "id": "drill-j10",
   "day": 10,
   "skill": "pe",
-  "title": "PE — Courrier des lecteurs (250+ mots) : Ville sans voiture",
+  "title": "PE — Courrier des lecteurs (250+ mots) : Ouverture des commerces le dimanche",
   "durationMinutes": 35,
   "genre": "Courrier des lecteurs",
-  "sender": "Un(e) habitant(e) de la métropole",
+  "sender": "Un(e) habitant(e) de la ville",
   "recipient": "La rédaction du journal local",
   "register": "Courant à soutenu",
-  "prompt": "À la suite d'un article publié dans votre journal local sur le projet de « centre-ville sans voiture » d'ici trois ans, vous écrivez au courrier des lecteurs pour donner votre avis argumenté (250 mots minimum). Présentez les bénéfices attendus, les difficultés à anticiper et proposez des solutions concrètes.",
+  "prompt": "À la suite d'un article publié dans votre journal local sur le projet d'autoriser l'ouverture de tous les commerces le dimanche, vous écrivez au courrier des lecteurs pour donner votre avis argumenté (250 mots minimum). Présentez les avantages avancés, les risques pour la vie sociale et les salariés, puis proposez un compromis équilibré.",
   "minWords": 250,
   "targetConnectors": [
     "certes",
@@ -21,9 +21,9 @@
     "en somme"
   ],
   "tips": [
-    "Commencez par mentionner l'article lu dans le journal (« Suite à votre article du… »).",
-    "Structurez en 3 parties : contexte/thèse, avantages + limites nuancées, propositions concrètes.",
-    "Visez 260 à 290 mots pour sécuriser le seuil minimum de 250 mots."
+    "Commencez par mentionner l'article lu dans le journal (« Suite à votre article consacré à… »).",
+    "Structurez en 3 parties : contexte/thèse, avantages + limites nuancées, compromis concret.",
+    "Visez 260 à 300 mots pour sécuriser le seuil minimum de 250 mots."
   ],
-  "modelSample": "Madame, Monsieur, suite à votre article consacré au projet de centre-ville sans voiture, je souhaite partager mon point de vue de citoyen concerné au quotidien. Certes, réduire la place de l'automobile en cœur de ville représente une avancée majeure pour la santé publique, la baisse du bruit et la sécurité des piétons comme des cyclistes. Par ailleurs, des rues apaisées rendent souvent les quartiers commerçants plus agréables. Toutefois, cette transition ne peut réussir que si elle tient compte des réalités de la périphérie. En effet, bien que le réseau de tramway soit performant au centre, de nombreux salariés habitant les communes voisines n'ont aujourd'hui aucune alternative fiable tôt le matin ou tard le soir. En revanche, certains aménagements simples permettraient de lever ces freins : la création de parkings relais gratuits aux entrées de l'agglomération, l'augmentation de la fréquence des bus et des dérogations claires pour les artisans, les livreurs et les personnes à mobilité réduite. Par conséquent, j'appelle la municipalité à déployer ces infrastructures avant d'interdire la circulation. En somme, une ville plus respirable est un objectif que nous partageons tous, à condition que personne ne soit laissé au bord de la route."
+  "modelSample": "Madame, Monsieur, lecteur fidèle de votre quotidien, j'ai lu avec grand intérêt votre récent article consacré au projet de généraliser l'ouverture des commerces le dimanche dans notre agglomération. Ce débat, loin d'être purement économique, touche directement à notre conception de la vie collective et mérite une réflexion nuancée. Certes, les partisans de cette mesure avancent des arguments compréhensibles. Pour les actifs dont les semaines sont très chargées, pouvoir effectuer ses achats le dimanche offre une souplesse appréciable. Par ailleurs, dans les quartiers touristiques, cette ouverture peut soutenir l'activité de certaines enseignes et créer des emplois étudiants complémentaires. Toutefois, généraliser le travail dominical à l'ensemble des magasins présente des risques majeurs pour la cohésion sociale. En effet, le dimanche demeure l'un des rares temps partagés où familles et amis peuvent se retrouver au même moment, pratiquer un sport ou s'engager dans la vie associative. Bien que l'on mette souvent en avant le principe du volontariat, de nombreux employés en situation précaire se sentent en réalité contraints d'accepter ces horaires pour conserver leur poste ou compléter un salaire modeste. En revanche, les petits commerçants indépendants, qui n'ont pas les moyens de recruter du personnel supplémentaire, risquent de perdre encore des parts de marché face aux grandes surfaces. Par conséquent, plutôt qu'une ouverture généralisée, il serait plus juste de limiter les dérogations aux zones véritablement touristiques et à quelques dimanches clés dans l'année, tout en garantissant des majorations salariales strictes. En somme, le dynamisme commercial ne doit pas se construire au détriment du repos collectif et de l'équilibre des salariés."
 }

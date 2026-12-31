@@ -2,7 +2,7 @@
   "id": "drill-j3",
   "day": 3,
   "skill": "ce",
-  "title": "CE & Justification — Les écrans à l'école : outil ou distraction ?",
+  "title": "CE (Nouveau format QCM) — Les écrans à l'école : outil ou distraction ?",
   "durationMinutes": 25,
   "paragraphs": [
     "Depuis une décennie, de nombreux établissements scolaires ont investi massivement dans les tablettes numériques et les tableaux interactifs, présentés comme les symboles d'une pédagogie moderne. Pourtant, plusieurs études récentes invitent à nuancer cet enthousiasme. En Suède, pays pionnier de la numérisation scolaire, les autorités ont récemment décidé de réintroduire davantage de manuels papier dès le primaire, constatant un recul de la compréhension de lecture longue chez les élèves.",
@@ -25,21 +25,42 @@
     },
     {
       "id": "j3-ce-2",
-      "type": "tf",
+      "type": "qcm",
       "points": 2,
-      "prompt": "En Suède, l'expérience du tout numérique a entraîné un retour partiel aux livres papier.",
-      "answer": true,
-      "justificationModel": "« les autorités ont récemment décidé de réintroduire davantage de manuels papier dès le primaire »",
-      "explanation": "C'est explicitement mentionné à la fin du premier paragraphe suite au recul de la lecture longue."
+      "prompt": "Pourquoi la Suède a-t-elle décidé de revenir partiellement aux manuels papier ?",
+      "options": [
+        "Parce que les tablettes coûtaient trop cher à entretenir.",
+        "Parce qu'une baisse de la compréhension des textes longs a été observée.",
+        "Parce que les enseignants refusaient d'utiliser les tableaux interactifs."
+      ],
+      "answer": 1,
+      "explanation": "Les autorités suédoises ont constaté un recul de la compréhension de lecture longue chez les élèves."
     },
     {
       "id": "j3-ce-3",
-      "type": "tf",
+      "type": "qcm",
       "points": 2,
-      "prompt": "Selon les chercheurs, la prise de notes sur tablette améliore mieux la mémoire que l'écriture à la main.",
-      "answer": false,
-      "justificationModel": "« la prise de notes manuscrite — qui favorise la mémorisation »",
-      "explanation": "Le texte affirme l'inverse : c'est la prise de notes manuscrite qui favorise la mémorisation."
+      "prompt": "Dans quel cas le numérique apporte-t-il une réelle valeur ajoutée selon les chercheurs ?",
+      "options": [
+        "Lorsqu'il remplace entièrement la prise de notes manuscrite.",
+        "Lorsqu'il adapte le rythme aux besoins spécifiques des élèves ou simule des expériences.",
+        "Lorsqu'il permet aux élèves de consulter leurs notifications en classe."
+      ],
+      "answer": 1,
+      "explanation": "Le texte cite l'individualisation du rythme, l'aide aux élèves à besoins particuliers et la simulation d'expériences complexes."
+    },
+    {
+      "id": "j3-ce-4",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Que reproche le texte à la prise de notes sur écran par rapport à l'écriture manuscrite ?",
+      "options": [
+        "Elle favorise moins la mémorisation et expose à des distractions.",
+        "Elle est trop lente pour les élèves du primaire.",
+        "Elle empêche les enseignants de corriger les copies."
+      ],
+      "answer": 0,
+      "explanation": "Le texte souligne que la prise de notes manuscrite favorise la mémorisation, tandis que les notifications fragmentent l'attention."
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "id": "drill-j22",
+  "day": 22,
+  "skill": "pe",
+  "title": "PE — Lettre formelle parfaite (250+ mots) : Horaires de la médiathèque",
+  "durationMinutes": 35,
+  "genre": "Lettre formelle",
+  "sender": "Un(e) usager/usagère du quartier",
+  "recipient": "Madame la Maire",
+  "register": "Soutenu",
+  "prompt": "Pour réduire ses dépenses énergétiques, votre commune envisage de fermer la médiathèque municipale le samedi après-midi et de réduire ses horaires en soirée. Vous écrivez une lettre formelle à Madame la Maire pour expliquer l'importance de ce service public et proposer des solutions alternatives d'économie d'énergie (250 mots minimum).",
+  "minWords": 250,
+  "targetConnectors": [
+    "certes",
+    "toutefois",
+    "par ailleurs",
+    "bien que",
+    "en effet",
+    "en revanche",
+    "par conséquent",
+    "c'est pourquoi"
+  ],
+  "tips": [
+    "Incluez l'objet, la formule d'appel (« Madame la Maire, ») et la formule de politesse finale.",
+    "Reconnaissez la contrainte budgétaire avant d'argumenter sur le rôle social et éducatif de la médiathèque.",
+    "Proposez au moins 2 pistes concrètes d'économies (éclairage LED, chauffage modulé, fermeture un matin creux en semaine)."
+  ],
+  "modelSample": "Objet : Projet de réduction des horaires de la médiathèque municipale. Madame la Maire, usager régulier de la médiathèque de notre commune, je me permets de vous écrire afin d'attirer votre attention sur le projet de fermeture le samedi après-midi et de réduction des horaires en soirée. Certes, je comprends parfaitement la nécessité de maîtriser les dépenses publiques face à la hausse des coûts de l'énergie, et je salue les efforts déjà engagés par la municipalité en faveur de la sobriété. Toutefois, restreindre l'accès à la médiathèque sur ces créneaux précis risquerait de priver de nombreux habitants d'un service essentiel. En effet, le samedi après-midi et la fin de journée constituent les seuls moments où les actifs, les étudiants et les familles peuvent fréquenter cet espace pour emprunter des ouvrages, travailler au calme ou accéder à un poste informatique. Par ailleurs, la médiathèque joue un rôle fondamental dans la lutte contre l'isolement et la fracture numérique, notamment pour les personnes âgées et les jeunes sans espace de travail adapté à domicile. Bien que des économies soient indispensables, d'autres pistes moins pénalisantes mériteraient d'être étudiées. En revanche, une fermeture sur une demi-journée peu fréquentée en milieu de semaine, associée à un abaissement modéré du chauffage dans les salles peu occupées et à la généralisation d'un éclairage à détection de présence, permettrait de réduire sensiblement la facture sans couper le public de la culture. C'est pourquoi je vous serais reconnaissant de bien vouloir réexaminer ce calendrier en concertation avec les usagers et les bibliothécaires. Par conséquent, j'espère qu'une solution équilibrée pourra être trouvée. Je vous prie d'agréer, Madame la Maire, l'expression de mes salutations distinguées."
+}

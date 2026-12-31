@@ -1,0 +1,23 @@
+{
+  "id": "drill-j24",
+  "day": 24,
+  "skill": "po",
+  "title": "PO — Simulation complète : Vie privée & données personnelles",
+  "durationMinutes": 30,
+  "article": {
+    "title": "Paiement sans contact, caméras intelligentes, applications gratuites : sommes-nous prêts à tout céder par confort ?",
+    "source": "D'après Le Journal des Sciences Sociales (texte calibré B2)",
+    "text": "Chaque jour, nos déplacements, nos achats et nos recherches en ligne génèrent des milliers de données personnelles. La plupart des citoyens acceptent en un clic les conditions d'utilisation de services gratuits sans les lire, par commodité. Si les défenseurs des libertés publiques alertent sur les risques de surveillance et de profilage commercial, les entreprises technologiques soulignent que l'analyse des données permet aussi d'améliorer la sécurité, la médecine préventive et la fluidité des transports urbains."
+  },
+  "prompt": "Simulation réelle : préparez votre exposé structuré en 15 à 20 min, présentez votre monologue suivi (5 à 7 min) à voix haute sans lire vos notes, puis répondez aux 3 relances.",
+  "tips": [
+    "Problématique exemple : « Jusqu'où peut-on accepter le partage de nos données personnelles au nom du confort et de l'intérêt général ? »",
+    "Distinguez usage commercial (publicité ciblée, profilage) et usage d'intérêt général (santé, mobilité).",
+    "Soignez la conclusion avec une ouverture vers la régulation européenne (RGPD) et l'éducation numérique."
+  ],
+  "relances": [
+    "Si je n'ai rien à cacher, pourquoi devrais-je m'inquiéter de la collecte de mes données ?",
+    "Les utilisateurs ne sont-ils pas prêts à renoncer à leur vie privée dès qu'un service est gratuit ?",
+    "Les États peuvent-ils vraiment réguler des géants numériques internationaux ?"
+  ]
+}

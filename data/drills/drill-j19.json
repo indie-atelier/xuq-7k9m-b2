@@ -1,0 +1,66 @@
+{
+  "id": "drill-j19",
+  "day": 19,
+  "skill": "ce",
+  "title": "CE — Vitesse chrono (20 min) : Aliments ultra-transformés & santé publique",
+  "durationMinutes": 20,
+  "paragraphs": [
+    "Plats préparés, céréales sucrées, boissons aromatisées : les aliments ultra-transformés représentent aujourd'hui plus d'un tiers des calories consommées dans plusieurs pays européens. Contrairement aux produits simplement cuisinés ou conservés par congélation, ces denrées industrielles contiennent souvent des additifs cosmétiques, des émulsifiants et des sucres ajoutés destinés à prolonger leur durée de conservation et à renforcer leur goût.",
+    "De vastes études épidémiologiques établissent désormais un lien solide entre une consommation élevée de ces produits et l'augmentation de maladies chroniques telles que le diabète de type 2 ou les troubles cardiovasculaires. Face à ce constat, des médecins recommandent de renforcer l'étiquetage nutritionnel et de restreindre la publicité ciblant les enfants.",
+    "Pourtant, les sociologues de l'alimentation rappellent que l'information seule ne suffit pas. Lorsque les ménages manquent de temps après de longues journées de travail ou disposent d'un budget serré, les plats industriels restent souvent plus rapides et moins coûteux que les produits frais. Lutter efficacement contre la malbouffe exige donc aussi d'agir sur le prix des fruits et légumes et sur la qualité des cantines scolaires et d'entreprise."
+  ],
+  "questions": [
+    {
+      "id": "j19-ce-1",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Qu'est-ce qui distingue un aliment ultra-transformé d'un produit simplement congelé ?",
+      "options": [
+        "La présence fréquente d'additifs et d'ingrédients visant à modifier la texture, le goût ou la conservation.",
+        "L'absence totale de calories et de vitamines.",
+        "Le fait qu'il soit vendu uniquement dans les supermarchés."
+      ],
+      "answer": 0,
+      "explanation": "Le texte précise qu'ils contiennent des additifs cosmétiques, émulsifiants et sucres ajoutés."
+    },
+    {
+      "id": "j19-ce-2",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelles mesures les médecins préconisent-ils dans le deuxième paragraphe ?",
+      "options": [
+        "Interdire totalement la vente de plats préparés aux adultes.",
+        "Améliorer l'étiquetage et encadrer la publicité destinée aux plus jeunes.",
+        "Remplacer tous les supermarchés par des marchés de producteurs."
+      ],
+      "answer": 1,
+      "explanation": "Ils recommandent de renforcer l'étiquetage nutritionnel et de restreindre la publicité ciblant les enfants."
+    },
+    {
+      "id": "j19-ce-3",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Pourquoi l'information nutritionnelle ne suffit-elle pas selon les sociologues ?",
+      "options": [
+        "Parce que les consommateurs ne savent pas lire les étiquettes.",
+        "Parce que les contraintes de temps et de budget orientent aussi les achats.",
+        "Parce que les produits frais sont introuvables en ville."
+      ],
+      "answer": 1,
+      "explanation": "Le manque de temps après le travail et les budgets serrés rendent les plats industriels plus accessibles."
+    },
+    {
+      "id": "j19-ce-4",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quel levier complémentaire est proposé en conclusion ?",
+      "options": [
+        "Rendre les produits frais plus abordables et améliorer la restauration collective.",
+        "Obliger les entreprises à réduire la pause déjeuner.",
+        "Supprimer les cours de cuisine dans les lycées."
+      ],
+      "answer": 0,
+      "explanation": "Il faut agir sur le prix des fruits et légumes et sur la qualité des cantines scolaires et d'entreprise."
+    }
+  ]
+}

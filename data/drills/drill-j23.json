@@ -1,0 +1,70 @@
+{
+  "id": "drill-j23",
+  "day": 23,
+  "skill": "ce",
+  "format": "match3",
+  "title": "CE Exercice 3 (Nouveau format) — 3 avis sur la transition énergétique",
+  "durationMinutes": 25,
+  "intro": "Trois citoyens réagissent sur un forum à l'installation d'éoliennes dans leur département. Associez chaque affirmation au bon intervenant.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Claire",
+      "text": "Nous ne pouvons pas réclamer une électricité décarbonée tout en refusant systématiquement toute installation près de chez nous. Dans mon village, le parc éolien a permis de financer la rénovation de l'école grâce aux recettes fiscales locales. Bien sûr, il faut respecter une distance raisonnable avec les habitations, mais l'urgence climatique impose des choix courageux."
+    },
+    {
+      "id": "B",
+      "name": "Marc",
+      "text": "Je ne suis pas opposé aux énergies renouvelables, mais je trouve que l'on concentre trop d'éoliennes dans les mêmes zones rurales sans associer les habitants aux décisions. On nous présente souvent des projets déjà ficelés par de grands opérateurs privés. Pourquoi ne pas privilégier d'abord les panneaux solaires sur les toits des entrepôts et des parkings existants ?"
+    },
+    {
+      "id": "C",
+      "name": "Sonia",
+      "text": "Ce qui m'a convaincue de soutenir notre projet local, c'est qu'il s'agit d'une coopérative citoyenne : les habitants ont pu investir quelques centaines d'euros, participer au choix de l'emplacement et bénéficier directement des retombées économiques. Quand les riverains sont associés dès le départ, l'acceptation change du tout au tout."
+    }
+  ],
+  "questions": [
+    {
+      "id": "j23-m-1",
+      "points": 1.5,
+      "prompt": "Cette personne critique le manque de concertation et la concentration des projets dans certains territoires.",
+      "answer": "B",
+      "explanation": "Marc déplore que l'on concentre trop d'éoliennes dans les mêmes zones rurales sans associer les habitants."
+    },
+    {
+      "id": "j23-m-2",
+      "points": 1.5,
+      "prompt": "Cette personne met en avant le financement d'un équipement public grâce à un parc éolien.",
+      "answer": "A",
+      "explanation": "Claire explique que les recettes fiscales locales ont permis de financer la rénovation de l'école."
+    },
+    {
+      "id": "j23-m-3",
+      "points": 1.5,
+      "prompt": "Cette personne défend un modèle participatif où les riverains deviennent co-investisseurs.",
+      "answer": "C",
+      "explanation": "Sonia décrit une coopérative citoyenne dans laquelle les habitants investissent et choisissent l'emplacement."
+    },
+    {
+      "id": "j23-m-4",
+      "points": 1.5,
+      "prompt": "Cette personne propose d'équiper prioritairement des surfaces déjà artificialisées.",
+      "answer": "B",
+      "explanation": "Marc suggère les panneaux solaires sur les toits des entrepôts et des parkings existants."
+    },
+    {
+      "id": "j23-m-5",
+      "points": 1.5,
+      "prompt": "Cette personne juge contradictoire de vouloir une énergie propre tout en rejetant les infrastructures locales.",
+      "answer": "A",
+      "explanation": "Claire souligne qu'on ne peut réclamer une électricité décarbonée tout en refusant toute installation près de chez soi."
+    },
+    {
+      "id": "j23-m-6",
+      "points": 1.5,
+      "prompt": "Cette personne observe que l'implication précoce des habitants améliore fortement l'accueil d'un projet.",
+      "answer": "C",
+      "explanation": "Sonia conclut que « quand les riverains sont associés dès le départ, l'acceptation change du tout au tout »."
+    }
+  ]
+}

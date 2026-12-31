@@ -1,0 +1,68 @@
+{
+  "id": "drill-j20",
+  "day": 20,
+  "skill": "co",
+  "title": "CO — Débat multi-locuteurs : Plateformes de streaming & cinéma",
+  "durationMinutes": 20,
+  "maxListens": 2,
+  "audioFile": "",
+  "segments": [
+    {
+      "speaker": "M",
+      "text": "Bienvenue dans notre débat culturel. Les plateformes de streaming menacent-elles les salles de cinéma ? Pour en débattre, nous accueillons Camille Laurent, directrice d'un cinéma indépendant, et Antoine Mercier, producteur."
+    },
+    {
+      "speaker": "F",
+      "text": "Soyons clairs : le streaming a bouleversé nos habitudes. Beaucoup de spectateurs préfèrent désormais attendre quelques mois pour voir un film sur leur canapé plutôt que de payer une place en salle. Si nous ne défendons pas la sortie exclusive au cinéma, les petites salles de quartier disparaîtront."
+    },
+    {
+      "speaker": "M",
+      "text": "Antoine Mercier, partagez-vous ce constat pessimiste ?"
+    },
+    {
+      "speaker": "M",
+      "text": "Je comprends l'inquiétude de Camille, mais le tableau est plus contrasté. Les plateformes financent aussi des séries et des documentaires audacieux qui n'auraient jamais trouvé de distributeur en salle. En outre, les chiffres montrent que les abonnés aux plateformes restent paradoxalement les plus fidèles spectateurs des cinémas, à condition que la salle offre une vraie expérience collective : débats, rencontres ou qualité sonore irréprochable."
+    }
+  ],
+  "questions": [
+    {
+      "id": "j20-co-1",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Que redoute Camille Laurent si l'exclusivité des sorties en salle n'est pas protégée ?",
+      "options": [
+        "La fermeture des petits cinémas de proximité.",
+        "La hausse du prix des abonnements de streaming.",
+        "La baisse du nombre de films étrangers produits."
+      ],
+      "answer": 0,
+      "explanation": "Elle affirme que sans sortie exclusive au cinéma, les petites salles de quartier disparaîtront."
+    },
+    {
+      "id": "j20-co-2",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quel aspect positif des plateformes Antoine Mercier souligne-t-il ?",
+      "options": [
+        "Elles reversent la totalité de leurs bénéfices aux cinémas indépendants.",
+        "Elles permettent de financer des œuvres originales qui n'auraient pas eu accès aux salles.",
+        "Elles remplacent avantageusement les festivals internationaux."
+      ],
+      "answer": 1,
+      "explanation": "Il indique qu'elles financent des séries et documentaires audacieux qui n'auraient pas trouvé de distributeur en salle."
+    },
+    {
+      "id": "j20-co-3",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Selon Antoine Mercier, comment les salles peuvent-elles conserver leur public ?",
+      "options": [
+        "En proposant des billets entièrement gratuits le soir.",
+        "En valorisant l'expérience collective, les rencontres et la qualité technique.",
+        "En diffusant les séries des plateformes sur grand écran."
+      ],
+      "answer": 1,
+      "explanation": "Il cite une vraie expérience collective : débats, rencontres et qualité sonore irréprochable."
+    }
+  ]
+}

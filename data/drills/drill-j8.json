@@ -8,19 +8,19 @@
   "audioFile": "",
   "segments": [
     {
-      "speaker": "F",
+      "speaker": "M",
       "text": "Aujourd'hui dans Décryptage Médias, nous recevons Claire Vasseur, journaliste et chercheuse sur les usages numériques. Claire, faut-il s'alarmer de voir les jeunes s'informer majoritairement via des vidéos courtes sur les réseaux sociaux ?"
     },
     {
-      "speaker": "M",
+      "speaker": "F",
       "text": "S'alarmer, non, mais rester lucide, certainement. On entend souvent dire que cette génération ne s'intéresse plus à l'actualité. C'est faux : elle consomme même davantage d'informations qu'il y a vingt ans. Ce qui pose problème, c'est la logique des algorithmes qui privilégient l'émotion et l'indignation plutôt que la mise en contexte."
     },
     {
-      "speaker": "F",
+      "speaker": "M",
       "text": "Les médias traditionnels ont-ils leur part de responsabilité ?"
     },
     {
-      "speaker": "M",
+      "speaker": "F",
       "text": "En partie, oui. Pendant longtemps, ils ont regardé ces plateformes avec condescendance avant de s'y précipiter sans toujours adapter leur rigueur éditoriale. Heureusement, on voit aujourd'hui des rédactions qui parviennent à produire des formats courts à la fois accessibles et rigoureusement vérifiés."
     }
   ],
@@ -63,6 +63,19 @@
       ],
       "answer": 1,
       "explanation": "« Regarder avec condescendance » est reformulé par « mépriser », suivi d'une précipitation sans toujours adapter la rigueur."
+    },
+    {
+      "id": "j8-co-4",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle évolution positive souligne-t-elle en conclusion ?",
+      "options": [
+        "La disparition progressive des algorithmes sur les grandes plateformes.",
+        "Le retour massif des jeunes vers les journaux imprimés.",
+        "L'apparition de formats courts à la fois clairs et journalistiquement fiables."
+      ],
+      "answer": 2,
+      "explanation": "Elle note que des rédactions parviennent aujourd'hui à produire des formats courts accessibles et rigoureusement vérifiés."
     }
   ]
 }

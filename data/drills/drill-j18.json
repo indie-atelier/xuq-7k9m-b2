@@ -1,0 +1,23 @@
+{
+  "id": "drill-j18",
+  "day": 18,
+  "skill": "po",
+  "title": "PO — Sujet complexe & défense : Engagement citoyen des jeunes",
+  "durationMinutes": 25,
+  "article": {
+    "title": "Jeunes générations : désengagement politique ou nouvelles formes d'action ?",
+    "source": "D'après La Revue Civique (texte calibré B2)",
+    "text": "Si l'abstention des 18-25 ans lors des élections reste préoccupante, de nombreux sociologues refusent de parler d'indifférence citoyenne. Les jeunes adultes s'investissent autrement : bénévolat ponctuel, pétitions en ligne, boycotts de marques ou projets associatifs locaux liés au climat et à la solidarité. Certains responsables proposent même de valoriser l'engagement bénévole dans les parcours universitaires, tandis que d'autres craignent qu'une obligation ou une notation ne dénature le sens même du bénévolat."
+  },
+  "prompt": "Préparez un plan structuré en 10 minutes à partir de cet article, présentez votre point de vue à voix haute (5 min), puis entraînez-vous à répondre aux 3 objections ci-dessous.",
+  "tips": [
+    "Problématique possible : « Faut-il reconnaître institutionnellement le bénévolat des jeunes au risque d'en changer l'esprit ? »",
+    "Distinguez vote traditionnel et engagement concret sur le terrain.",
+    "Lors des objections, utilisez des concessions polies (« Je comprends votre remarque, toutefois… »)."
+  ],
+  "relances": [
+    "Si le bénévolat rapporte des points à l'université, ne devient-il pas simplement un calcul intéressé ?",
+    "Pensez-vous qu'une pétition en ligne ait réellement autant de poids qu'un bulletin de vote ?",
+    "L'école devrait-elle rendre obligatoire une mission citoyenne avant le baccalauréat ?"
+  ]
+}

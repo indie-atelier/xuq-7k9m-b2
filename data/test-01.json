@@ -99,9 +99,9 @@
               "points": 3,
               "prompt": "Quelle contrainte du quotidien est souvent sous-estimée par les nouveaux arrivants ?",
               "options": [
-                "Le coût élevé des abonnements Internet.",
+                "La difficulté à trouver une connexion Internet fiable dans les villages.",
                 "La nécessité d'utiliser la voiture pour presque tous les trajets.",
-                "La fermeture des mairies pendant l'été."
+                "Le manque de logements individuels disponibles à la location."
               ],
               "answer": 1,
               "explanation": "Il mentionne la dépendance à la voiture en l'absence de transports en commun fréquents."
@@ -126,8 +126,8 @@
               "prompt": "Pourquoi les tiers-lieux ruraux se développent-ils selon l'invité ?",
               "options": [
                 "Parce qu'ils offrent un espace de travail partagé qui rompt l'isolement.",
-                "Parce qu'ils sont entièrement gratuits pour les habitants.",
-                "Parce que les employeurs interdisent le travail depuis le domicile."
+                "Parce qu'ils sont systématiquement financés par les employeurs urbains.",
+                "Parce que les communes interdisent le travail depuis le domicile."
               ],
               "answer": 0,
               "explanation": "Les tiers-lieux (espaces de coworking ruraux) répondent directement au problème de l'isolement professionnel."
@@ -154,9 +154,9 @@
               "points": 2,
               "prompt": "Comment le client récupère-t-il les vingt centimes de consigne ?",
               "options": [
-                "En espèces à la caisse centrale.",
+                "Par une réduction immédiate appliquée sur le ticket suivant en caisse.",
                 "Sous forme de bon d'achat via une borne en magasin.",
-                "Par virement bancaire mensuel."
+                "Par un remboursement direct sur sa carte de fidélité en fin de mois."
               ],
               "answer": 1,
               "explanation": "Le texte précise qu'il récupère cette somme sous forme de bon d'achat dans une borne à l'entrée du magasin."

@@ -359,6 +359,7 @@
         "./data/toolbox-b2.json",
         "./data/test-01.json",
         "./data/test-02.json",
+        "./data/test-03.json",
       ]);
 
       for (const doc of testData?.sections?.co?.documents || []) {
@@ -385,7 +386,7 @@
       offlineState.total = list.length;
       if (onProgress) onProgress();
 
-      const cache = "caches" in window ? await caches.open("delphie-v3") : null;
+      const cache = "caches" in window ? await caches.open("delphie-v4") : null;
       for (const u of list) {
         const resp = await fetch(u, { cache: "reload" });
         if (resp.ok && cache) {
@@ -1600,9 +1601,15 @@
         : `<span class="pill err">Non validé (il faut ≥ 50/100 et ≥ 5/25 par épreuve)</span>`;
     }
 
-    const j1Done = profile?.tests?.["test-01"] ? `${total} / 100` : "—";
-    const j15Done = profile?.program?.completedDays?.["15"]?.score ?? "—";
-    const j27Done = profile?.program?.completedDays?.["27"]?.score ?? "—";
+    const examDayMap = { "test-01": 1, "test-02": 15, "test-03": 27 };
+    const currentExamDay = examDayMap[testData.id] || 1;
+    const fmtMilestone = (dayNum) => {
+      const entry = profile?.program?.completedDays?.[String(dayNum)];
+      return entry && entry.score !== undefined ? `${entry.score} / 100` : "—";
+    };
+    const j1Done = fmtMilestone(1);
+    const j15Done = fmtMilestone(15);
+    const j27Done = fmtMilestone(27);
 
     panel.innerHTML = `
       <div class="card">
@@ -1616,8 +1623,8 @@
           <div class="card"><h3>Production orale</h3><p class="score-big">${po} / 25</p></div>
         </div>
         <div style="margin-top:1rem;">
-          <button class="btn btn-primary" id="validate-j1-btn" type="button">
-            ${profile?.program?.completedDays?.["1"] ? "Jour 1 validé dans le parcours ✓" : "Valider Jour 1 dans le Parcours 30j"}
+          <button class="btn btn-primary" id="validate-exam-day-btn" type="button">
+            ${profile?.program?.completedDays?.[String(currentExamDay)] ? `Jour ${currentExamDay} validé dans le parcours ✓ (mettre à jour)` : `Valider Jour ${currentExamDay} dans le Parcours 30j`}
           </button>
         </div>
       </div>
@@ -1636,8 +1643,8 @@
       </div>
     `;
 
-    panel.querySelector("#validate-j1-btn")?.addEventListener("click", () => {
-      markDayCompleted(1, { score: total });
+    panel.querySelector("#validate-exam-day-btn")?.addEventListener("click", () => {
+      markDayCompleted(currentExamDay, { score: total });
       renderBilan();
     });
   }

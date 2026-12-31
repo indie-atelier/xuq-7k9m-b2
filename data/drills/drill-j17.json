@@ -1,0 +1,29 @@
+{
+  "id": "drill-j17",
+  "day": 17,
+  "skill": "pe",
+  "title": "PE — Article critique (250+ mots) : Écologie & fiscalité",
+  "durationMinutes": 45,
+  "genre": "Article critique / Essai",
+  "sender": "Un(e) lecteur/lectrice contributeur",
+  "recipient": "Les lecteurs d'un magazine de société",
+  "register": "Soutenu",
+  "prompt": "Pour la rubrique « Débats » d'un magazine, vous rédigez un article critique (250 mots minimum) sur la question suivante : « Faut-il taxer davantage les produits polluants ou récompenser financièrement les comportements écologiques ? » Donnez un titre accrocheur et défendez une position nuancée.",
+  "minWords": 250,
+  "targetConnectors": [
+    "certes",
+    "toutefois",
+    "en revanche",
+    "par ailleurs",
+    "bien que",
+    "par conséquent",
+    "dès lors",
+    "en définitive"
+  ],
+  "tips": [
+    "Commencez par un titre clair et accrocheur.",
+    "Comparez les effets des taxes (signal prix, risque d'injustice sociale) et des incitations (adhésion, coût budgétaire).",
+    "Gardez 5 minutes à la fin pour vérifier les accords et le compteur (≥ 250 mots)."
+  ],
+  "modelSample": "Transition écologique : faut-il punir ou encourager ? Depuis plusieurs années, le débat sur la fiscalité environnementale divise autant les économistes que les citoyens. Face à l'urgence climatique, une question s'impose : vaut-il mieux alourdir les taxes sur les produits polluants ou récompenser financièrement les gestes vertueux ? Certes, la taxation écologique possède une efficacité reconnue. En augmentant le prix des énergies fossiles ou des véhicules très émetteurs, elle envoie un signal clair aux entreprises comme aux consommateurs et incite à rechercher des alternatives moins polluantes. Par ailleurs, ces recettes fiscales peuvent financer la rénovation thermique des logements ou le développement du réseau ferroviaire. Toutefois, une approche fondée uniquement sur la sanction financière se heurte à un obstacle majeur : le sentiment d'injustice sociale. Bien que les ménages les plus modestes polluent globalement moins, ils consacrent une part bien plus importante de leur budget aux déplacements contraints et au chauffage, souvent sans disposer d'alternative immédiate. En revanche, les dispositifs incitatifs, tels que les primes à la réparation, les aides à l'achat de vélos électriques ou les tarifs réduits dans les transports publics, suscitent une adhésion beaucoup plus large, même s'ils pèsent davantage sur le budget de l'État. Dès lors, opposer ces deux leviers paraît stérile. Par conséquent, la politique la plus efficace consiste à combiner une fiscalité ciblée sur les pratiques les plus polluantes avec une redistribution transparente qui rende les choix écologiques réellement accessibles à tous. En définitive, la transition ne réussira que si elle est perçue comme juste, lisible et concrètement applicable au quotidien."
+}

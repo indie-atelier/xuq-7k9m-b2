@@ -19,8 +19,8 @@
       "title": "CO ciblée — Pièges & nuances",
       "skill": "co",
       "durationMinutes": 20,
-      "theme": "Télétravail & ruralité",
-      "description": "1 document audio + réécoute avec transcription pour repérer négations et chiffres.",
+      "theme": "Droit à la déconnexion",
+      "description": "1 document audio + réécoute avec transcription pour repérer négations, nuances et chiffres.",
       "targetType": "drill",
       "targetId": "drill-j2"
     },
@@ -93,22 +93,22 @@
     {
       "day": 9,
       "week": 2,
-      "title": "CE — Implicite & ton",
+      "title": "CE Exercice 3 — 3 avis (forum)",
       "skill": "ce",
       "durationMinutes": 25,
       "theme": "Tourisme durable",
-      "description": "Repérer les concessions (bien que, malgré, certes… mais) et l'attitude de l'auteur.",
+      "description": "Nouveau format B2 : associer 6 affirmations aux 3 internautes en repérant les nuances.",
       "targetType": "drill",
       "targetId": "drill-j9"
     },
     {
       "day": 10,
       "week": 2,
-      "title": "PE — Rédaction guidée (250+ mots)",
+      "title": "PE — Courrier des lecteurs (250+ mots)",
       "skill": "pe",
       "durationMinutes": 35,
-      "theme": "Ville sans voiture",
-      "description": "Rédiger un essai ou une lettre formelle en intégrant 6 connecteurs B2.",
+      "theme": "Ouverture des commerces le dimanche",
+      "description": "Rédiger un courrier des lecteurs argumenté en intégrant 6 connecteurs B2.",
       "targetType": "drill",
       "targetId": "drill-j10"
     },
@@ -247,11 +247,11 @@
     {
       "day": 23,
       "week": 4,
-      "title": "Combo CE + CO sans pause",
+      "title": "CE Exercice 3 — 3 avis (forum)",
       "skill": "ce",
-      "durationMinutes": 35,
+      "durationMinutes": 25,
       "theme": "Transition énergétique",
-      "description": "Enchaîner compréhension orale et écrite pour habituer le cerveau au jour J.",
+      "description": "Nouveau format B2 : associer 6 affirmations aux 3 citoyens sur l'éolien local.",
       "targetType": "drill",
       "targetId": "drill-j23"
     },

@@ -31,6 +31,19 @@
       "explanation": "La chronique mentionne qu'elles « recréent du lien entre voisins qui échangent volontiers des conseils »."
     },
     {
+      "id": "j12-co-1b",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Chronique 1 — Comment accède-t-on aux objets proposés par ces bibliothèques ?",
+      "options": [
+        "En payant un petit abonnement.",
+        "En laissant obligatoirement un objet personnel en échange.",
+        "Uniquement sur présentation d'un justificatif de faibles revenus."
+      ],
+      "answer": 0,
+      "explanation": "Les citadins s'abonnent « moyennant une cotisation modique »."
+    },
+    {
       "id": "j12-co-2",
       "type": "qcm",
       "points": 2,

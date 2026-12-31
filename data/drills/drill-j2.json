@@ -21,7 +21,7 @@
     },
     {
       "speaker": "M",
-      "text": "Il ne s'agit pas seulement d'une pression explicite de la hiérarchie. Souvent, la surcharge de travail pousse les salariés à anticiper la journée du lendemain par crainte d'être débordés. De plus, sans exemplaireté des managers, une charte reste purement symbolique."
+      "text": "Il ne s'agit pas seulement d'une pression explicite de la hiérarchie. Souvent, la surcharge de travail pousse les salariés à anticiper la journée du lendemain par crainte d'être débordés. De plus, sans exemplarité des managers, une charte reste purement symbolique."
     },
     {
       "speaker": "F",
@@ -29,7 +29,7 @@
     },
     {
       "speaker": "M",
-      "text": "Oui, celles qui coupent techniquement l'envoi différé des courriels après dix-neuf heures ou qui réorganisent les réunions en journée obtiennent de bien meilleurs résultats que celles qui se contentent d'un simple rappel par affiche."
+      "text": "Oui, celles qui activent techniquement l'envoi différé des courriels après dix-neuf heures ou qui réorganisent les réunions en journée obtiennent de bien meilleurs résultats que celles qui se contentent d'un simple rappel par affiche."
     }
   ],
   "questions": [
@@ -54,7 +54,7 @@
       "options": [
         "Uniquement parce que leurs supérieurs l'exigent par écrit.",
         "Pour éviter d'être débordés le lendemain et par manque d'exemplarité des managers.",
-        "Parce qu'ils reçoivent une prime pour travailler le week-end."
+        "Parce que les outils de messagerie ne permettent pas de désactiver les notifications."
       ],
       "answer": 1,
       "explanation": "Il cite la crainte d'être débordé face à la surcharge et l'absence d'exemplarité des managers."
