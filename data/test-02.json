@@ -14,7 +14,7 @@
           "type": "long",
           "maxListens": 2,
           "points": 9,
-          "audioFile": "",
+          "audioFile": "audio/co2-ex1-d4303a36ad074cad.mp3",
           "segments": [
             {
               "speaker": "M",
@@ -128,7 +128,7 @@
           "type": "long",
           "maxListens": 2,
           "points": 9,
-          "audioFile": "",
+          "audioFile": "audio/co2-ex2-013f816402677871.mp3",
           "segments": [
             {
               "speaker": "M",
@@ -230,7 +230,7 @@
           "type": "short",
           "maxListens": 1,
           "points": 7,
-          "audioFile": "",
+          "audioFile": "audio/co2-ex3-a59717998a1cd15e.mp3",
           "segments": [
             {
               "speaker": "F",
@@ -571,11 +571,31 @@
         "Proposez une organisation concrète (ex. 2 jours de télétravail fixes + 3 jours communs au bureau)."
       ],
       "rubric": [
-        { "id": "pe-tache", "label": "Respect de la consigne & format lettre formelle (250+ mots)", "max": 5 },
-        { "id": "pe-arg", "label": "Capacité à argumenter et proposer un compromis nuancé", "max": 6 },
-        { "id": "pe-coh", "label": "Cohérence, plan et connecteurs logiques", "max": 5 },
-        { "id": "pe-lex", "label": "Étendue et précision du vocabulaire (registre formel)", "max": 4.5 },
-        { "id": "pe-gram", "label": "Maîtrise grammaticale et orthographe", "max": 4.5 }
+        {
+          "id": "pe-tache",
+          "label": "Respect de la consigne & format lettre formelle (250+ mots)",
+          "max": 5
+        },
+        {
+          "id": "pe-arg",
+          "label": "Capacité à argumenter et proposer un compromis nuancé",
+          "max": 6
+        },
+        {
+          "id": "pe-coh",
+          "label": "Cohérence, plan et connecteurs logiques",
+          "max": 5
+        },
+        {
+          "id": "pe-lex",
+          "label": "Étendue et précision du vocabulaire (registre formel)",
+          "max": 4.5
+        },
+        {
+          "id": "pe-gram",
+          "label": "Maîtrise grammaticale et orthographe",
+          "max": 4.5
+        }
       ]
     },
     "po": {
@@ -591,11 +611,31 @@
         "Débat (10 à 13 min) : préparez vos réponses aux objections (« Et les personnes qui ont de la famille à l'étranger ? », « La technologie des avions verts ne suffira-t-elle pas ? »)."
       ],
       "rubric": [
-        { "id": "po-mono", "label": "Monologue suivi : problématique et argumentation structurée", "max": 7 },
-        { "id": "po-deb", "label": "Interaction / Débat : réaction aux objections et nuances", "max": 6 },
-        { "id": "po-lex", "label": "Lexique B2 et précision", "max": 4 },
-        { "id": "po-gram", "label": "Morphosyntaxe (subjonctif, conditionnel, connecteurs)", "max": 4 },
-        { "id": "po-phon", "label": "Prononciation, intonation et aisance", "max": 4 }
+        {
+          "id": "po-mono",
+          "label": "Monologue suivi : problématique et argumentation structurée",
+          "max": 7
+        },
+        {
+          "id": "po-deb",
+          "label": "Interaction / Débat : réaction aux objections et nuances",
+          "max": 6
+        },
+        {
+          "id": "po-lex",
+          "label": "Lexique B2 et précision",
+          "max": 4
+        },
+        {
+          "id": "po-gram",
+          "label": "Morphosyntaxe (subjonctif, conditionnel, connecteurs)",
+          "max": 4
+        },
+        {
+          "id": "po-phon",
+          "label": "Prononciation, intonation et aisance",
+          "max": 4
+        }
       ]
     }
   }

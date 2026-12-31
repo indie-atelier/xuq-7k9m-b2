@@ -14,7 +14,7 @@
           "type": "long",
           "maxListens": 2,
           "points": 18,
-          "audioFile": "",
+          "audioFile": "audio/co-long-ec2b0e6459c3919b.mp3",
           "segments": [
             {
               "speaker": "F",
@@ -140,7 +140,7 @@
           "type": "court",
           "maxListens": 1,
           "points": 7,
-          "audioFile": "",
+          "audioFile": "audio/co-court-e56dd2394bdb2107.mp3",
           "segments": [
             {
               "speaker": "F",
@@ -326,12 +326,36 @@
         "Vérifiez la longueur : au moins 250 mots (idéalement entre 260 et 320 mots)."
       ],
       "rubric": [
-        { "id": "pe-r1", "label": "Respect de la consigne et longueur (≥ 250 mots)", "max": 2 },
-        { "id": "pe-r2", "label": "Correction sociolinguistique (registre formel adapté)", "max": 2 },
-        { "id": "pe-r3", "label": "Capacité à présenter des faits et à argumenter", "max": 6 },
-        { "id": "pe-r4", "label": "Cohérence et cohésion (connecteurs, plan clair)", "max": 4 },
-        { "id": "pe-r5", "label": "Compétence lexicale (étendue et maîtrise du vocabulaire)", "max": 5 },
-        { "id": "pe-r6", "label": "Compétence grammaticale (structures complexes, temps, accords)", "max": 6 }
+        {
+          "id": "pe-r1",
+          "label": "Respect de la consigne et longueur (≥ 250 mots)",
+          "max": 2
+        },
+        {
+          "id": "pe-r2",
+          "label": "Correction sociolinguistique (registre formel adapté)",
+          "max": 2
+        },
+        {
+          "id": "pe-r3",
+          "label": "Capacité à présenter des faits et à argumenter",
+          "max": 6
+        },
+        {
+          "id": "pe-r4",
+          "label": "Cohérence et cohésion (connecteurs, plan clair)",
+          "max": 4
+        },
+        {
+          "id": "pe-r5",
+          "label": "Compétence lexicale (étendue et maîtrise du vocabulaire)",
+          "max": 5
+        },
+        {
+          "id": "pe-r6",
+          "label": "Compétence grammaticale (structures complexes, temps, accords)",
+          "max": 6
+        }
       ]
     },
     "po": {
@@ -347,11 +371,31 @@
         "Entretien / débat (10 à 13 min) : entraînez-vous à répondre à des objections possibles (ex. : inégalités d'accès, rôle irremplaçable de l'enseignant, évaluation à l'oral)."
       ],
       "rubric": [
-        { "id": "po-r1", "label": "Monologue suivi (problématique, plan, argumentation)", "max": 6 },
-        { "id": "po-r2", "label": "Interaction / débat (réactivité, défense d'un point de vue)", "max": 6 },
-        { "id": "po-r3", "label": "Lexique (précision, variété, reformulation)", "max": 5 },
-        { "id": "po-r4", "label": "Morphosyntaxe (phrases complexes, correction)", "max": 5 },
-        { "id": "po-r5", "label": "Maîtrise du système phonologique (fluidité, intonation)", "max": 3 }
+        {
+          "id": "po-r1",
+          "label": "Monologue suivi (problématique, plan, argumentation)",
+          "max": 6
+        },
+        {
+          "id": "po-r2",
+          "label": "Interaction / débat (réactivité, défense d'un point de vue)",
+          "max": 6
+        },
+        {
+          "id": "po-r3",
+          "label": "Lexique (précision, variété, reformulation)",
+          "max": 5
+        },
+        {
+          "id": "po-r4",
+          "label": "Morphosyntaxe (phrases complexes, correction)",
+          "max": 5
+        },
+        {
+          "id": "po-r5",
+          "label": "Maîtrise du système phonologique (fluidité, intonation)",
+          "max": 3
+        }
       ]
     }
   }

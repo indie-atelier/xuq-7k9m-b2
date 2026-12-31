@@ -14,7 +14,7 @@
           "type": "long",
           "maxListens": 2,
           "points": 9,
-          "audioFile": "",
+          "audioFile": "audio/co3-ex1-c82d661efc352ae2.mp3",
           "segments": [
             {
               "speaker": "M",
@@ -128,7 +128,7 @@
           "type": "long",
           "maxListens": 2,
           "points": 9,
-          "audioFile": "",
+          "audioFile": "audio/co3-ex2-a4a3973b003f4184.mp3",
           "segments": [
             {
               "speaker": "F",
@@ -230,7 +230,7 @@
           "type": "short",
           "maxListens": 1,
           "points": 7,
-          "audioFile": "",
+          "audioFile": "audio/co3-ex3-2942fd247ffcaf22.mp3",
           "segments": [
             {
               "speaker": "M",
@@ -571,11 +571,31 @@
         "Relisez vos accords, temps et connecteurs logiques en gardant 5 minutes à la fin."
       ],
       "rubric": [
-        { "id": "pe3-tache", "label": "Respect de la consigne & format forum (250+ mots)", "max": 5 },
-        { "id": "pe3-arg", "label": "Argumentation nuancée et exemples pertinents", "max": 6 },
-        { "id": "pe3-coh", "label": "Cohérence, plan et connecteurs logiques", "max": 5 },
-        { "id": "pe3-lex", "label": "Étendue et précision du vocabulaire B2", "max": 4.5 },
-        { "id": "pe3-gram", "label": "Maîtrise grammaticale et orthographe", "max": 4.5 }
+        {
+          "id": "pe3-tache",
+          "label": "Respect de la consigne & format forum (250+ mots)",
+          "max": 5
+        },
+        {
+          "id": "pe3-arg",
+          "label": "Argumentation nuancée et exemples pertinents",
+          "max": 6
+        },
+        {
+          "id": "pe3-coh",
+          "label": "Cohérence, plan et connecteurs logiques",
+          "max": 5
+        },
+        {
+          "id": "pe3-lex",
+          "label": "Étendue et précision du vocabulaire B2",
+          "max": 4.5
+        },
+        {
+          "id": "pe3-gram",
+          "label": "Maîtrise grammaticale et orthographe",
+          "max": 4.5
+        }
       ]
     },
     "po": {
@@ -591,11 +611,31 @@
         "Débat (10 à 13 min) : répondez aux objections (« Un bénévolat obligatoire a-t-il encore un sens ? », « Qui paierait le coût pour les PME ? »)."
       ],
       "rubric": [
-        { "id": "po3-mono", "label": "Monologue suivi : problématique et argumentation structurée", "max": 7 },
-        { "id": "po3-deb", "label": "Interaction / Débat : réaction aux objections et nuances", "max": 6 },
-        { "id": "po3-lex", "label": "Lexique B2 et précision", "max": 4 },
-        { "id": "po3-gram", "label": "Morphosyntaxe (subjonctif, conditionnel, connecteurs)", "max": 4 },
-        { "id": "po3-phon", "label": "Prononciation, intonation et aisance", "max": 4 }
+        {
+          "id": "po3-mono",
+          "label": "Monologue suivi : problématique et argumentation structurée",
+          "max": 7
+        },
+        {
+          "id": "po3-deb",
+          "label": "Interaction / Débat : réaction aux objections et nuances",
+          "max": 6
+        },
+        {
+          "id": "po3-lex",
+          "label": "Lexique B2 et précision",
+          "max": 4
+        },
+        {
+          "id": "po3-gram",
+          "label": "Morphosyntaxe (subjonctif, conditionnel, connecteurs)",
+          "max": 4
+        },
+        {
+          "id": "po3-phon",
+          "label": "Prononciation, intonation et aisance",
+          "max": 4
+        }
       ]
     }
   }

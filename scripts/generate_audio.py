@@ -14,6 +14,7 @@ Usage :
 
 import argparse
 import base64
+import glob
 import hashlib
 import json
 import os
@@ -135,7 +136,7 @@ def doc_hash(segments: list[dict]) -> str:
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
 
 
-def synthesize_chunk(api_key: str, voice_candidates: list[str], text: str) -> bytes:
+def synthesize_chunk(api_key: str, voice_candidates: list[str], text: str) -> tuple[bytes, str]:
     """Appelle Google Cloud TTS pour synthétiser un segment en MP3."""
     last_err = None
     for voice_name in voice_candidates:
@@ -153,7 +154,7 @@ def synthesize_chunk(api_key: str, voice_candidates: list[str], text: str) -> by
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
                 raw = json.loads(resp.read().decode("utf-8"))
-            return base64.b64decode(raw["audioContent"])
+            return base64.b64decode(raw["audioContent"]), voice_name
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", errors="replace")
             last_err = f"HTTP {e.code}: {body[:200]}"
@@ -162,24 +163,101 @@ def synthesize_chunk(api_key: str, voice_candidates: list[str], text: str) -> by
     raise RuntimeError(f"Échec TTS pour '{text[:40]}...': {last_err}")
 
 
+def process_json_file(file_path: str, api_key: str, dry_run: bool) -> tuple[int, int, int, int]:
+    """Traite un fichier examen (sections.co.documents) ou atelier CO (segments à la racine)."""
+    with open(file_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    if "sections" in data and "co" in data["sections"]:
+        targets = data["sections"]["co"].get("documents", [])
+    elif data.get("skill") == "co" and data.get("segments"):
+        targets = [data]
+    else:
+        return 0, 0, 0, 0
+
+    docs_count = 0
+    total_clips = 0
+    total_chars = 0
+    to_generate = 0
+    json_updated = False
+
+    for doc in targets:
+        doc_id = doc.get("id", "co")
+        segments = doc.get("segments", [])
+        if not segments:
+            continue
+
+        docs_count += 1
+        h = doc_hash(segments)
+        rel_mp3 = f"audio/{doc_id}-{h}.mp3"
+        abs_mp3 = os.path.join(ROOT_DIR, rel_mp3.replace("/", os.sep))
+
+        doc_chars = sum(len(s.get("text", "").strip()) for s in segments)
+        chunks_count = sum(
+            len(split_text_for_tts(s.get("text", "").strip()))
+            for s in segments
+            if s.get("text", "").strip()
+        )
+        total_clips += chunks_count
+        total_chars += doc_chars
+
+        cached = os.path.isfile(abs_mp3)
+        status = "EN CACHE" if cached else "À GÉNÉRER"
+        print(f"[{status}] {doc_id} -> {rel_mp3} ({len(segments)} réplique(s), {chunks_count} segment(s) TTS, {doc_chars} car.)")
+
+        if not cached:
+            to_generate += 1
+            if not dry_run:
+                combined = bytearray()
+                used_voices = set()
+                for idx, seg in enumerate(segments):
+                    txt = seg.get("text", "").strip()
+                    if not txt:
+                        continue
+                    sp = seg.get("speaker", "F").strip().upper()
+                    voice_candidates = VOICES["M"] if sp == "M" else VOICES["F"]
+                    for sub_idx, chunk in enumerate(split_text_for_tts(txt)):
+                        mp3_bytes, voice_used = synthesize_chunk(api_key, voice_candidates, chunk)
+                        used_voices.add(voice_used)
+                        if idx == 0 and sub_idx == 0:
+                            combined.extend(mp3_bytes)
+                        else:
+                            combined.extend(strip_id3v2(mp3_bytes))
+                        time.sleep(0.15)
+                with open(abs_mp3, "wb") as out_f:
+                    out_f.write(combined)
+                print(f"  -> Écrit : {rel_mp3} ({len(combined)} octets, voix: {', '.join(sorted(used_voices))})")
+
+        if not dry_run and doc.get("audioFile") != rel_mp3:
+            doc["audioFile"] = rel_mp3
+            json_updated = True
+
+    if not dry_run and json_updated:
+        with open(file_path, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        print(f"Mis à jour : {os.path.relpath(file_path, ROOT_DIR)}")
+
+    return docs_count, total_clips, total_chars, to_generate
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Générateur audio TTS statique pour Delphie")
     parser.add_argument("--test", default=DEFAULT_TEST_FILE, help="Chemin vers le fichier JSON du test")
+    parser.add_argument("--all", action="store_true", help="Traite tous les tests (data/test-*.json) et ateliers CO (data/drills/*.json)")
     parser.add_argument("--dry-run", action="store_true", help="Affiche l'aperçu sans appeler l'API ni écrire de fichiers")
     args = parser.parse_args()
 
-    test_path = os.path.abspath(args.test)
-    if not os.path.isfile(test_path):
-        print(f"Erreur : fichier introuvable : {test_path}", file=sys.stderr)
-        sys.exit(1)
-
-    with open(test_path, "r", encoding="utf-8") as f:
-        test_data = json.load(f)
-
-    co_docs = test_data.get("sections", {}).get("co", {}).get("documents", [])
-    if not co_docs:
-        print("Aucun document de compréhension orale trouvé.")
-        return
+    if args.all:
+        files = sorted(glob.glob(os.path.join(ROOT_DIR, "data", "test-*.json"))) + sorted(
+            glob.glob(os.path.join(ROOT_DIR, "data", "drills", "*.json"))
+        )
+    else:
+        test_path = os.path.abspath(args.test)
+        if not os.path.isfile(test_path):
+            print(f"Erreur : fichier introuvable : {test_path}", file=sys.stderr)
+            sys.exit(1)
+        files = [test_path]
 
     api_key = ""
     if not args.dry_run:
@@ -193,64 +271,21 @@ def main() -> None:
             sys.exit(1)
         os.makedirs(AUDIO_DIR, exist_ok=True)
 
-    total_clips = 0
-    total_chars = 0
-    to_generate = 0
-    json_updated = False
-
-    for doc in co_docs:
-        doc_id = doc.get("id", "co")
-        segments = doc.get("segments", [])
-        if not segments:
-            continue
-
-        h = doc_hash(segments)
-        rel_mp3 = f"audio/{doc_id}-{h}.mp3"
-        abs_mp3 = os.path.join(ROOT_DIR, rel_mp3.replace("/", os.sep))
-
-        doc_chars = sum(len(s.get("text", "").strip()) for s in segments)
-        chunks_count = sum(len(split_text_for_tts(s.get("text", "").strip())) for s in segments if s.get("text", "").strip())
-        total_clips += chunks_count
-        total_chars += doc_chars
-
-        cached = os.path.isfile(abs_mp3)
-        status = "EN CACHE" if cached else "À GÉNÉRER"
-        print(f"[{status}] {doc_id} -> {rel_mp3} ({len(segments)} réplique(s), {chunks_count} segment(s) TTS, {doc_chars} car.)")
-
-        if not cached:
-            to_generate += 1
-            if not args.dry_run:
-                combined = bytearray()
-                for idx, seg in enumerate(segments):
-                    txt = seg.get("text", "").strip()
-                    if not txt:
-                        continue
-                    sp = seg.get("speaker", "F").strip().upper()
-                    voice_candidates = VOICES["M"] if sp == "M" else VOICES["F"]
-                    for sub_idx, chunk in enumerate(split_text_for_tts(txt)):
-                        mp3_bytes = synthesize_chunk(api_key, voice_candidates, chunk)
-                        if idx == 0 and sub_idx == 0:
-                            combined.extend(mp3_bytes)
-                        else:
-                            combined.extend(strip_id3v2(mp3_bytes))
-                        time.sleep(0.15)
-                with open(abs_mp3, "wb") as out_f:
-                    out_f.write(combined)
-                print(f"  -> Écrit : {rel_mp3} ({len(combined)} octets)")
-
-        if not args.dry_run and doc.get("audioFile") != rel_mp3:
-            doc["audioFile"] = rel_mp3
-            json_updated = True
+    grand_docs = 0
+    grand_clips = 0
+    grand_chars = 0
+    grand_gen = 0
+    for fp in files:
+        d, c, ch, g = process_json_file(fp, api_key, args.dry_run)
+        grand_docs += d
+        grand_clips += c
+        grand_chars += ch
+        grand_gen += g
 
     if args.dry_run:
-        print(f"\nAperçu (--dry-run) : {len(co_docs)} document(s), {total_clips} segment(s) TTS, {total_chars} caractères au total, {to_generate} fichier(s) à générer.")
+        print(f"\nAperçu (--dry-run) : {grand_docs} document(s), {grand_clips} segment(s) TTS, {grand_chars} caractères au total, {grand_gen} fichier(s) à générer.")
     else:
-        if json_updated:
-            with open(test_path, "w", encoding="utf-8") as f:
-                json.dump(test_data, f, ensure_ascii=False, indent=2)
-                f.write("\n")
-            print(f"Mis à jour : {os.path.relpath(test_path, ROOT_DIR)}")
-        print(f"\nTerminé : {to_generate} fichier(s) généré(s), {total_chars} caractères traités.")
+        print(f"\nTerminé : {grand_gen} fichier(s) généré(s) sur {grand_docs} document(s), {grand_chars} caractères traités.")
 
 
 if __name__ == "__main__":
