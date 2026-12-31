@@ -4,16 +4,21 @@
   "skill": "po",
   "title": "PO — Monologue structuré : Consommation responsable",
   "durationMinutes": 20,
-  "prompt": "Sujet : « Faut-il taxer davantage les produits importés de loin pour encourager la consommation locale ? » Préparez un plan en 10 minutes puis présentez votre exposé à voix haute pendant 3 minutes.",
+  "article": {
+    "title": "Produits locaux : l'étiquette écologique suffit-elle à changer nos habitudes ?",
+    "source": "D'après La Chronique Économique (texte calibré B2)",
+    "text": "Si plus de sept consommateurs sur dix affirment vouloir privilégier les produits fabriqués à proximité de chez eux, le passage à l'acte reste freiné par l'écart de prix en caisse. Plusieurs associations proposent désormais de créer une taxe sur les marchandises transportées sur de très longues distances afin de rendre les circuits courts plus compétitifs. Les économistes restent toutefois partagés : certains y voient un levier indispensable pour réduire les émissions liées au fret, tandis que d'autres redoutent une hausse du coût de la vie qui pèserait avant tout sur les foyers les plus modestes."
+  },
+  "prompt": "À partir de ce document, dégagez une problématique puis présentez votre point de vue structuré (10 min de préparation, 3 à 5 min d'exposé à voix haute).",
   "tips": [
-    "Problématique : comment concilier transition écologique et pouvoir d'achat ?",
+    "Problématique exemple : « Dans quelle mesure la fiscalité est-elle le bon outil pour encourager la consommation locale ? »",
     "Argument 1 (Pour) : réduire l'empreinte carbone et soutenir les producteurs locaux.",
-    "Argument 2 (Limite) : risque de hausse des prix pour les ménages modestes.",
-    "Préparez votre réponse à la relance : « Mais tout le monde peut-il payer plus cher ? »"
+    "Argument 2 (Limite / Nuance) : risque de pénaliser les ménages modestes si aucune alternative abordable n'existe.",
+    "Conclusion : proposer une mesure combinée (aides aux producteurs locaux + information claire)."
   ],
   "relances": [
     "Ne pensez-vous pas qu'une taxe pénaliserait surtout les ménages modestes ?",
     "Tous les produits du quotidien peuvent-ils vraiment être fabriqués localement ?",
-    "L'information du consommateur (étiquetage) ne suffirait-elle pas ?"
+    "L'information du consommateur (étiquetage carbone) ne suffirait-elle pas ?"
   ]
 }

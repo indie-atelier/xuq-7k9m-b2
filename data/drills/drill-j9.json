@@ -1,0 +1,70 @@
+{
+  "id": "drill-j9",
+  "day": 9,
+  "skill": "ce",
+  "format": "match3",
+  "title": "CE Exercice 3 (Nouveau format) — 3 avis sur le tourisme durable",
+  "durationMinutes": 25,
+  "intro": "Trois internautes réagissent sur un forum à la question : « Faut-il instaurer des quotas de visiteurs dans les sites touristiques très fréquentés ? » Associez chaque affirmation à la bonne personne.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Nadia",
+      "text": "Habitant près d'un parc naturel pris d'assaut chaque été, je suis favorable à une régulation stricte. Sans réservation préalable, les sentiers s'érodent et la faune disparaît. Certes, cela oblige à planifier ses vacances un peu plus tôt, mais c'est le seul moyen de préserver des lieux fragiles pour nos enfants. Si l'on ne fait rien, il n'y aura bientôt plus rien à admirer."
+    },
+    {
+      "id": "B",
+      "name": "Thomas",
+      "text": "Je comprends l'intention écologique, mais je crains que les quotas ne créent un tourisme réservé aux plus aisés ou aux personnes qui peuvent réserver six mois à l'avance. Dans ma région, beaucoup de petits restaurateurs dépendent de la clientèle de passage. Plutôt que d'interdire l'accès, pourquoi ne pas mieux répartir les congés scolaires et promouvoir des destinations moins connues ?"
+    },
+    {
+      "id": "C",
+      "name": "Élise",
+      "text": "Sur le principe, limiter les entrées ponctuellement en haute saison ne me choque pas, à condition que les habitants locaux restent libres d'y accéder gratuitement. En revanche, une jauge seule ne résout pas tout : il faut aussi investir dans des navettes électriques et sanctionner les incivilités. C'est un ensemble de mesures cohérentes qui fera la différence."
+    }
+  ],
+  "questions": [
+    {
+      "id": "j9-m-1",
+      "points": 1.5,
+      "prompt": "Cette personne redoute que la limitation des visites pénalise les professionnels locaux et l'égalité d'accès.",
+      "answer": "B",
+      "explanation": "Thomas évoque un tourisme réservé aux plus aisés et les petits restaurateurs dépendant de la clientèle de passage."
+    },
+    {
+      "id": "j9-m-2",
+      "points": 1.5,
+      "prompt": "Cette personne accepte l'idée de quotas temporaires si elle s'accompagne d'autres actions concrètes.",
+      "answer": "C",
+      "explanation": "Élise accepte de limiter en haute saison mais demande aussi des navettes électriques et des sanctions contre les incivilités."
+    },
+    {
+      "id": "j9-m-3",
+      "points": 1.5,
+      "prompt": "Cette personne s'appuie sur son vécu quotidien pour soutenir une régulation ferme.",
+      "answer": "A",
+      "explanation": "Nadia habite près d'un parc naturel pris d'assaut chaque été et soutient une régulation stricte."
+    },
+    {
+      "id": "j9-m-4",
+      "points": 1.5,
+      "prompt": "Cette personne propose de modifier le calendrier des vacances comme solution alternative.",
+      "answer": "B",
+      "explanation": "Thomas suggère de « mieux répartir les congés scolaires » plutôt que d'interdire l'accès."
+    },
+    {
+      "id": "j9-m-5",
+      "points": 1.5,
+      "prompt": "Cette personne souhaite que les résidents ne soient pas soumis aux mêmes restrictions financières.",
+      "answer": "C",
+      "explanation": "Élise pose comme condition que « les habitants locaux restent libres d'y accéder gratuitement »."
+    },
+    {
+      "id": "j9-m-6",
+      "points": 1.5,
+      "prompt": "Cette personne estime que la contrainte d'organisation est un faible prix à payer pour protéger la nature.",
+      "answer": "A",
+      "explanation": "Nadia reconnaît qu'il faut planifier plus tôt, mais juge que c'est le seul moyen de préserver les lieux fragiles."
+    }
+  ]
+}

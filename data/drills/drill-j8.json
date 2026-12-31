@@ -1,0 +1,68 @@
+{
+  "id": "drill-j8",
+  "day": 8,
+  "skill": "co",
+  "title": "CO — Opinions & nuances : S'informer sur les réseaux sociaux",
+  "durationMinutes": 20,
+  "maxListens": 2,
+  "audioFile": "",
+  "segments": [
+    {
+      "speaker": "F",
+      "text": "Aujourd'hui dans Décryptage Médias, nous recevons Claire Vasseur, journaliste et chercheuse sur les usages numériques. Claire, faut-il s'alarmer de voir les jeunes s'informer majoritairement via des vidéos courtes sur les réseaux sociaux ?"
+    },
+    {
+      "speaker": "M",
+      "text": "S'alarmer, non, mais rester lucide, certainement. On entend souvent dire que cette génération ne s'intéresse plus à l'actualité. C'est faux : elle consomme même davantage d'informations qu'il y a vingt ans. Ce qui pose problème, c'est la logique des algorithmes qui privilégient l'émotion et l'indignation plutôt que la mise en contexte."
+    },
+    {
+      "speaker": "F",
+      "text": "Les médias traditionnels ont-ils leur part de responsabilité ?"
+    },
+    {
+      "speaker": "M",
+      "text": "En partie, oui. Pendant longtemps, ils ont regardé ces plateformes avec condescendance avant de s'y précipiter sans toujours adapter leur rigueur éditoriale. Heureusement, on voit aujourd'hui des rédactions qui parviennent à produire des formats courts à la fois accessibles et rigoureusement vérifiés."
+    }
+  ],
+  "questions": [
+    {
+      "id": "j8-co-1",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle est la position de l'invitée face à l'information sur les réseaux sociaux ?",
+      "options": [
+        "Elle juge la situation catastrophique et réclame leur interdiction.",
+        "Elle adopte une attitude nuancée : vigilante face aux algorithmes mais non alarmiste.",
+        "Elle estime que les réseaux sociaux sont plus fiables que la presse écrite."
+      ],
+      "answer": 1,
+      "explanation": "Elle dit « S'alarmer, non, mais rester lucide, certainement » et pointe spécifiquement la logique des algorithmes."
+    },
+    {
+      "id": "j8-co-2",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Que réfute-t-elle au sujet des jeunes générations ?",
+      "options": [
+        "L'idée qu'elles se désintéressent de l'actualité.",
+        "Le fait qu'elles utilisent des vidéos courtes.",
+        "Leur sensibilité aux contenus émotionnels."
+      ],
+      "answer": 0,
+      "explanation": "Elle affirme qu'il est faux de dire que cette génération ne s'intéresse plus à l'actualité."
+    },
+    {
+      "id": "j8-co-3",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Que reproche-t-elle aux médias traditionnels par le passé ?",
+      "options": [
+        "D'avoir investi trop tôt dans les réseaux sociaux.",
+        "D'avoir d'abord méprisé ces plateformes avant d'y aller parfois sans assez de rigueur.",
+        "D'avoir refusé toute forme de vérification des faits."
+      ],
+      "answer": 1,
+      "explanation": "« Regarder avec condescendance » est reformulé par « mépriser », suivi d'une précipitation sans toujours adapter la rigueur."
+    }
+  ]
+}

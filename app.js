@@ -1,9 +1,11 @@
 (() => {
   const TEST_PATH = "data/test-01.json";
   const PROGRAM_PATH = "data/program-30d.json";
+  const TOOLBOX_PATH = "data/toolbox-b2.json";
 
   let testData = null;
   let programData = null;
+  let toolboxData = null;
   let profile = null;
   let state = null;
   let activeDay = null;
@@ -164,6 +166,7 @@
     });
     if (tabName === "home") renderHome();
     if (tabName === "drill") renderDrill();
+    if (tabName === "toolbox") renderToolbox();
     if (tabName === "errors") renderErrors();
     if (tabName === "bilan") renderBilan();
     if (tabName === "options") renderOptions();
@@ -273,16 +276,23 @@
     saveProfileNow();
 
     if (dayObj.targetType === "test") {
-      if (dayObj.targetId === "test-01") {
+      try {
+        const resp = await fetch(`data/${dayObj.targetId}.json`);
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        testData = await resp.json();
+        state = loadState(testData);
         activeDrill = {
-          id: "test-01",
+          id: testData.id,
           day: dayObj.day,
           skill: "exam",
           title: testData.title,
         };
         activeExamSection = "co";
+        updateBadges();
         switchTab("drill");
-      } else {
+      } catch (err) {
+        window.DelphieStorage.addLog(profile, "warn", `Examen ${dayObj.targetId} indisponible`, err?.message);
+        saveProfileNow();
         activeDrill = {
           id: dayObj.targetId,
           day: dayObj.day,
@@ -346,7 +356,9 @@
         "./icon.svg",
         "./manifest.webmanifest",
         "./data/program-30d.json",
+        "./data/toolbox-b2.json",
         "./data/test-01.json",
+        "./data/test-02.json",
       ]);
 
       for (const doc of testData?.sections?.co?.documents || []) {
@@ -373,7 +385,7 @@
       offlineState.total = list.length;
       if (onProgress) onProgress();
 
-      const cache = "caches" in window ? await caches.open("delphie-v2") : null;
+      const cache = "caches" in window ? await caches.open("delphie-v3") : null;
       for (const u of list) {
         const resp = await fetch(u, { cache: "reload" });
         if (resp.ok && cache) {
@@ -692,7 +704,14 @@
 
     for (const doc of section.documents) {
       html += `<div class="card"><h3>${escapeHtml(doc.title)} <span class="pill">${doc.points} pts</span></h3>`;
-      html += `<div class="reading-text">${doc.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}</div>`;
+      if (doc.format === "match3" && Array.isArray(doc.speakers)) {
+        if (doc.intro) html += `<p class="muted">${escapeHtml(doc.intro)}</p>`;
+        html += `<div class="grid-2">${doc.speakers
+          .map((sp) => `<div class="reading-text"><strong>${escapeHtml(sp.id)} — ${escapeHtml(sp.name)}</strong><p style="margin-top:0.35rem;">${escapeHtml(sp.text)}</p></div>`)
+          .join("")}</div>`;
+      } else if (Array.isArray(doc.paragraphs)) {
+        html += `<div class="reading-text">${doc.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}</div>`;
+      }
 
       for (const q of doc.questions) {
         const chosen = state.ce.answers[q.id];
@@ -707,6 +726,19 @@
               <label class="option-label">
                 <input type="radio" name="${escapeHtml(q.id)}" data-qtype="qcm" value="${idx}" ${checked} ${disabled}>
                 <span>${escapeHtml(opt)}</span>
+              </label>
+            `;
+          });
+          html += `</div>`;
+        } else if (q.type === "match3" && Array.isArray(doc.speakers)) {
+          const disabled = state.ce.submitted ? "disabled" : "";
+          html += `<div class="options" style="flex-direction:row;flex-wrap:wrap;gap:0.75rem;">`;
+          doc.speakers.forEach((sp) => {
+            const checked = chosen === sp.id ? "checked" : "";
+            html += `
+              <label class="option-label">
+                <input type="radio" name="${escapeHtml(q.id)}" data-qtype="match3" value="${escapeHtml(sp.id)}" ${checked} ${disabled}>
+                <span>${escapeHtml(sp.id)} — ${escapeHtml(sp.name)}</span>
               </label>
             `;
           });
@@ -730,7 +762,14 @@
 
         if (state.ce.submitted) {
           const isOk = chosen === q.answer;
-          const expectedLabel = q.type === "qcm" ? q.options[q.answer] : (q.answer ? "Vrai" : "Faux");
+          let expectedLabel = "";
+          if (q.type === "qcm") expectedLabel = q.options[q.answer];
+          else if (q.type === "match3") {
+            const sp = (doc.speakers || []).find((s) => s.id === q.answer);
+            expectedLabel = sp ? `${sp.id} — ${sp.name}` : String(q.answer);
+          } else {
+            expectedLabel = q.answer ? "Vrai" : "Faux";
+          }
           html += `
             <div class="feedback ${isOk ? "ok" : "err"}">
               <strong>${isOk ? "Correct" : "Incorrect"}</strong> — Réponse attendue : <em>${escapeHtml(expectedLabel)}</em>.<br>
@@ -762,7 +801,9 @@
     panel.querySelectorAll("input[type='radio']").forEach((inp) => {
       inp.addEventListener("change", (e) => {
         const qtype = e.target.dataset.qtype;
-        state.ce.answers[e.target.name] = qtype === "tf" ? e.target.value === "true" : Number(e.target.value);
+        if (qtype === "tf") state.ce.answers[e.target.name] = e.target.value === "true";
+        else if (qtype === "match3") state.ce.answers[e.target.name] = e.target.value;
+        else state.ce.answers[e.target.name] = Number(e.target.value);
         saveState();
       });
     });
@@ -787,8 +828,8 @@
               skill: "ce",
               type: q.type,
               prompt: q.prompt,
-              options: q.options || null,
-              answer: q.answer,
+              options: q.options || (q.type === "match3" ? (doc.speakers || []).map((s) => `${s.id} — ${s.name}`) : null),
+              answer: q.type === "match3" ? (doc.speakers || []).findIndex((s) => s.id === q.answer) : q.answer,
               justificationModel: q.justificationModel || null,
               explanation: q.explanation,
             });
@@ -1090,6 +1131,7 @@
         if (drillState.submitted && drillState.answers[q.id] === q.answer) score += q.points;
       }
 
+      const isMatch3 = activeDrill.format === "match3" && Array.isArray(activeDrill.speakers);
       const contentHtml =
         activeDrill.skill === "co"
           ? `
@@ -1104,13 +1146,27 @@
               ${activeDrill.segments.map((s) => `<p><strong>${s.speaker === "F" ? "Animatrice" : "Invité"} :</strong> ${escapeHtml(s.text)}</p>`).join("")}
             </details>
           `
+          : isMatch3
+          ? `
+            ${activeDrill.intro ? `<p class="muted">${escapeHtml(activeDrill.intro)}</p>` : ""}
+            <div class="grid-2">
+              ${activeDrill.speakers
+                .map((sp) => `<div class="reading-text"><strong>${escapeHtml(sp.id)} — ${escapeHtml(sp.name)}</strong><p style="margin-top:0.35rem;">${escapeHtml(sp.text)}</p></div>`)
+                .join("")}
+            </div>
+          `
           : `<div class="reading-text">${activeDrill.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}</div>`;
 
       const questionsHtml = activeDrill.questions
         .map((q, idx) => {
           const chosen = drillState.answers[q.id];
           let optionsHtml = "";
-          if (q.type === "tf") {
+          if (isMatch3) {
+            const disabled = drillState.submitted ? "disabled" : "";
+            optionsHtml = `<div style="display:flex;flex-wrap:wrap;gap:0.75rem;">${activeDrill.speakers
+              .map((sp) => `<label class="option-label"><input type="radio" name="drill-${q.id}" value="${escapeHtml(sp.id)}" ${chosen === sp.id ? "checked" : ""} ${disabled}> ${escapeHtml(sp.id)} — ${escapeHtml(sp.name)}</label>`)
+              .join("")}</div>`;
+          } else if (q.type === "tf") {
             const disabled = drillState.submitted ? "disabled" : "";
             optionsHtml = `
               <label class="option-label"><input type="radio" name="drill-${q.id}" value="true" ${chosen === true ? "checked" : ""} ${disabled}> Vrai</label>
@@ -1129,7 +1185,13 @@
           let feedbackHtml = "";
           if (drillState.submitted) {
             const ok = chosen === q.answer;
-            const expectedLabel = q.type === "qcm" ? q.options[q.answer] : q.answer ? "Vrai" : "Faux";
+            let expectedLabel = "";
+            if (isMatch3) {
+              const sp = activeDrill.speakers.find((s) => s.id === q.answer);
+              expectedLabel = sp ? `${sp.id} — ${sp.name}` : String(q.answer);
+            } else {
+              expectedLabel = q.type === "qcm" ? q.options[q.answer] : q.answer ? "Vrai" : "Faux";
+            }
             feedbackHtml = `
               <div class="feedback ${ok ? "ok" : "err"}">
                 <strong>${ok ? "Correct" : "Incorrect"}</strong> — Attendu : <em>${escapeHtml(expectedLabel)}</em><br>
@@ -1177,7 +1239,8 @@
         inp.addEventListener("change", (e) => {
           const qid = e.target.name.replace("drill-", "");
           const q = activeDrill.questions.find((item) => item.id === qid);
-          drillState.answers[qid] = q?.type === "tf" ? e.target.value === "true" : Number(e.target.value);
+          if (isMatch3) drillState.answers[qid] = e.target.value;
+          else drillState.answers[qid] = q?.type === "tf" ? e.target.value === "true" : Number(e.target.value);
           profile.drills[activeDrill.id] = drillState;
           saveProfileNow();
         });
@@ -1196,10 +1259,10 @@
               sourceId: activeDrill.id,
               sourceTitle: activeDrill.title,
               skill: activeDrill.skill,
-              type: q.type,
+              type: isMatch3 ? "qcm" : q.type,
               prompt: q.prompt,
-              options: q.options || null,
-              answer: q.answer,
+              options: isMatch3 ? activeDrill.speakers.map((s) => `${s.id} — ${s.name}`) : (q.options || null),
+              answer: isMatch3 ? activeDrill.speakers.findIndex((s) => s.id === q.answer) : q.answer,
               justificationModel: q.justificationModel || null,
               explanation: q.explanation,
             });
@@ -1226,6 +1289,12 @@
       const lower = text.toLowerCase();
       const foundConnectors = (activeDrill.targetConnectors || []).filter((c) => lower.includes(c.toLowerCase()));
       const isDone = Boolean(profile.program.completedDays[String(activeDrill.day)]);
+      const metaPills = [
+        activeDrill.genre ? `Genre : ${activeDrill.genre}` : null,
+        activeDrill.sender ? `Émetteur : ${activeDrill.sender}` : null,
+        activeDrill.recipient ? `Destinataire : ${activeDrill.recipient}` : null,
+        activeDrill.register ? `Registre : ${activeDrill.register}` : null,
+      ].filter(Boolean);
 
       panel.innerHTML = `
         <div class="card">
@@ -1233,6 +1302,7 @@
             <h2 style="margin:0;">Jour ${activeDrill.day} — ${escapeHtml(activeDrill.title)}</h2>
             <button class="btn" id="drill-back-home" type="button">← Parcours 30j</button>
           </div>
+          ${metaPills.length ? `<div class="connector-chips">${metaPills.map((m) => `<span class="pill">${escapeHtml(m)}</span>`).join("")}</div>` : ""}
           <div class="reading-text"><p>${escapeHtml(activeDrill.prompt)}</p></div>
           <ul>${(activeDrill.tips || []).map((t) => `<li class="muted">${escapeHtml(t)}</li>`).join("")}</ul>
           <div style="display:flex;justify-content:space-between;align-items:center;margin:0.5rem 0;">
@@ -1278,13 +1348,23 @@
 
     if (activeDrill.skill === "po") {
       const isDone = Boolean(profile.program.completedDays[String(activeDrill.day)]);
+      const articleHtml = activeDrill.article
+        ? `
+          <div class="reading-text">
+            <strong>${escapeHtml(activeDrill.article.title)}</strong>
+            ${activeDrill.article.source ? `<div class="muted" style="font-size:0.82rem;margin-bottom:0.4rem;">${escapeHtml(activeDrill.article.source)}</div>` : ""}
+            <p>${escapeHtml(activeDrill.article.text)}</p>
+          </div>
+        `
+        : "";
       panel.innerHTML = `
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
             <h2 style="margin:0;">Jour ${activeDrill.day} — ${escapeHtml(activeDrill.title)}</h2>
             <button class="btn" id="drill-back-home" type="button">← Parcours 30j</button>
           </div>
-          <div class="reading-text"><p>${escapeHtml(activeDrill.prompt)}</p></div>
+          ${articleHtml}
+          <p><strong>Consigne :</strong> ${escapeHtml(activeDrill.prompt)}</p>
           <h3>Pistes de plan</h3>
           <ul>${(activeDrill.tips || []).map((t) => `<li class="muted">${escapeHtml(t)}</li>`).join("")}</ul>
           <h3>Questions de relance (après votre exposé)</h3>
@@ -1306,6 +1386,47 @@
         renderDrill();
       });
     }
+  }
+
+  function renderToolbox() {
+    const panel = document.getElementById("panel-toolbox");
+    if (!panel) return;
+    if (!toolboxData?.sections?.length) {
+      panel.innerHTML = `<div class="card"><h2>Fiches B2</h2><p class="muted">Fiches en cours de chargement…</p></div>`;
+      return;
+    }
+
+    const sectionsHtml = toolboxData.sections
+      .map(
+        (sec) => `
+          <div class="card">
+            <h3>${escapeHtml(sec.title)}</h3>
+            <div class="grid-2">
+              ${sec.groups
+                .map(
+                  (g) => `
+                    <div class="reading-text" style="margin-bottom:0;">
+                      <strong>${escapeHtml(g.label)}</strong>
+                      <ul style="margin:0.4rem 0 0;padding-left:1.2rem;">
+                        ${g.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
+                      </ul>
+                    </div>
+                  `
+                )
+                .join("")}
+            </div>
+          </div>
+        `
+      )
+      .join("");
+
+    panel.innerHTML = `
+      <div class="card">
+        <h2 style="margin:0;">${escapeHtml(toolboxData.title)}</h2>
+        <p class="muted" style="margin:0.25rem 0 0;">${escapeHtml(toolboxData.subtitle || "")}</p>
+      </div>
+      ${sectionsHtml}
+    `;
   }
 
   function renderErrors() {
@@ -1580,6 +1701,7 @@
   function renderAllPanels() {
     renderHome();
     renderDrill();
+    renderToolbox();
     renderErrors();
     renderBilan();
     renderOptions();
@@ -1628,10 +1750,15 @@
       profile = externalLoaded;
     }
 
-    const [testResp, progResp] = await Promise.all([fetch(TEST_PATH), fetch(PROGRAM_PATH)]);
+    const [testResp, progResp, boxResp] = await Promise.all([
+      fetch(TEST_PATH),
+      fetch(PROGRAM_PATH),
+      fetch(TOOLBOX_PATH),
+    ]);
     if (!testResp.ok) throw new Error(`Impossible de charger ${TEST_PATH}`);
     testData = await testResp.json();
     programData = progResp.ok ? await progResp.json() : { days: [] };
+    toolboxData = boxResp.ok ? await boxResp.json() : null;
     state = loadState(testData);
     window.DelphieStorage.addLog(profile, "info", "Démarrage Delphie", `${testData.id} (${programData.days?.length || 0} jours)`);
 

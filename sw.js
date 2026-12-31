@@ -1,4 +1,4 @@
-const CACHE_NAME = "delphie-v2";
+const CACHE_NAME = "delphie-v3";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -8,11 +8,18 @@ const PRECACHE_URLS = [
   "./icon.svg",
   "./manifest.webmanifest",
   "./data/program-30d.json",
+  "./data/toolbox-b2.json",
   "./data/test-01.json",
+  "./data/test-02.json",
   "./data/drills/drill-j2.json",
   "./data/drills/drill-j3.json",
   "./data/drills/drill-j4.json",
-  "./data/drills/drill-j5.json"
+  "./data/drills/drill-j5.json",
+  "./data/drills/drill-j8.json",
+  "./data/drills/drill-j9.json",
+  "./data/drills/drill-j10.json",
+  "./data/drills/drill-j11.json",
+  "./data/drills/drill-j12.json"
 ];
 
 self.addEventListener("install", (event) => {

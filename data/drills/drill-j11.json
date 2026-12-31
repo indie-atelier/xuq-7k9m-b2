@@ -1,0 +1,23 @@
+{
+  "id": "drill-j11",
+  "day": 11,
+  "skill": "po",
+  "title": "PO — Débat & relances : L'IA au travail",
+  "durationMinutes": 20,
+  "article": {
+    "title": "L'intelligence artificielle : assistant précieux ou menace pour nos compétences ?",
+    "source": "D'après Le Courrier Numérique (texte calibré B2)",
+    "text": "En quelques années, les outils d'intelligence artificielle se sont invités dans les bureaux : rédaction de synthèses, traduction instantanée, analyse de données. Pour les entreprises, le gain de temps est spectaculaire et permettrait aux salariés de se concentrer sur des tâches plus créatives. Cependant, plusieurs syndicats et formateurs tirent la sonnette d'alarme : à force de déléguer l'écriture ou la réflexion initiale à une machine, les jeunes diplômés risquent de perdre leur esprit critique et leur capacité d'apprentissage en profondeur."
+  },
+  "prompt": "Préparez un plan rapide (5 à 10 min) à partir de cet article, présentez votre point de vue (3 min), puis répondez à voix haute aux 3 relances ci-dessous sans contredire votre thèse.",
+  "tips": [
+    "Dégagez la problématique : « L'automatisation par l'IA enrichit-elle le travail humain ou appauvrit-elle nos compétences ? »",
+    "Utilisez des formules de concession (« Je reconnais que… toutefois… ») lors des relances.",
+    "Appuyez vos réponses sur un exemple concret (école, médecine, rédaction, service client)."
+  ],
+  "relances": [
+    "N'a-t-on pas déjà eu la même peur avec la calculatrice ou Internet, sans que cela détruise l'intelligence humaine ?",
+    "Si un salarié produit deux fois plus vite grâce à l'IA, les entreprises ne vont-elles pas simplement supprimer des postes ?",
+    "Faut-il interdire l'IA dans les universités ou au contraire apprendre à l'utiliser de façon critique ?"
+  ]
+}

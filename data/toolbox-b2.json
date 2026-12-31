@@ -1,0 +1,124 @@
+{
+  "title": "Boîte à outils DELF B2",
+  "subtitle": "Connecteurs, actes de parole, formules de lettre formelle et stratégies Jour J",
+  "sections": [
+    {
+      "id": "opinion",
+      "title": "1. Opinion, certitude & doute",
+      "groups": [
+        {
+          "label": "Donner son avis (nuancé ou affirmé)",
+          "items": [
+            "À mon sens / Selon moi / En ce qui me concerne…",
+            "J'ai le sentiment que / Il me semble que… (+ indicatif)",
+            "Force est de constater que… / On ne peut nier que…",
+            "Il va de soi que… / Il est indéniable que…"
+          ]
+        },
+        {
+          "label": "Exprimer le doute ou la réserve (+ subjonctif)",
+          "items": [
+            "Je ne suis pas persuadé(e) que… (+ subjonctif)",
+            "Je doute fort que… (+ subjonctif)",
+            "Il n'est pas certain que… (+ subjonctif)",
+            "Rien ne prouve que… (+ subjonctif)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concession",
+      "title": "2. Accord, désaccord nuancé & concession",
+      "groups": [
+        {
+          "label": "Concéder avant de nuancer (très valorisé en B2)",
+          "items": [
+            "Certes, … mais / toutefois…",
+            "Bien que / Quoique (+ subjonctif), …",
+            "Malgré / En dépit de (+ nom), …",
+            "Je reconnais que…, cependant…"
+          ]
+        },
+        {
+          "label": "Exprimer un désaccord poli à l'oral (Débat PO)",
+          "items": [
+            "Je comprends votre point de vue, toutefois…",
+            "Je ne partage pas tout à fait cette analyse car…",
+            "Ce n'est pas si simple : il faut aussi tenir compte de…",
+            "Permettez-moi de nuancer ce propos…"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connectors",
+      "title": "3. Connecteurs logiques (PE & PO)",
+      "groups": [
+        {
+          "label": "Structurer (Intro → Développement → Conclusion)",
+          "items": [
+            "Dans un premier temps / Tout d'abord / En premier lieu",
+            "Par ailleurs / De plus / En outre / De surcroît",
+            "En revanche / À l'inverse / Toutefois / Néanmoins",
+            "Par conséquent / Dès lors / C'est pourquoi / Ainsi",
+            "En somme / En définitive / Pour conclure"
+          ]
+        },
+        {
+          "label": "Illustrer & poser une hypothèse",
+          "items": [
+            "À titre d'exemple / Notamment / Tel est le cas de…",
+            "À condition que (+ subjonctif) / Pourvu que (+ subjonctif)",
+            "Si + imparfait → conditionnel présent (hypothèse B2)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pe-genres",
+      "title": "4. Les 4 genres de PE & la lettre formelle",
+      "groups": [
+        {
+          "label": "Analyser la consigne avant d'écrire",
+          "items": [
+            "Qui écrit ? (citoyen, salarié, parent d'élève, lecteur…)",
+            "À qui ? (maire, directeur, rédaction, internautes…)",
+            "Quel format ? (Lettre formelle, Courrier des lecteurs, Forum, Article critique)",
+            "Objectif : au moins 250 mots, 3 paragraphes clairs, registre adapté."
+          ]
+        },
+        {
+          "label": "Formules clés de la lettre formelle",
+          "items": [
+            "Appel : Madame la Maire, / Monsieur le Directeur,",
+            "Entrée en matière : Je me permets de vous écrire afin d'attirer votre attention sur…",
+            "Proposition : Il serait souhaitable de… / Je vous serais reconnaissant(e) d'envisager…",
+            "Clôture : Je vous prie d'agréer, Madame/Monsieur, l'expression de mes salutations distinguées."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategies",
+      "title": "5. Réflexes Jour J (Nouveau format B2)",
+      "groups": [
+        {
+          "label": "CO & CE (100 % QCM)",
+          "items": [
+            "La bonne réponse est presque toujours une reformulation (synonyme), rarement le mot exact du texte.",
+            "Méfiez-vous des distracteurs qui exagèrent (« uniquement », « toujours », « refuse »).",
+            "En CO : lisez les questions AVANT l'écoute et notez les chiffres, noms et changements d'avis.",
+            "En CE Exercice 3 (3 avis) : soulignez la position globale de chaque personne (Pour / Contre / Nuancé) avant d'associer."
+          ]
+        },
+        {
+          "label": "PE & PO",
+          "items": [
+            "En PE : gardez 5 minutes à la fin pour relire les accords, les temps et le compteur de mots.",
+            "En PO : dégagez une problématique claire à partir de l'article déclencheur, ne lisez pas vos notes, et anticipez 2 contre-arguments."
+          ]
+        }
+      ]
+    }
+  ]
+}
