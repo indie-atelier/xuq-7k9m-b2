@@ -2,18 +2,22 @@
   "id": "drill-j12",
   "day": 12,
   "skill": "co",
-  "title": "CO Exercice 3 (1 écoute) — 2 chroniques courtes : Vie quotidienne",
+  "title": "CO Exercice 3 (1 écoute) — 3 chroniques courtes : Nouveaux usages du quotidien",
   "durationMinutes": 20,
   "maxListens": 1,
-  "audioFile": "audio/drill-j12-a83e613c15161668.mp3",
+  "audioFile": "audio/drill-j12-e9aee188602e9a20.mp3",
   "segments": [
     {
       "speaker": "F",
-      "text": "Chronique 1 — Le succès des bibliothèques d'objets. Plutôt que d'acheter une perceuse qui ne servira que dix minutes par an, de plus en plus de citadins s'abonnent à des bibliothèques d'objets. Moyennant une cotisation modique, on y emprunte aussi bien un appareil à raclette qu'une tente de camping. Selon les fondateurs, l'intérêt n'est pas seulement financier ou écologique : ces lieux recréent du lien entre voisins qui échangent volontiers des conseils de bricolage."
+      "text": "Chronique 1 — Le succès des bibliothèques d'objets. Plutôt que d'acheter une perceuse qui ne servira que dix minutes par an, de plus en plus de citadins s'abonnent à des bibliothèques d'objets. Moyennant une cotisation annuelle modique, on y emprunte aussi bien un appareil à raclette qu'une tente de camping ou une machine à coudre. Selon les fondateurs, l'intérêt n'est pas seulement financier ou écologique : ces lieux recréent du lien entre voisins qui échangent volontiers des conseils de bricolage."
     },
     {
       "speaker": "M",
-      "text": "Chronique 2 — La semaine de quatre jours à l'essai. Après six mois d'expérimentation dans une PME de Lyon, le bilan de la semaine de quatre jours sans baisse de salaire surprend même les plus sceptiques. L'absentéisme a chuté d'un tiers et la productivité est restée stable grâce à la suppression des réunions inutiles. Seul bémol relevé par la direction : la nécessité de réorganiser les permanences pour continuer à répondre aux clients le vendredi."
+      "text": "Chronique 2 — La semaine de quatre jours à l'essai. Après six mois d'expérimentation dans une PME de Lyon, le bilan de la semaine de quatre jours sans baisse de salaire surprend même les plus sceptiques. L'absentéisme a chuté d'un tiers et la productivité est restée stable grâce à la suppression des réunions jugées inutiles. Seul bémol relevé par la direction : la nécessité de réorganiser les permanences par roulement pour continuer à répondre aux clients le vendredi."
+    },
+    {
+      "speaker": "F",
+      "text": "Chronique 3 — La consigne de boîtes réutilisables pour les plats à emporter. Pour réduire les montagnes d'emballages jetables à l'heure du déjeuner, une vingtaine de restaurateurs d'un quartier d'affaires proposent désormais des contenants en verre consignés. Le client paie deux euros de caution récupérés dès qu'il rend la boîte dans n'importe quel restaurant partenaire. Le taux de retour dépasse déjà 75 %, même si certains salariés oublient encore de rapporter leurs boîtes laissées au bureau."
     }
   ],
   "questions": [
@@ -24,50 +28,76 @@
       "prompt": "Chronique 1 — Outre les économies et l'écologie, quel autre avantage des bibliothèques d'objets est souligné ?",
       "options": [
         "Elles remplacent totalement les magasins de bricolage.",
-        "Elles favorisent les échanges et la convivialité entre habitants du quartier.",
-        "Elles sont entièrement gratuites pour tous les citoyens."
+        "Elles sont entièrement gratuites pour tous les citoyens.",
+        "Elles favorisent les échanges et la convivialité entre habitants du quartier."
       ],
-      "answer": 1,
-      "explanation": "La chronique mentionne qu'elles « recréent du lien entre voisins qui échangent volontiers des conseils »."
-    },
-    {
-      "id": "j12-co-1b",
-      "type": "qcm",
-      "points": 2,
-      "prompt": "Chronique 1 — Comment accède-t-on aux objets proposés par ces bibliothèques ?",
-      "options": [
-        "En payant un petit abonnement.",
-        "En laissant obligatoirement un objet personnel en échange.",
-        "Uniquement sur présentation d'un justificatif de faibles revenus."
-      ],
-      "answer": 0,
-      "explanation": "Les citadins s'abonnent « moyennant une cotisation modique »."
+      "answer": 2,
+      "explanation": "Elles recréent du lien entre voisins qui échangent volontiers des conseils."
     },
     {
       "id": "j12-co-2",
       "type": "qcm",
       "points": 2,
-      "prompt": "Chronique 2 — Comment la PME a-t-elle maintenu sa productivité sur quatre jours ?",
+      "prompt": "Chronique 1 — Comment accède-t-on aux objets proposés ?",
       "options": [
-        "En réduisant les salaires de 20 %.",
-        "En allongeant les journées jusqu'à minuit.",
-        "En éliminant les réunions jugées superflues."
+        "En donnant un objet personnel en échange.",
+        "En réglant une petite cotisation annuelle.",
+        "Uniquement sur justificatif de faibles revenus."
       ],
-      "answer": 2,
-      "explanation": "La productivité est restée stable « grâce à la suppression des réunions inutiles »."
+      "answer": 1,
+      "explanation": "On y emprunte des objets moyennant une cotisation annuelle modique."
     },
     {
       "id": "j12-co-3",
       "type": "qcm",
       "points": 2,
-      "prompt": "Chronique 2 — Quelle difficulté la direction a-t-elle dû gérer ?",
+      "prompt": "Chronique 2 — Comment la PME a-t-elle maintenu sa productivité sur quatre jours ?",
       "options": [
-        "Une hausse importante de l'absentéisme.",
-        "L'organisation du service client le vendredi.",
-        "Le refus des salariés de participer à l'essai."
+        "En réduisant les salaires de 20 %.",
+        "En éliminant les réunions jugées superflues.",
+        "En embauchant 30 % de personnel supplémentaire."
       ],
       "answer": 1,
-      "explanation": "Le seul bémol concerne « la nécessité de réorganiser les permanences pour continuer à répondre aux clients le vendredi »."
+      "explanation": "La productivité est restée stable grâce à la suppression des réunions jugées inutiles."
+    },
+    {
+      "id": "j12-co-4",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Chronique 2 — Quelle difficulté la direction a-t-elle dû gérer ?",
+      "options": [
+        "Le refus des salariés de participer à l'expérimentation.",
+        "Une hausse importante de l'absentéisme.",
+        "L'organisation des permanences pour assurer le service client le vendredi."
+      ],
+      "answer": 2,
+      "explanation": "Il a fallu réorganiser les permanences par roulement pour continuer à répondre aux clients le vendredi."
+    },
+    {
+      "id": "j12-co-5",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Chronique 3 — Où le client peut-il rapporter sa boîte en verre consignée ?",
+      "options": [
+        "Dans n'importe quel établissement participant au réseau.",
+        "Exclusivement dans une borne installée à la mairie.",
+        "Uniquement dans le restaurant où il a acheté son repas."
+      ],
+      "answer": 0,
+      "explanation": "La caution est récupérée dès qu'il rend la boîte dans n'importe quel restaurant partenaire."
+    },
+    {
+      "id": "j12-co-6",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Chronique 3 — Quelle petite limite est encore observée ?",
+      "options": [
+        "Certains clients oublient leurs boîtes sur leur lieu de travail.",
+        "Les boîtes en verre se cassent trop facilement dans les sacs.",
+        "Le montant de la caution est jugé trop élevé par les restaurateurs."
+      ],
+      "answer": 0,
+      "explanation": "Certains salariés oublient encore de rapporter leurs boîtes laissées au bureau."
     }
   ]
 }

@@ -2,34 +2,34 @@
   "id": "drill-j2",
   "day": 2,
   "skill": "co",
-  "title": "CO ciblée — Le droit à la déconnexion",
+  "title": "CO ciblée — Le droit à la déconnexion en entreprise",
   "durationMinutes": 20,
   "maxListens": 2,
-  "audioFile": "audio/drill-j2-8ec184f4438b3ff8.mp3",
+  "audioFile": "audio/drill-j2-fd8d709e34e495ea.mp3",
   "segments": [
     {
       "speaker": "F",
-      "text": "Bienvenue dans notre chronique Travail & Société. Ce matin, nous nous demandons si le droit à la déconnexion est réellement appliqué dans les entreprises françaises. Pour y répondre, nous recevons Julien Moreau, consultant en organisation du travail."
+      "text": "Bienvenue dans notre chronique Travail & Société. Ce matin, nous nous demandons si le droit à la déconnexion est réellement appliqué dans les entreprises françaises. Pour y répondre, nous recevons Julien Moreau, consultant en organisation du travail. Bonjour Julien."
     },
     {
       "speaker": "M",
-      "text": "Bonjour. Sur le papier, la loi existe depuis plusieurs années et oblige les entreprises de plus de cinquante salariés à négocier des chartes. Pourtant, dans la pratique, près d'un cadre sur deux déclare encore consulter ses messages professionnels le soir ou le week-end."
+      "text": "Bonjour. Sur le papier, la loi existe depuis 2017 et oblige les entreprises de plus de cinquante salariés à négocier des chartes ou des accords collectifs sur le sujet. Pourtant, dans la pratique, les dernières enquêtes montrent que près d'un cadre sur deux déclare encore consulter ses courriels ou ses messageries professionnelles le soir, le week-end ou même pendant ses congés."
     },
     {
       "speaker": "F",
-      "text": "Comment expliquer ce décalage entre la règle et la réalité ?"
+      "text": "Comment expliquer un tel décalage entre la règle légale et la réalité du quotidien ?"
     },
     {
       "speaker": "M",
-      "text": "Il ne s'agit pas seulement d'une pression explicite de la hiérarchie. Souvent, la surcharge de travail pousse les salariés à anticiper la journée du lendemain par crainte d'être débordés. De plus, sans exemplarité des managers, une charte reste purement symbolique."
+      "text": "Il ne s'agit pas uniquement d'une pression explicite de la hiérarchie, même si cela existe encore dans certains secteurs très compétitifs. Très souvent, c'est la surcharge de travail chronique qui pousse les salariés à anticiper la journée du lendemain par crainte d'être débordés dès huit heures du matin. À cela s'ajoute un facteur décisif : l'exemplarité des managers. Si un directeur envoie des messages à vingt-deux heures en précisant « pas besoin de répondre ce soir », ses équipes ressentent malgré tout une pression implicite et une charte reste alors purement symbolique."
     },
     {
       "speaker": "F",
-      "text": "Certaines entreprises ont-elles trouvé des solutions efficaces ?"
+      "text": "Certaines entreprises ont-elles tout de même trouvé des solutions concrètes qui fonctionnent ?"
     },
     {
       "speaker": "M",
-      "text": "Oui, celles qui activent techniquement l'envoi différé des courriels après dix-neuf heures ou qui réorganisent les réunions en journée obtiennent de bien meilleurs résultats que celles qui se contentent d'un simple rappel par affiche."
+      "text": "Oui, et elles combinent généralement technique et organisation. Celles qui activent techniquement l'envoi différé des courriels après dix-neuf heures — de sorte que le message n'arrive qu'à huit heures le lendemain —, qui limitent les réunions tardives et qui ajustent réellement la charge de travail obtiennent de bien meilleurs résultats que celles qui se contentent d'un simple rappel par affiche dans les couloirs. En somme, on ne déconnecte vraiment que lorsqu'on a le sentiment d'avoir pu terminer l'essentiel de son travail durant la journée."
     }
   ],
   "questions": [
@@ -39,38 +39,77 @@
       "points": 2,
       "prompt": "Que constate Julien Moreau concernant l'application du droit à la déconnexion ?",
       "options": [
-        "Il est désormais respecté par la quasi-totalité des cadres.",
         "Près de la moitié des cadres consultent encore leurs messages hors horaires.",
-        "La loi n'oblige aucune entreprise à rédiger de charte."
+        "Il est désormais respecté par la quasi-totalité des cadres.",
+        "La loi n'oblige aucune entreprise à négocier de charte."
       ],
-      "answer": 1,
-      "explanation": "Il précise que près d'un cadre sur deux consulte encore ses messages le soir ou le week-end."
+      "answer": 0,
+      "explanation": "Près d'un cadre sur deux consulte encore ses messages le soir, le week-end ou en congés."
     },
     {
       "id": "j2-co-2",
       "type": "qcm",
       "points": 2,
-      "prompt": "Pourquoi les salariés restent-ils connectés selon le consultant ?",
+      "prompt": "Quelles entreprises sont légalement tenues de négocier des règles de déconnexion ?",
       "options": [
-        "Uniquement parce que leurs supérieurs l'exigent par écrit.",
-        "Pour éviter d'être débordés le lendemain et par manque d'exemplarité des managers.",
-        "Parce que les outils de messagerie ne permettent pas de désactiver les notifications."
+        "Uniquement les grandes entreprises cotées en Bourse.",
+        "Toutes les entreprises, quelle que soit leur taille.",
+        "Les entreprises employant plus de cinquante salariés."
       ],
-      "answer": 1,
-      "explanation": "Il cite la crainte d'être débordé face à la surcharge et l'absence d'exemplarité des managers."
+      "answer": 2,
+      "explanation": "La loi oblige les entreprises de plus de cinquante salariés à négocier des chartes ou accords."
     },
     {
       "id": "j2-co-3",
       "type": "qcm",
       "points": 2,
-      "prompt": "Quelle mesure juge-t-il la plus efficace ?",
+      "prompt": "Pourquoi de nombreux salariés consultent-ils leurs messages le soir selon le consultant ?",
       "options": [
-        "Coller des affiches de sensibilisation dans les couloirs.",
-        "Interdire totalement le télétravail.",
-        "Mettre en place des outils techniques (envoi différé) et réorganiser les réunions."
+        "Uniquement parce que leurs supérieurs l'exigent par écrit.",
+        "Parce que les messageries ne permettent pas de couper les notifications.",
+        "Parce qu'ils redoutent d'être submergés le lendemain face à leur charge de travail."
       ],
       "answer": 2,
-      "explanation": "Il oppose les mesures techniques et organisationnelles aux simples rappels par affiche."
+      "explanation": "La surcharge chronique les pousse à anticiper le lendemain par crainte d'être débordés."
+    },
+    {
+      "id": "j2-co-4",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Pourquoi la mention « pas besoin de répondre ce soir » ne suffit-elle pas selon lui ?",
+      "options": [
+        "Parce que le simple fait d'envoyer un message tardif crée quand même une pression implicite.",
+        "Parce que la loi interdit d'écrire cette formule dans un message professionnel.",
+        "Parce que les salariés ne lisent jamais la fin des courriels."
+      ],
+      "answer": 0,
+      "explanation": "Sans exemplarité des managers, les équipes ressentent malgré tout une pression implicite."
+    },
+    {
+      "id": "j2-co-5",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle mesure technique efficace cite-t-il ?",
+      "options": [
+        "La suppression définitive des boîtes mail professionnelles.",
+        "L'envoi différé qui retarde la réception des courriels jusqu'au lendemain matin.",
+        "L'installation d'affiches de sensibilisation dans les bureaux."
+      ],
+      "answer": 1,
+      "explanation": "Les entreprises activent l'envoi différé après 19 h pour que le message n'arrive qu'à 8 h le lendemain."
+    },
+    {
+      "id": "j2-co-6",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle condition de fond résume sa conclusion ?",
+      "options": [
+        "Multiplier les contrôles informatiques au domicile des salariés.",
+        "Veiller à ce que la charge de travail soit réalisable pendant les horaires normaux.",
+        "Interdire totalement le télétravail aux cadres."
+      ],
+      "answer": 1,
+      "explanation": "Il conclut qu'on ne déconnecte vraiment que lorsqu'on a pu terminer l'essentiel de son travail durant la journée."
     }
   ]
 }

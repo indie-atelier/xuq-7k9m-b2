@@ -14,111 +14,136 @@
           "type": "long",
           "maxListens": 2,
           "points": 9,
-          "audioFile": "audio/co3-ex1-c82d661efc352ae2.mp3",
+          "audioFile": "audio/co3-ex1-f1d309a4ee621ff8.mp3",
           "segments": [
             {
               "speaker": "M",
-              "text": "Bonjour et bienvenue dans Habitat & Société. Aujourd'hui, nous découvrons l'habitat participatif avec Hélène Girard, architecte et habitante d'un immeuble coopératif à Strasbourg. Hélène, en quoi consiste concrètement ce modèle ?"
+              "text": "Bonjour et bienvenue dans Habitat & Société. Face à la crise du logement et à l'isolement dans les grandes villes, de nouvelles formes d'habitation émergent. Aujourd'hui, nous découvrons l'habitat participatif avec Hélène Girard, architecte et résidente d'un immeuble coopératif à Strasbourg. Hélène, en quoi consiste concrètement ce modèle ?"
             },
             {
               "speaker": "F",
-              "text": "Bonjour. L'habitat participatif réunit un groupe de ménages qui conçoivent ensemble leur immeuble avec un architecte, avant même le début du chantier. Chacun dispose de son propre appartement privé, mais nous mutualisons des espaces communs : une buanderie, un jardin potager, un atelier de bricolage et même une chambre d'amis partagée."
+              "text": "Bonjour. L'habitat participatif réunit un groupe de ménages qui conçoivent ensemble leur futur immeuble avec un architecte, avant même le début du chantier. Chacun dispose de son propre appartement privé, parfaitement indépendant, mais nous mutualisons environ quinze pour cent de la surface pour des espaces communs : une grande buanderie, un jardin potager sur le toit, un atelier de bricolage, une salle polyvalente et deux chambres d'amis partagées. Cela évite à chaque foyer de payer une pièce supplémentaire qui ne sert que dix nuits par an."
             },
             {
               "speaker": "M",
-              "text": "Cela permet-il de faire baisser le coût du logement ?"
+              "text": "Cela permet-il réellement de faire baisser le coût du logement dans les métropoles tendues ?"
             },
             {
               "speaker": "F",
-              "text": "Oui, dans une certaine mesure. En évitant les marges d'un promoteur immobilier classique et en partageant certains équipements, on économise en moyenne dix à quinze pour cent. En revanche, le projet demande un investissement en temps considérable : il faut souvent trois à quatre ans de réunions avant de poser ses valises."
+              "text": "Oui, dans une certaine mesure. En évitant les marges d'un promoteur immobilier classique et en partageant certains équipements coûteux, on économise en moyenne dix à quinze pour cent par rapport au marché local, tout en obtenant une performance énergétique bien supérieure. En revanche, il ne faut pas cacher que le projet demande un investissement personnel considérable : il faut souvent compter trois à quatre ans de réunions, de recherche de terrain et de montages financiers avant de pouvoir poser ses valises. C'est ce qui explique que ces projets restent encore minoritaires."
             },
             {
               "speaker": "M",
-              "text": "Et la vie quotidienne en collectif ne crée-t-elle pas des tensions ?"
+              "text": "Et du côté des banques ou des municipalités, êtes-vous soutenus ou freinés ?"
             },
             {
               "speaker": "F",
-              "text": "Bien sûr, nous ne vivons pas dans un monde idéal ! Il faut accepter de débattre, de faire des compromis et de respecter des règles claires sur l'entretien des espaces partagés. Mais l'entraide entre voisins, notamment pour garder les enfants ou aider les personnes âgées, compense largement ces petites frictions."
+              "text": "Les choses évoluent positivement. De plus en plus de mairies réservent désormais des parcelles dédiées à l'habitat participatif dans les nouveaux écoquartiers, car elles y voient un gage de mixité générationnelle et de stabilité du quartier. Les banques, en revanche, restent parfois frileuses face à des statuts juridiques coopératifs qu'elles connaissent mal, même si quelques établissements spécialisés commencent à proposer des prêts adaptés."
+            },
+            {
+              "speaker": "M",
+              "text": "Enfin, la vie quotidienne en collectif ne crée-t-elle pas inévitablement des tensions entre voisins ?"
+            },
+            {
+              "speaker": "F",
+              "text": "Bien sûr, nous ne vivons pas dans une utopie parfaite ! Il faut accepter de débattre, de faire des compromis et de respecter des règles claires sur l'entretien des espaces partagés ou le bruit. Pour éviter que les désaccords ne s'enveniment, nous organisons une réunion mensuelle de régulation. Et très franchement, l'entraide quotidienne — notamment pour garder les enfants à la sortie de l'école, prêter des outils ou veiller sur les résidents âgés — compense largement ces petites frictions."
+            },
+            {
+              "speaker": "M",
+              "text": "Merci beaucoup Hélène Girard pour ce retour d'expérience."
             }
           ],
           "questions": [
             {
               "id": "co3-1-1",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Comment fonctionne l'habitat participatif décrit par Hélène Girard ?",
+              "points": 1,
+              "prompt": "Comment s'organise l'espace dans l'habitat participatif décrit par Hélène Girard ?",
               "options": [
-                "Chaque foyer possède un logement privé tout en partageant certains espaces communs.",
-                "Tous les habitants vivent dans un même grand espace sans séparation.",
-                "La mairie construit l'immeuble puis tire au sort les futurs résidents."
+                "Les habitants louent uniquement des chambres et cuisinent ensemble.",
+                "Chaque ménage possède un appartement indépendant tout en partageant certains équipements communs.",
+                "Tous les résidents vivent dans un espace ouvert sans séparation privée."
               ],
-              "answer": 0,
-              "explanation": "Chacun dispose de son propre appartement privé et mutualise des espaces comme la buanderie, le jardin ou la chambre d'amis."
+              "answer": 1,
+              "explanation": "Chacun dispose de son propre appartement privé indépendant, et environ 15 % de la surface est mutualisée."
             },
             {
               "id": "co3-1-2",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "À quel moment les futurs habitants interviennent-ils dans le projet ?",
+              "points": 1,
+              "prompt": "Quel intérêt pratique présente la chambre d'amis partagée ?",
               "options": [
-                "Uniquement après la fin des travaux pour choisir la décoration.",
-                "Dès la conception de l'immeuble, avant le lancement du chantier.",
-                "Au bout d'un an de location, lorsqu'ils décident d'acheter."
+                "Elle sert aussi de bureau pour l'architecte de l'immeuble.",
+                "Elle évite à chaque foyer d'acheter une pièce qui resterait presque toujours vide.",
+                "Elle peut être louée à des touristes pour payer les charges."
               ],
               "answer": 1,
-              "explanation": "Ils conçoivent ensemble leur immeuble avec un architecte « avant même le début du chantier »."
+              "explanation": "Cela évite à chaque foyer de payer une pièce supplémentaire qui ne sert que dix nuits par an."
             },
             {
               "id": "co3-1-3",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Comment l'économie de 10 à 15 % est-elle obtenue ?",
+              "points": 1,
+              "prompt": "Comment l'économie de 10 à 15 % sur le coût du logement est-elle réalisée ?",
               "options": [
-                "En construisant exclusivement en zone rurale éloignée.",
-                "En se passant d'un promoteur classique et en mutualisant certains équipements.",
-                "En réalisant soi-même l'ensemble du gros œuvre."
+                "En se passant d'un promoteur classique et en mutualisant des équipements.",
+                "En réduisant les exigences d'isolation thermique.",
+                "En construisant uniquement avec des matériaux de récupération."
               ],
-              "answer": 1,
-              "explanation": "On évite les marges d'un promoteur immobilier classique et on partage certains équipements."
+              "answer": 0,
+              "explanation": "On évite les marges d'un promoteur classique et on partage des équipements coûteux, tout en gardant une haute performance énergétique."
             },
             {
               "id": "co3-1-4",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quelle contrainte majeure Hélène Girard souligne-t-elle ?",
+              "prompt": "Pourquoi l'habitat participatif reste-t-il encore peu répandu selon l'invitée ?",
               "options": [
-                "La durée longue des préparatifs et le temps consacré aux réunions.",
-                "L'impossibilité d'obtenir un prêt bancaire pour ce type de bien.",
-                "Le refus fréquent des architectes de travailler avec des particuliers."
+                "Parce que les architectes refusent d'accompagner des groupes de particuliers.",
+                "Parce que la loi limite ce modèle aux villes de moins de 50 000 habitants.",
+                "Parce que le montage du projet exige trois à quatre ans d'implication avant d'emménager."
               ],
-              "answer": 0,
-              "explanation": "Le projet demande « un investissement en temps considérable : trois à quatre ans de réunions »."
+              "answer": 2,
+              "explanation": "Il faut souvent trois à quatre ans de réunions, de recherche de terrain et de montages financiers."
             },
             {
               "id": "co3-1-5",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Comment qualifie-t-elle la vie quotidienne au sein de l'immeuble ?",
+              "prompt": "Quelle différence observe-t-elle entre l'attitude des mairies et celle des banques ?",
               "options": [
-                "Totalement exempte de désaccords grâce à la sélection des voisins.",
-                "Exigeante en compromis, mais globalement enrichie par la solidarité.",
-                "Trop conflictuelle pour convenir à des familles avec enfants."
+                "Les mairies soutiennent de plus en plus la démarche, alors que beaucoup de banques restent prudentes.",
+                "Ni les mairies ni les banques ne s'intéressent encore à ce modèle.",
+                "Les banques financent volontiers ces projets, tandis que les mairies s'y opposent."
               ],
-              "answer": 1,
-              "explanation": "Elle reconnaît des frictions nécessitant des compromis, mais juge que l'entraide compense largement."
+              "answer": 0,
+              "explanation": "De plus en plus de mairies réservent des parcelles, tandis que les banques restent parfois frileuses face aux statuts coopératifs."
             },
             {
               "id": "co3-1-6",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel exemple concret d'entraide mentionne-t-elle ?",
+              "prompt": "Comment le groupe évite-t-il que les petits désaccords ne dégénèrent ?",
               "options": [
-                "Le prêt de voitures électriques entre résidents.",
-                "La garde d'enfants et le soutien aux personnes âgées.",
-                "La préparation quotidienne de repas collectifs obligatoires."
+                "En confiant la gestion des conflits à un syndic professionnel extérieur.",
+                "En votant l'exclusion des résidents qui ne participent pas aux tâches.",
+                "En tenant une réunion mensuelle dédiée à la régulation de la vie commune."
               ],
-              "answer": 1,
-              "explanation": "Elle cite explicitement la garde des enfants et l'aide aux personnes âgées."
+              "answer": 2,
+              "explanation": "Ils organisent une réunion mensuelle de régulation pour éviter que les désaccords ne s'enveniment."
+            },
+            {
+              "id": "co3-1-7",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Quel bilan global Hélène Girard tire-t-elle de cette expérience ?",
+              "options": [
+                "La solidarité quotidienne entre voisins compense largement les contraintes collectives.",
+                "Le modèle convient surtout aux personnes célibataires sans enfants.",
+                "Les tensions finissent toujours par l'emporter au bout de quelques années."
+              ],
+              "answer": 0,
+              "explanation": "L'entraide quotidienne (garde d'enfants, outils, personnes âgées) compense largement les petites frictions."
             }
           ]
         },
@@ -128,171 +153,218 @@
           "type": "long",
           "maxListens": 2,
           "points": 9,
-          "audioFile": "audio/co3-ex2-a4a3973b003f4184.mp3",
+          "audioFile": "audio/co3-ex2-5c068a628ff080ea.mp3",
           "segments": [
             {
               "speaker": "F",
-              "text": "Chronique Culture. Longtemps menacées de disparition faute de transmission familiale, plusieurs langues régionales — comme le breton, le basque ou l'occitan — connaissent un regain d'intérêt inattendu grâce aux outils numériques. Podcasts, applications mobiles, chaînes vidéo et dictionnaires collaboratifs permettent désormais aux jeunes générations d'entendre et de pratiquer ces langues au quotidien, même loin de leur territoire d'origine."
+              "text": "Chronique Culture & Société. Longtemps menacées de disparition faute de transmission naturelle au sein des familles, plusieurs langues régionales — comme le breton, le basque, l'alsacien, le corse ou l'occitan — connaissent depuis une dizaine d'années un regain d'intérêt inattendu grâce aux outils numériques. Podcasts indépendants, applications d'apprentissage, chaînes vidéo humoristiques et dictionnaires collaboratifs en ligne permettent désormais aux jeunes générations d'entendre et de pratiquer ces langues au quotidien, même lorsqu'elles vivent à des centaines de kilomètres de leur territoire d'origine."
             },
             {
               "speaker": "F",
-              "text": "Pour les linguistes, cette visibilité en ligne change profondément l'image des langues régionales : elles ne sont plus perçues uniquement comme un patrimoine folklorique du passé, mais comme des langues vivantes capables de parler de cinéma, d'écologie ou de jeux vidéo. Toutefois, les spécialistes rappellent que le numérique ne remplace ni l'enseignement bilingue à l'école ni l'usage réel dans la vie de tous les jours."
+              "text": "Pour les sociolinguistes, cette visibilité sur les plateformes contemporaines transforme profondément l'image des langues régionales. Pendant longtemps, elles étaient associées exclusivement aux générations âgées, aux fêtes folkloriques ou au passé rural. Aujourd'hui, voir de jeunes créateurs commenter des films, débattre d'écologie ou animer des parties de jeux vidéo en basque ou en breton prouve qu'il s'agit de langues vivantes, capables d'exprimer toutes les réalités du vingt-et-unième siècle."
             },
             {
               "speaker": "F",
-              "text": "Un autre défi se profile : la plupart des assistants vocaux et outils de traduction automatique négligent encore les langues peu dotées en données numériques, ce qui pousse aujourd'hui des bénévoles à enregistrer des milliers d'heures de voix pour éviter que ces langues ne deviennent invisibles à l'ère de l'intelligence artificielle."
+              "text": "Toutefois, les chercheurs invitent à ne pas surestimer le pouvoir des écrans. Regarder quelques vidéos sous-titrées ou pratiquer dix minutes par jour sur une application éveille la curiosité et l'attachement affectif, mais ne suffit pas à former des locuteurs réellement fluides. Selon les linguistes, le numérique ne peut remplacer ni le développement de l'enseignement bilingue dès l'école maternelle, ni l'usage réel de la langue dans la vie quotidienne, les commerces et les médias locaux."
+            },
+            {
+              "speaker": "F",
+              "text": "Un autre défi majeur se profile aujourd'hui avec l'essor de l'intelligence artificielle. La plupart des assistants vocaux, correcteurs orthographiques et outils de traduction automatique sont entraînés sur d'immenses volumes de textes issus de quelques grandes langues mondiales. Les langues régionales, beaucoup moins dotées en données numériques, risquent de se retrouver exclues de ces technologies de demain. Pour éviter cette nouvelle forme d'invisibilité, des universités et des collectifs de bénévoles lancent actuellement de vastes campagnes citoyennes : ils enregistrent des milliers d'heures de voix et numérisent des archives afin de constituer des bases de données libres et accessibles à tous."
             }
           ],
           "questions": [
             {
               "id": "co3-2-1",
               "type": "qcm",
-              "points": 1.5,
+              "points": 1,
               "prompt": "Pourquoi les langues régionales étaient-elles fragilisées auparavant ?",
               "options": [
-                "Parce qu'elles n'étaient plus suffisamment transmises au sein des familles.",
-                "Parce que leur enseignement était interdit dans toutes les universités.",
-                "Parce qu'elles ne possédaient aucun dictionnaire écrit."
+                "Parce qu'elles n'étaient plus suffisamment transmises naturellement en famille.",
+                "Parce que leur enseignement était interdit dans toutes les associations.",
+                "Parce qu'elles ne disposaient d'aucune écriture standardisée."
               ],
               "answer": 0,
-              "explanation": "Elles étaient longtemps menacées de disparition « faute de transmission familiale »."
+              "explanation": "Elles étaient longtemps menacées de disparition « faute de transmission naturelle au sein des familles »."
             },
             {
               "id": "co3-2-2",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Quel avantage majeur apportent les podcasts et applications selon le premier paragraphe ?",
+              "points": 1,
+              "prompt": "Quel avantage concret apportent les podcasts et chaînes vidéo selon le premier paragraphe ?",
               "options": [
-                "Ils remplacent totalement les cours de langues étrangères.",
-                "Ils permettent de pratiquer ces langues partout, même hors de leur région.",
+                "Ils remplacent les examens officiels de langues vivantes.",
+                "Ils permettent de pratiquer ces langues partout, même loin de sa région d'origine.",
                 "Ils garantissent un niveau bilingue en quelques semaines."
               ],
               "answer": 1,
-              "explanation": "Ils permettent aux jeunes générations de les pratiquer au quotidien « même loin de leur territoire d'origine »."
+              "explanation": "Ils permettent de les pratiquer au quotidien « même lorsqu'elles vivent à des centaines de kilomètres de leur territoire d'origine »."
             },
             {
               "id": "co3-2-3",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Comment la perception de ces langues évolue-t-elle grâce au numérique ?",
+              "points": 1,
+              "prompt": "Comment la perception de ces langues évolue-t-elle grâce aux jeunes créateurs ?",
               "options": [
-                "Elles sont davantage associées à des sujets contemporains plutôt qu'au seul folklore.",
-                "Elles deviennent plus difficiles à apprendre pour les débutants.",
-                "Elles sont réservées uniquement aux chercheurs en linguistique."
+                "Elles perdent leur lien avec l'histoire régionale.",
+                "Elles sont désormais perçues comme des langues actuelles plutôt que comme un simple folklore.",
+                "Elles deviennent réservées uniquement aux passionnés de jeux vidéo."
               ],
-              "answer": 0,
-              "explanation": "Elles parlent désormais de cinéma, d'écologie ou de jeux vidéo et ne sont plus vues uniquement comme un patrimoine folklorique."
+              "answer": 1,
+              "explanation": "Elles parlent de cinéma, d'écologie ou de jeux vidéo et ne sont plus associées exclusivement au passé folklorique."
             },
             {
               "id": "co3-2-4",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quelle nuance les linguistes apportent-ils à cet enthousiasme ?",
+              "prompt": "Quelle limite les sociolinguistes attribuent-ils aux applications et vidéos en ligne ?",
               "options": [
-                "Les vidéos en ligne contiennent trop d'erreurs grammaticales.",
-                "Les outils numériques ne suffisent pas sans enseignement bilingue et pratique réelle.",
-                "Les jeunes abandonnent ces applications au bout de quelques jours."
+                "Elles suscitent l'intérêt mais ne suffisent pas à rendre quelqu'un véritablement bilingue.",
+                "Elles coûtent trop cher pour la majorité des étudiants.",
+                "Elles découragent les élèves de s'inscrire dans des écoles bilingues."
               ],
-              "answer": 1,
-              "explanation": "Le numérique ne remplace ni l'enseignement bilingue à l'école ni l'usage réel au quotidien."
+              "answer": 0,
+              "explanation": "Elles éveillent la curiosité mais ne suffisent pas à former des locuteurs fluides sans école bilingue ni pratique réelle."
             },
             {
               "id": "co3-2-5",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel nouveau risque est lié au développement de l'intelligence artificielle ?",
+              "prompt": "Pourquoi l'intelligence artificielle représente-t-elle un risque pour les langues régionales ?",
               "options": [
-                "L'absence de ces langues dans les assistants vocaux faute de données suffisantes.",
-                "Le coût trop élevé des logiciels de traduction pour les régions.",
-                "La fusion automatique des différentes langues régionales entre elles."
+                "Parce que les outils d'IA manquent de données dans ces langues et risquent de les ignorer.",
+                "Parce que l'IA modifie volontairement la grammaire des langues locales.",
+                "Parce que les logiciels de traduction automatique sont interdits pour les langues minoritaires."
               ],
               "answer": 0,
-              "explanation": "Les assistants vocaux et outils de traduction négligent encore les langues peu dotées en données numériques."
+              "explanation": "Les IA sont entraînées sur de grands volumes issus de quelques grandes langues, risquant d'exclure les langues peu dotées."
             },
             {
               "id": "co3-2-6",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Que font actuellement des bénévoles pour répondre à ce défi ?",
+              "prompt": "Quelle action mènent actuellement des universités et des bénévoles ?",
               "options": [
-                "Ils réclament l'interdiction des assistants vocaux en anglais.",
-                "Ils constituent des bases de données vocales pour alimenter les outils d'IA.",
-                "Ils traduisent gratuitement les manuels scolaires nationaux."
+                "Ils réclament une taxe sur les assistants vocaux anglophones.",
+                "Ils traduisent exclusivement des œuvres littéraires du Moyen Âge.",
+                "Ils collectent des enregistrements vocaux et des archives pour créer des bases de données libres."
               ],
-              "answer": 1,
-              "explanation": "Des bénévoles enregistrent des milliers d'heures de voix pour éviter que ces langues ne deviennent invisibles."
+              "answer": 2,
+              "explanation": "Ils enregistrent des milliers d'heures de voix et numérisent des archives pour constituer des bases de données libres."
+            },
+            {
+              "id": "co3-2-7",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Quelle idée générale se dégage de l'ensemble de la chronique ?",
+              "options": [
+                "Le numérique est un allié précieux pour les langues régionales, à condition d'être complété par l'école et la mobilisation citoyenne.",
+                "L'intelligence artificielle va automatiquement sauver toutes les langues menacées.",
+                "Les jeunes générations ne s'intéressent plus aux langues de leurs grands-parents."
+              ],
+              "answer": 0,
+              "explanation": "La chronique souligne le rôle positif du numérique tout en insistant sur l'enseignement bilingue, l'usage réel et les bases de données."
             }
           ]
         },
         {
           "id": "co3-ex3",
-          "title": "Exercice 3 (1 écoute) — 2 brèves sur les nouveaux rythmes de vie",
+          "title": "Exercice 3 (1 écoute) — 3 brèves sur les nouveaux aménagements urbains et culturels",
           "type": "short",
           "maxListens": 1,
           "points": 7,
-          "audioFile": "audio/co3-ex3-2942fd247ffcaf22.mp3",
+          "audioFile": "audio/co3-ex3-ff2f1ba2c6f1e2dd.mp3",
           "segments": [
             {
               "speaker": "M",
-              "text": "Brève 1 : De plus en plus de musées européens ouvrent désormais des créneaux dits « calmes » tôt le matin, avec une lumière tamisée et un nombre de visiteurs limité. Conçues au départ pour les personnes hypersensibles ou autistes, ces visites rencontrent un tel succès auprès du grand public que les billets s'arrachent plusieurs semaines à l'avance."
+              "text": "Brève 1 : De plus en plus de musées européens ouvrent désormais des créneaux dits « calmes » tôt le matin ou en soirée, avec une lumière tamisée, aucune annonce sonore et un nombre de visiteurs strictement limité. Conçues au départ pour accueillir sereinement les personnes hypersensibles ou autistes, ces visites rencontrent un tel succès auprès du grand public fatigué par la foule que les billets s'arrachent plusieurs semaines à l'avance."
             },
             {
               "speaker": "F",
-              "text": "Brève 2 : Plusieurs villes testent des feux piétons intelligents capables de prolonger automatiquement le temps de traversée lorsqu'une personne âgée ou à mobilité réduite est détectée. Les premiers retours montrent une baisse nette du stress chez les piétons, même si certains automobilistes jugent les attentes aux carrefours légèrement plus longues."
+              "text": "Brève 2 : Plusieurs villes testent des feux piétons intelligents équipés de capteurs capables de prolonger automatiquement le temps de traversée lorsqu'une personne âgée, un parent avec poussette ou une personne à mobilité réduite est détectée. Les premiers bilans montrent une baisse nette du stress et des traversées risquées chez les piétons, même si certains automobilistes jugent les temps d'attente aux carrefours légèrement plus longs aux heures de pointe."
+            },
+            {
+              "speaker": "M",
+              "text": "Brève 3 : Dans plusieurs gares régionales, des distributeurs automatiques d'histoires courtes remplacent peu à peu les panneaux publicitaires. En appuyant sur un bouton, le voyageur choisit un temps de lecture d'une, trois ou cinq minutes et reçoit gratuitement une nouvelle imprimée sur un papier recyclé. Lancée pour encourager la lecture dans les transports, l'initiative séduit autant les navetteurs quotidiens que les enfants impatients sur le quai."
             }
           ],
           "questions": [
             {
               "id": "co3-3-1",
               "type": "qcm",
-              "points": 1.75,
-              "prompt": "Brève 1 — À qui les créneaux « calmes » dans les musées étaient-ils destinés à l'origine ?",
+              "points": 1,
+              "prompt": "Brève 1 — À quel public les créneaux « calmes » des musées étaient-ils destinés au départ ?",
               "options": [
-                "Aux groupes scolaires et aux étudiants en histoire de l'art.",
-                "Aux personnes hypersensibles ou autistes.",
-                "Aux abonnés disposant d'une carte annuelle."
+                "Aux amateurs d'art souhaitant photographier les œuvres.",
+                "Aux groupes scolaires venus visiter le matin.",
+                "Aux personnes hypersensibles ou autistes."
               ],
-              "answer": 1,
-              "explanation": "Ils ont été conçus au départ pour les personnes hypersensibles ou autistes."
+              "answer": 2,
+              "explanation": "Ils ont été conçus au départ pour accueillir sereinement les personnes hypersensibles ou autistes."
             },
             {
               "id": "co3-3-2",
               "type": "qcm",
-              "points": 1.75,
-              "prompt": "Brève 1 — Que constate-t-on aujourd'hui face à cette initiative ?",
+              "points": 1,
+              "prompt": "Brève 1 — Que montre le succès actuel de ces visites ?",
               "options": [
-                "Elle attire un public beaucoup plus large que prévu et affiche vite complet.",
-                "Elle reste peu fréquentée en raison des horaires matinaux.",
-                "Elle a été abandonnée faute de rentabilité."
+                "Un désintérêt pour les expositions temporaires classiques.",
+                "La nécessité d'augmenter le prix des billets du matin.",
+                "Une forte demande du grand public pour des visites moins bruyantes et moins bondées."
               ],
-              "answer": 0,
-              "explanation": "Elle rencontre un tel succès auprès du grand public que les billets s'arrachent plusieurs semaines à l'avance."
+              "answer": 2,
+              "explanation": "Le grand public fatigué par la foule s'arrache les billets plusieurs semaines à l'avance."
             },
             {
               "id": "co3-3-3",
               "type": "qcm",
-              "points": 1.75,
+              "points": 1,
               "prompt": "Brève 2 — Comment fonctionnent les feux piétons intelligents ?",
               "options": [
-                "Ils bloquent la circulation dès que cinq piétons attendent.",
-                "Ils adaptent la durée du passage vert lorsqu'une personne a besoin de plus de temps.",
-                "Ils émettent un signal sonore uniquement la nuit."
+                "Ils émettent un signal lumineux au sol uniquement la nuit.",
+                "Ils prolongent la durée du feu vert piéton lorsqu'un usager a besoin de plus de temps.",
+                "Ils bloquent toutes les voitures dès qu'un groupe de piétons approche."
               ],
               "answer": 1,
-              "explanation": "Ils prolongent automatiquement le temps de traversée lorsqu'une personne âgée ou à mobilité réduite est détectée."
+              "explanation": "Les capteurs prolongent automatiquement le temps de traversée pour les personnes âgées, poussettes ou personnes à mobilité réduite."
             },
             {
               "id": "co3-3-4",
               "type": "qcm",
-              "points": 1.75,
+              "points": 1,
               "prompt": "Brève 2 — Quelle réserve est exprimée par une partie des conducteurs ?",
               "options": [
-                "Le dispositif provoque des pannes fréquentes aux intersections.",
-                "Le temps d'attente aux carrefours leur paraît un peu plus long.",
-                "Le coût d'installation augmente le prix du stationnement."
+                "Le dispositif tombe souvent en panne par temps de pluie.",
+                "Le système réduit le nombre de places de stationnement.",
+                "L'attente aux carrefours leur semble un peu plus longue aux heures de pointe."
+              ],
+              "answer": 2,
+              "explanation": "Certains automobilistes jugent les temps d'attente légèrement plus longs aux heures de pointe."
+            },
+            {
+              "id": "co3-3-5",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Brève 3 — Que choisit le voyageur sur les distributeurs installés en gare ?",
+              "options": [
+                "La langue dans laquelle le journal sera imprimé.",
+                "La durée de lecture souhaitée (une, trois ou cinq minutes).",
+                "Le genre littéraire de son roman policier."
               ],
               "answer": 1,
-              "explanation": "Certains automobilistes jugent les attentes aux carrefours légèrement plus longues."
+              "explanation": "Le voyageur choisit un temps de lecture d'une, trois ou cinq minutes et reçoit gratuitement une nouvelle."
+            },
+            {
+              "id": "co3-3-6",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Brève 3 — Quel est l'objectif de cette initiative ?",
+              "options": [
+                "Remplacer les guichets de vente de billets en gare.",
+                "Donner envie de lire gratuitement pendant l'attente dans les transports.",
+                "Vendre des livres numériques aux touristes."
+              ],
+              "answer": 1,
+              "explanation": "L'initiative a été lancée pour encourager la lecture gratuitement dans les transports."
             }
           ]
         }
@@ -308,88 +380,102 @@
           "title": "Exercice 1 — Pourquoi la sieste peine encore à s'imposer en entreprise",
           "points": 9,
           "paragraphs": [
-            "Des études en neurosciences le démontrent depuis longtemps : une micro-sieste de quinze à vingt minutes en début d'après-midi améliore la vigilance, réduit les erreurs et stimule la créativité. Au Japon ou dans certaines entreprises nord-européennes, des salles de repos dédiées font partie intégrante de la politique de santé au travail.",
-            "En France, malgré l'installation de quelques cocons de repos dans de grands groupes, la pratique reste largement marginale. Selon les psychologues du travail, le principal frein n'est pas matériel mais culturel : dormir au bureau demeure associé, dans l'imaginaire collectif, à un manque d'implication ou à de la paresse, en particulier dans les métiers où la présence prolongée reste valorisée.",
-            "Pourtant, la privation chronique de sommeil coûte cher aux entreprises en termes d'accidents et de baisse de concentration. Pour faire évoluer les mentalités, les spécialistes estiment que la légitimation doit venir de la direction elle-même, en intégrant le repos dans une vision globale de la prévention plutôt que comme un simple gadget de communication."
+            "Les recherches en neurosciences et en médecine du sommeil le confirment depuis plus de vingt ans : une micro-sieste de quinze à vingt minutes en début d'après-midi améliore nettement la vigilance, réduit le risque d'erreurs d'inattention et stimule la créativité comme la mémoire de travail. Au Japon, mais aussi dans certaines entreprises technologiques ou industrielles d'Europe du Nord, des salles de repos silencieuses font partie intégrante de la politique de santé au travail et sont utilisées sans complexe par les salariés comme par leurs responsables.",
+            "En France, malgré l'installation médiatisée de quelques cocons de repos dans de grands groupes ou des start-up, la pratique demeure largement marginale dans le quotidien professionnel. Selon les psychologues du travail, le principal frein n'est pas matériel mais profondément culturel : fermer les yeux au bureau reste associé, dans l'imaginaire collectif, à un manque d'implication, à de la paresse ou à une mauvaise organisation personnelle. Ce tabou est particulièrement tenace dans les métiers de cadres où le présentéisme — le fait de rester tard le soir au bureau — continue d'être implicitement perçu comme une preuve de sérieux.",
+            "Pourtant, la privation chronique de sommeil coûte cher aux organisations comme aux individus. Selon l'Institut national du sommeil, près d'un actif sur trois déclare manquer régulièrement de repos, ce qui se traduit par une hausse de la fatigue nerveuse, davantage d'accidents de trajet et une baisse sensible de la concentration après le déjeuner. Paradoxalement, un salarié épuisé qui reste les yeux rivés sur son écran pendant une heure sans avancer reste mieux vu qu'un collègue qui s'accorde quinze minutes de récupération pour repartir efficacement.",
+            "Pour faire évoluer durablement les mentalités, les spécialistes estiment qu'il ne suffit pas d'acheter deux fauteuils design dans un couloir bruyant. La légitimation doit venir de la direction elle-même : intégrer la question du sommeil dans la prévention des risques professionnels, garantir des espaces réellement calmes et montrer l'exemple au plus haut niveau, afin que le repos cesse d'apparaître comme un privilège suspect ou un simple gadget de communication."
           ],
           "questions": [
             {
               "id": "ce3-1-1",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Que confirment les études en neurosciences citées dans le premier paragraphe ?",
+              "points": 1,
+              "prompt": "Que confirment les recherches en neurosciences citées au premier paragraphe ?",
               "options": [
-                "Une courte pause de sommeil l'après-midi renforce l'attention et la créativité.",
-                "Une sieste d'une heure est indispensable pour tous les salariés.",
-                "Le manque de sommeil n'a d'effet que dans les métiers manuels."
+                "Une courte pause de sommeil l'après-midi renforce la vigilance, la mémoire et la créativité.",
+                "Seule une sieste d'une heure produit des effets mesurables sur la concentration.",
+                "La sieste est efficace uniquement dans les métiers industriels."
               ],
               "answer": 0,
-              "explanation": "Une micro-sieste de 15 à 20 minutes améliore la vigilance, réduit les erreurs et stimule la créativité."
+              "explanation": "Une micro-sieste de 15 à 20 minutes améliore la vigilance, réduit les erreurs et stimule créativité et mémoire."
             },
             {
               "id": "ce3-1-2",
               "type": "qcm",
-              "points": 1.5,
+              "points": 1,
               "prompt": "Quelle est la principale raison du faible recours à la sieste au bureau en France ?",
               "options": [
-                "L'interdiction inscrite dans le Code du travail.",
-                "Le regard négatif encore porté sur le fait de dormir sur son lieu de travail.",
-                "Le manque d'espace dans tous les immeubles de bureaux."
+                "L'interdiction prévue par le Code du travail.",
+                "Un tabou culturel qui associe le repos au bureau à un manque de sérieux.",
+                "Le coût trop élevé des salles silencieuses pour les grandes entreprises."
               ],
               "answer": 1,
-              "explanation": "Le principal frein est culturel : dormir au bureau reste associé à un manque d'implication ou à de la paresse."
+              "explanation": "Le principal frein n'est pas matériel mais culturel : dormir au bureau reste associé à un manque d'implication ou à de la paresse."
             },
             {
               "id": "ce3-1-3",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Quel type de culture professionnelle renforce ce blocage ?",
+              "points": 1,
+              "prompt": "Quelle habitude professionnelle renforce ce blocage chez les cadres ?",
               "options": [
-                "Celle qui associe la performance au fait de rester longtemps au bureau.",
-                "Celle qui encourage le télétravail plusieurs jours par semaine.",
-                "Celle qui privilégie les réunions debout."
+                "La valorisation implicite du fait de rester tard le soir au bureau.",
+                "Le recours fréquent aux réunions en visioconférence.",
+                "La multiplication des déplacements à l'étranger."
               ],
               "answer": 0,
-              "explanation": "Le texte évoque les métiers « où la présence prolongée reste valorisée »."
+              "explanation": "Le présentéisme (rester tard au bureau) continue d'être perçu comme une preuve de sérieux."
             },
             {
               "id": "ce3-1-4",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel coût le manque de sommeil représente-t-il pour les employeurs ?",
+              "prompt": "Quel paradoxe est dénoncé à la fin du troisième paragraphe ?",
               "options": [
-                "Des frais élevés d'aménagement des locaux.",
-                "Davantage d'accidents et une diminution de la concentration.",
-                "Une hausse des demandes de congés sabbatiques."
+                "Les entreprises paient plus cher les salariés qui dorment peu.",
+                "Les accidents de trajet ont diminué malgré la baisse du temps de sommeil.",
+                "Rester inefficace devant son écran est mieux toléré que de prendre quinze minutes pour récupérer."
               ],
-              "answer": 1,
-              "explanation": "La privation chronique de sommeil coûte cher en termes d'accidents et de baisse de concentration."
+              "answer": 2,
+              "explanation": "Un salarié épuisé devant son écran sans avancer reste mieux vu qu'un collègue qui récupère 15 minutes."
             },
             {
               "id": "ce3-1-5",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Que recommandent les spécialistes pour faire évoluer les mentalités ?",
+              "prompt": "Que critique l'exemple des « deux fauteuils design dans un couloir bruyant » ?",
               "options": [
-                "Rendre la sieste obligatoire après le déjeuner.",
-                "Que les dirigeants légitiment eux-mêmes le repos dans une démarche de santé.",
-                "Installer des cocons de repos visibles dès l'entrée des entreprises."
+                "Des aménagements superficiels et inadaptés qui ne permettent pas un vrai repos.",
+                "Le prix excessif du mobilier moderne dans les start-up.",
+                "Le manque de goût esthétique des architectes d'intérieur."
               ],
-              "answer": 1,
-              "explanation": "La légitimation doit venir de la direction dans une vision globale de la prévention."
+              "answer": 0,
+              "explanation": "L'auteur oppose des équipements superficiels (gadgets de communication) à de vrais espaces calmes soutenus par la direction."
             },
             {
               "id": "ce3-1-6",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Que critique l'expression « un simple gadget de communication » à la fin du texte ?",
+              "prompt": "Selon les spécialistes, par qui le changement de mentalité doit-il être impulsé ?",
               "options": [
-                "Les entreprises qui installent des espaces de repos surtout pour soigner leur image.",
-                "Les applications mobiles qui mesurent la durée du sommeil.",
-                "Les campagnes publiques sur la sécurité routière."
+                "Par les médecins du travail uniquement lors des visites annuelles.",
+                "Par les syndicats à travers une obligation légale de sieste.",
+                "Par les dirigeants eux-mêmes, à travers l'exemplarité et une politique de prévention."
               ],
-              "answer": 0,
-              "explanation": "L'auteur oppose une vraie politique de prévention à des équipements installés pour la seule image de l'entreprise."
+              "answer": 2,
+              "explanation": "La légitimation doit venir de la direction elle-même, en intégrant le sommeil dans la prévention et en montrant l'exemple."
+            },
+            {
+              "id": "ce3-1-7",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Quelle est l'intention principale de l'auteur de cet article ?",
+              "options": [
+                "Se moquer des entreprises françaises comparées au Japon.",
+                "Prouver que le télétravail est préférable à la présence au bureau.",
+                "Expliquer les freins culturels à la sieste au travail et montrer comment la légitimer."
+              ],
+              "answer": 2,
+              "explanation": "L'article expose les bienfaits prouvés, analyse le tabou culturel français et présente les conditions d'une évolution."
             }
           ]
         },
@@ -398,88 +484,102 @@
           "title": "Exercice 2 — L'essor du tourisme lent : voyager moins loin mais mieux ?",
           "points": 9,
           "paragraphs": [
-            "Prendre le train plutôt que l'avion, marcher plusieurs jours sur un itinéraire régional, séjourner une semaine dans le même village au lieu d'enchaîner trois capitales en quatre jours : le « slow tourisme » séduit un nombre croissant de voyageurs européens. Né en réaction au tourisme de masse et à son bilan carbone élevé, ce mouvement valorise la rencontre avec les habitants et la découverte de territoires peu connus.",
-            "Les professionnels du secteur y voient une opportunité économique précieuse pour les régions rurales, souvent délaissées par les circuits classiques. Un voyageur qui reste plus longtemps sur place consomme davantage dans les commerces locaux, les gîtes et les fermes auberges, tout en limitant la saturation des grands sites emblématiques.",
-            "Néanmoins, plusieurs observateurs soulignent que le tourisme lent demeure encore coûteux en temps comme en argent : un billet de train longue distance ou un hébergement écoresponsable revient souvent plus cher qu'un séjour organisé à bas prix. Pour éviter que cette pratique ne reste réservée à une élite, les collectivités devront investir dans des offres accessibles et des liaisons ferroviaires fiables."
+            "Prendre le train régional plutôt que l'avion à bas prix, marcher plusieurs jours sur un itinéraire balisé ou séjourner une semaine entière dans le même village au lieu d'enchaîner trois capitales en quatre jours : le « slow tourisme », ou tourisme lent, séduit un nombre croissant de voyageurs européens. Né en réaction aux dérives du tourisme de masse, à la saturation des centres historiques et au bilan carbone élevé des séjours express, ce mouvement invite à retrouver le plaisir du temps long, de la rencontre avec les habitants et de la découverte de territoires souvent ignorés des guides classiques.",
+            "Les acteurs économiques locaux voient dans cette tendance une opportunité précieuse pour revitaliser les campagnes et les villes moyennes. Contrairement au voyageur pressé qui consomme surtout dans de grandes chaînes internationales autour des monuments célèbres, l'adepte du tourisme lent reste plus longtemps sur place, privilégie les gîtes indépendants, les marchés de producteurs, les artisans et les fermes auberges. À l'échelle d'un département rural, ces retombées financières plus stables et mieux réparties sur toute l'année — y compris au printemps et à l'automne — permettent de maintenir des emplois durables tout en soulageant les grands sites emblématiques menacés par le surtourisme.",
+            "Cependant, plusieurs sociologues et économistes rappellent que le tourisme lent se heurte encore à deux barrières très concrètes : le temps et l'argent. Se déplacer en train sur de longues distances ou réserver un hébergement labellisé écoresponsable coûte souvent sensiblement plus cher qu'un forfait avion-hôtel à bas prix. De plus, prendre le temps de traverser un pays à vélo ou en train suppose de disposer de plusieurs semaines de congés consécutives, ce qui n'est pas à la portée de tous les salariés.",
+            "Pour éviter que cette manière plus respectueuse de voyager ne reste le privilège d'une minorité aisée et diplômée, les experts appellent à une véritable politique publique de mobilité : billets ferroviaires abordables pour les familles, développement des pistes cyclables sécurisées et aides à la rénovation de petits hébergements accessibles. Le tourisme lent ne changera réellement la donne que s'il devient une option simple et économiquement réaliste pour le plus grand nombre."
           ],
           "questions": [
             {
               "id": "ce3-2-1",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Comment le texte définit-il le « slow tourisme » ?",
+              "points": 1,
+              "prompt": "Comment le texte caractérise-t-il le « slow tourisme » ?",
               "options": [
-                "Une manière de voyager plus calmement en privilégiant l'immersion locale et les transports doux.",
-                "Un programme de voyages organisés exclusivement pour les retraités.",
-                "L'obligation de voyager sans aucun appareil électronique."
+                "Partir exclusivement en randonnée sauvage sans aucun hébergement.",
+                "Prendre son temps dans un même territoire, en privilégiant les transports doux et les rencontres locales.",
+                "Visiter un maximum de capitales européennes en train à grande vitesse."
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Il privilégie le train, la marche, le séjour prolongé au même endroit et la rencontre avec les habitants."
             },
             {
               "id": "ce3-2-2",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "En réaction à quoi ce mouvement s'est-il développé ?",
+              "points": 1,
+              "prompt": "En réaction à quels phénomènes ce mouvement est-il apparu ?",
               "options": [
-                "À la hausse des prix de l'hôtellerie de luxe.",
-                "Aux excès du tourisme de masse et à son impact environnemental.",
-                "À la fermeture des frontières en Europe."
+                "Le tourisme de masse, la saturation des sites et l'empreinte carbone des séjours express.",
+                "La fermeture de nombreux aéroports régionaux en Europe.",
+                "La hausse du prix des billets de musée dans les capitales."
               ],
-              "answer": 1,
-              "explanation": "Il est né « en réaction au tourisme de masse et à son bilan carbone élevé »."
+              "answer": 0,
+              "explanation": "Il est né en réaction aux dérives du tourisme de masse, à la saturation des centres historiques et au bilan carbone élevé."
             },
             {
               "id": "ce3-2-3",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Pourquoi les territoires ruraux tirent-ils profit de cette tendance ?",
+              "points": 1,
+              "prompt": "Pourquoi les territoires ruraux profitent-ils davantage de ce type de voyageurs ?",
               "options": [
-                "Parce que les voyageurs y restent plus longtemps et soutiennent l'économie locale.",
-                "Parce que l'État finance entièrement les nouveaux hôtels ruraux.",
-                "Parce que les grandes capitales ont interdit les touristes étrangers."
+                "Parce qu'ils dépensent davantage auprès des petits acteurs locaux sur une plus grande partie de l'année.",
+                "Parce qu'ils bénéficient de subventions européennes directes.",
+                "Parce qu'ils voyagent uniquement en grands groupes organisés."
               ],
               "answer": 0,
-              "explanation": "Un voyageur qui reste plus longtemps consomme davantage dans les commerces, gîtes et fermes auberges."
+              "explanation": "Ils restent plus longtemps, consomment dans les gîtes, marchés et fermes auberges, et voyagent aussi hors saison."
             },
             {
               "id": "ce3-2-4",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel autre effet positif est mentionné au deuxième paragraphe ?",
+              "prompt": "Quel avantage le tourisme lent présente-t-il pour l'emploi local ?",
               "options": [
-                "La réduction de l'affluence excessive sur les sites touristiques les plus célèbres.",
-                "La baisse immédiate du prix des billets de train.",
-                "L'augmentation du nombre de vols régionaux."
+                "Il réduit le besoin de personnel dans les offices de tourisme.",
+                "Il permet de créer des emplois moins saisonniers et plus stables.",
+                "Il augmente automatiquement les salaires dans les grandes chaînes hôtelières."
               ],
-              "answer": 0,
-              "explanation": "Il permet de limiter « la saturation des grands sites emblématiques »."
+              "answer": 1,
+              "explanation": "Des retombées mieux réparties sur l'année (printemps, automne) permettent de maintenir des emplois durables."
             },
             {
               "id": "ce3-2-5",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel obstacle freine actuellement la démocratisation du tourisme lent ?",
+              "prompt": "Quels deux freins limitent aujourd'hui l'accès au tourisme lent ?",
               "options": [
-                "Le manque d'intérêt des jeunes générations.",
-                "Le temps nécessaire et un coût souvent supérieur aux séjours à bas prix.",
-                "L'absence de guides touristiques sur les régions rurales."
+                "Le manque d'infrastructures numériques et la barrière de la langue.",
+                "Le coût souvent élevé et la nécessité de disposer de longs congés.",
+                "La mauvaise réputation des gîtes ruraux auprès des jeunes."
               ],
               "answer": 1,
-              "explanation": "Il demeure coûteux en temps comme en argent (train longue distance, hébergement écoresponsable)."
+              "explanation": "Le texte cite deux barrières concrètes : le temps (plusieurs semaines consécutives) et l'argent (train, hébergement écoresponsable)."
             },
             {
               "id": "ce3-2-6",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quelle condition est posée en conclusion pour éviter un tourisme réservé aux plus aisés ?",
+              "prompt": "Quel risque social les experts cherchent-ils à éviter dans le dernier paragraphe ?",
               "options": [
-                "Interdire les agences de voyages traditionnelles.",
-                "Développer des offres abordables et améliorer la fiabilité des trains.",
-                "Doubler la durée des congés payés en été."
+                "Que les compagnies ferroviaires suppriment les trains de banlieue.",
+                "Que les grandes capitales perdent tous leurs visiteurs étrangers.",
+                "Que le tourisme lent reste réservé à un public aisé et diplômé."
+              ],
+              "answer": 2,
+              "explanation": "Ils veulent éviter que cette pratique « ne reste le privilège d'une minorité aisée et diplômée »."
+            },
+            {
+              "id": "ce3-2-7",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Quelle condition est jugée décisive en conclusion pour démocratiser le tourisme lent ?",
+              "options": [
+                "Interdire par la loi les séjours de moins d'une semaine.",
+                "Rendre les trains, pistes cyclables et petits hébergements plus accessibles financièrement.",
+                "Supprimer les guides touristiques consacrés aux grandes capitales."
               ],
               "answer": 1,
-              "explanation": "Les collectivités devront investir dans des offres accessibles et des liaisons ferroviaires fiables."
+              "explanation": "Il faut des billets ferroviaires abordables, des pistes cyclables sécurisées et des aides aux petits hébergements accessibles."
             }
           ]
         },
@@ -493,17 +593,17 @@
             {
               "id": "A",
               "name": "Pauline",
-              "text": "Je suis entièrement favorable à la gratuité permanente. Dans les pays où elle existe, les gens entrent volontiers au musée pour trente minutes pendant leur pause déjeuner, sans se sentir obligés de tout voir pour rentabiliser un billet cher. La culture est un bien commun déjà financé par l'impôt."
+              "text": "Je suis entièrement favorable à la gratuité permanente des collections publiques. Dans les pays où elle existe, comme au Royaume-Uni, les gens entrent volontiers au musée pour trente minutes pendant leur pause déjeuner ou un jour de pluie, sans se sentir obligés de tout voir pour rentabiliser un billet à quinze euros. La culture est un bien commun déjà financé par l'impôt : supprimer la barrière du prix change complètement notre rapport aux œuvres."
             },
             {
               "id": "B",
               "name": "Youssef",
-              "text": "Attention aux fausses bonnes idées : les études montrent que la gratuité profite surtout aux personnes déjà diplômées et habituées aux musées, pas forcément aux publics éloignés de la culture. De plus, les musées ont besoin des recettes de la billetterie pour entretenir les œuvres et organiser de grandes expositions."
+              "text": "Attention aux fausses bonnes idées : toutes les enquêtes sociologiques montrent que la gratuité générale profite d'abord aux personnes déjà diplômées et habituées aux musées, pas forcément aux publics qui s'en sentent culturellement éloignés. De plus, les musées ont besoin des recettes de la billetterie — payées notamment par les millions de touristes étrangers — pour restaurer les œuvres, payer les gardiens et organiser de grandes expositions temporaires."
             },
             {
               "id": "C",
               "name": "Hélène",
-              "text": "Plutôt que la gratuité pour tous, y compris pour les touristes très aisés, je préfère un système ciblé : gratuit pour les moins de 26 ans, les demandeurs d'emploi et les enseignants, plus un dimanche gratuit par mois, tout en investissant l'argent des billets dans la médiation culturelle dans les quartiers."
+              "text": "Plutôt que la gratuité indifférenciée pour tous, y compris pour des visiteurs très aisés, je préfère un système ciblé et solidaire : gratuit pour les moins de vingt-six ans, les demandeurs d'emploi, les bénéficiaires des minima sociaux et les enseignants, plus un dimanche gratuit par mois pour tous. Et surtout, utilisons l'argent des billets payants pour financer des médiateurs qui vont directement dans les écoles et les quartiers."
             }
           ],
           "questions": [
@@ -513,7 +613,7 @@
               "points": 1,
               "prompt": "Cette personne craint que la suppression des billets réduise les moyens d'entretien des collections.",
               "answer": "B",
-              "explanation": "Youssef rappelle que les musées ont besoin des recettes de la billetterie pour entretenir les œuvres."
+              "explanation": "Youssef rappelle que les musées ont besoin des recettes de la billetterie pour restaurer les œuvres et payer les équipes."
             },
             {
               "id": "ce3-3-2",
@@ -521,7 +621,7 @@
               "points": 1,
               "prompt": "Cette personne estime que la gratuité favorise des visites courtes et spontanées.",
               "answer": "A",
-              "explanation": "Pauline évoque le fait d'entrer trente minutes pendant la pause déjeuner sans chercher à rentabiliser un billet."
+              "explanation": "Pauline évoque le fait d'entrer trente minutes pendant la pause déjeuner sans chercher à rentabiliser un billet cher."
             },
             {
               "id": "ce3-3-3",
@@ -553,7 +653,7 @@
               "points": 1.5,
               "prompt": "Cette personne souhaite réinvestir les recettes payantes dans des actions culturelles de proximité.",
               "answer": "C",
-              "explanation": "Hélène propose d'investir l'argent des billets dans la médiation culturelle dans les quartiers."
+              "explanation": "Hélène propose d'utiliser l'argent des billets pour financer des médiateurs dans les écoles et les quartiers."
             }
           ]
         }
@@ -570,6 +670,7 @@
         "Distinguez les métiers de bureau des secteurs à forte contrainte (santé, commerce, industrie).",
         "Relisez vos accords, temps et connecteurs logiques en gardant 5 minutes à la fin."
       ],
+      "modelSample": "Bonjour à tous, le débat sur la semaine de quatre jours sans baisse de salaire passionne à juste titre, car il touche directement à notre équilibre de vie et à notre rapport au travail. Ayant suivi de près plusieurs expérimentations récentes en Europe, je souhaite partager un avis nuancé.\n\nCertes, les arguments en faveur de cette évolution sont très convaincants. D'abord, disposer d'une journée supplémentaire chaque semaine réduit sensiblement la fatigue chronique et le stress, ce qui se traduit souvent dans les entreprises pilotes par une baisse nette de l'absentéisme. Par ailleurs, contraints de mieux organiser leur temps, les salariés et leurs responsables éliminent plus facilement les réunions superflues, si bien que la productivité reste généralement stable dans les métiers de bureau. En outre, réduire d'un cinquième les trajets domicile-travail représente un gain appréciable pour le pouvoir d'achat comme pour l'environnement.\n\nToutefois, l'idée d'une généralisation uniforme à l'ensemble de l'économie me paraît irréaliste. En effet, bien que ce modèle fonctionne bien dans le secteur informatique ou le conseil, il soulève d'immenses difficultés dans les hôpitaux, les écoles, les transports publics ou les petits commerces, où la présence humaine doit être assurée en continu. Sans embauches massives — souvent impossibles faute de budgets ou de candidats qualifiés —, la semaine de quatre jours risquerait soit de dégrader le service aux usagers, soit d'alourdir considérablement les journées travaillées, au détriment de la vie familiale.\n\nPar conséquent, plutôt que d'imposer une règle unique par la loi, il serait plus pertinent d'encourager des accords adaptés à chaque branche professionnelle, en laissant le choix entre quatre jours, horaires flexibles ou télétravail. En définitive, la qualité du travail ne se mesure pas seulement au nombre de jours travaillés, mais aussi à l'autonomie laissée aux équipes.",
       "rubric": [
         {
           "id": "pe3-tache",
@@ -603,12 +704,37 @@
       "prepMinutes": 30,
       "examMinutes": 20,
       "maxPoints": 25,
-      "topic": "Faut-il rendre obligatoire le don d'une journée par mois à une association pour renforcer le lien social ?",
-      "stimulus": "Face au recul du bénévolat régulier et à la montée de l'isolement dans les grandes villes, un rapport parlementaire propose d'accorder à chaque salarié et étudiant une journée libérée par mois, rémunérée ou créditée, consacrée à une association locale. Si certains saluent une mesure capable de revitaliser la solidarité, d'autres redoutent une surcharge pour les petites entreprises et rappellent que l'engagement associatif doit rester libre.",
+      "topics": [
+        {
+          "id": "po3-t1",
+          "title": "Faut-il rendre obligatoire le don d'une journée par mois à une association pour renforcer le lien social ?",
+          "source": "D'après Solidarités & Territoires (document calibré B2)",
+          "stimulus": "Face au recul du bénévolat régulier et à la montée de l'isolement dans les grandes villes, un rapport parlementaire propose d'accorder à chaque salarié et étudiant une journée libérée par mois, rémunérée ou créditée, consacrée à une association locale : aide alimentaire, soutien scolaire, protection de la nature ou visite aux personnes âgées. Si certains saluent une mesure capable de revitaliser la solidarité et de briser l'individualisme, d'autres redoutent une surcharge financière et organisationnelle pour les petites entreprises et rappellent que, par définition, l'engagement bénévole perd son sens dès qu'il devient obligatoire.",
+          "relances": [
+            "Un bénévolat obligatoire mérite-t-il encore le nom de bénévolat selon vous ?",
+            "Comment les petites entreprises pourraient-elles supporter le coût d'une journée libérée par mois ?",
+            "Ne risque-t-on pas d'envoyer dans les associations des personnes peu motivées qui demandent beaucoup d'encadrement ?",
+            "Quelles autres mesures pourraient encourager l'engagement citoyen sans le rendre obligatoire ?"
+          ]
+        },
+        {
+          "id": "po3-t2",
+          "title": "Faut-il interdire strictement les réseaux sociaux aux moins de quinze ans ?",
+          "source": "D'après Société Numérique (document calibré B2)",
+          "stimulus": "Inquiets de l'augmentation des troubles du sommeil, de l'anxiété et du cyberharcèlement chez les collégiens, plusieurs gouvernements envisagent d'interdire formellement l'accès aux réseaux sociaux avant l'âge de quinze ans, avec une vérification obligatoire de l'identité à l'inscription. Les pédopsychiatres approuvent largement le principe d'une limite d'âge claire pour aider les parents à poser un cadre. Néanmoins, des spécialistes du numérique soulignent que les adolescents contournent facilement ces blocages techniques, et que la vérification d'identité généralisée pose de sérieuses questions pour la protection de la vie privée de tous les internautes.",
+          "relances": [
+            "Comment vérifier l'âge réel d'un adolescent en ligne sans compromettre la vie privée des adultes ?",
+            "Une interdiction légale ne risque-t-elle pas simplement de pousser les jeunes vers des plateformes moins contrôlées ?",
+            "La responsabilité principale revient-elle aux États, aux plateformes ou aux parents ?",
+            "Les réseaux sociaux n'ont-ils pas aussi des effets positifs pour certains jeunes isolés ?"
+          ]
+        }
+      ],
       "instructions": [
+        "Choisissez 1 sujet parmi les 2 proposés (comme le jour de l'examen).",
         "Préparation (30 min) : dégagez la problématique et préparez un plan nuancé en deux parties avec exemples concrets.",
         "Monologue suivi (5 à 7 min) : exposez votre argumentation avec aisance sans lire vos notes.",
-        "Débat (10 à 13 min) : répondez aux objections (« Un bénévolat obligatoire a-t-il encore un sens ? », « Qui paierait le coût pour les PME ? »)."
+        "Débat (10 à 13 min) : ouvrez les questions de relance ci-dessous pour simuler l'entretien avec le jury."
       ],
       "rubric": [
         {

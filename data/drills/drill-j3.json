@@ -5,9 +5,10 @@
   "title": "CE (Nouveau format QCM) — Les écrans à l'école : outil ou distraction ?",
   "durationMinutes": 25,
   "paragraphs": [
-    "Depuis une décennie, de nombreux établissements scolaires ont investi massivement dans les tablettes numériques et les tableaux interactifs, présentés comme les symboles d'une pédagogie moderne. Pourtant, plusieurs études récentes invitent à nuancer cet enthousiasme. En Suède, pays pionnier de la numérisation scolaire, les autorités ont récemment décidé de réintroduire davantage de manuels papier dès le primaire, constatant un recul de la compréhension de lecture longue chez les élèves.",
-    "Faut-il pour autant bannir tout outil numérique de la classe ? Ce serait une erreur symétrique, estiment les chercheurs en sciences de l'éducation. Le numérique devient précieux lorsqu'il permet d'individualiser le rythme d'apprentissage, d'aider les élèves à besoins particuliers ou de simuler des expériences scientifiques complexes. En revanche, lorsqu'il remplace la prise de notes manuscrite — qui favorise la mémorisation — ou qu'il multiplie les notifications, il fragmente l'attention.",
-    "L'enjeu véritable n'est donc pas de choisir entre le « tout numérique » et le « zéro écran », mais de former les enseignants à un usage raisonné, au service d'objectifs pédagogiques précis."
+    "Depuis une décennie, de nombreux établissements scolaires ont investi massivement dans les tablettes numériques, les ordinateurs portables et les tableaux interactifs, longtemps présentés comme les symboles incontournables d'une pédagogie moderne. Pourtant, plusieurs études internationales récentes invitent à nuancer cet enthousiasme initial. En Suède, pays pionnier de la numérisation scolaire dès le plus jeune âge, les autorités éducatives ont récemment décidé de faire machine arrière et de réintroduire davantage de manuels papier dès l'école primaire, après avoir constaté un recul inquiétant de la compréhension de lecture longue chez les élèves.",
+    "Faut-il pour autant bannir tout outil numérique de la classe et revenir à l'école d'il y a trente ans ? Ce serait une erreur symétrique, estiment la majorité des chercheurs en sciences de l'éducation. Le numérique devient réellement précieux lorsqu'il répond à un besoin pédagogique précis : individualiser le rythme d'apprentissage dans une classe hétérogène, accompagner les élèves dyslexiques ou en situation de handicap grâce à la synthèse vocale, ou encore simuler en trois dimensions des expériences scientifiques difficiles à réaliser en laboratoire.",
+    "En revanche, les neurosciences montrent que l'écran perd son intérêt lorsqu'il remplace systématiquement des gestes fondamentaux. La prise de notes manuscrite, par exemple, oblige le cerveau à synthétiser l'information et favorise nettement mieux la mémorisation à long terme que la frappe mécanique sur un clavier. De même, lire un texte long sur une tablette connectée expose en permanence à la tentation des notifications et fragmente la concentration.",
+    "L'enjeu véritable n'est donc pas de choisir entre le « tout numérique » et le « zéro écran », mais d'investir prioritairement dans la formation continue des enseignants afin que chaque outil — livre papier ou support numérique — soit mobilisé au bon moment, au service d'objectifs d'apprentissage clairs."
   ],
   "questions": [
     {
@@ -16,12 +17,12 @@
       "points": 2,
       "prompt": "Quelle est la thèse principale défendue dans ce texte ?",
       "options": [
+        "Le numérique est pertinent s'il est encadré, alterné avec le papier et guidé par des objectifs précis.",
         "Il faut supprimer tous les écrans des écoles dès le primaire.",
-        "Le numérique est utile s'il est encadré et adapté à des objectifs pédagogiques précis.",
-        "Les manuels papier sont totalement dépassés face aux tablettes."
+        "Les manuels papier sont totalement dépassés face aux tablettes interactives."
       ],
-      "answer": 1,
-      "explanation": "Le dernier paragraphe résume qu'il faut éviter les deux extrêmes et privilégier un usage raisonné."
+      "answer": 0,
+      "explanation": "Le texte rejette les deux extrêmes (« tout numérique » vs « zéro écran ») et prône un usage raisonné et complémentaire."
     },
     {
       "id": "j3-ce-2",
@@ -29,38 +30,64 @@
       "points": 2,
       "prompt": "Pourquoi la Suède a-t-elle décidé de revenir partiellement aux manuels papier ?",
       "options": [
-        "Parce que les tablettes coûtaient trop cher à entretenir.",
-        "Parce qu'une baisse de la compréhension des textes longs a été observée.",
-        "Parce que les enseignants refusaient d'utiliser les tableaux interactifs."
+        "Parce que les enseignants refusaient d'utiliser les tableaux interactifs.",
+        "Parce qu'une baisse de la compréhension des textes longs a été observée chez les élèves.",
+        "Parce que le renouvellement des tablettes pesait trop lourd sur le budget."
       ],
       "answer": 1,
-      "explanation": "Les autorités suédoises ont constaté un recul de la compréhension de lecture longue chez les élèves."
+      "explanation": "Les autorités suédoises ont constaté un recul inquiétant de la compréhension de lecture longue."
     },
     {
       "id": "j3-ce-3",
       "type": "qcm",
       "points": 2,
-      "prompt": "Dans quel cas le numérique apporte-t-il une réelle valeur ajoutée selon les chercheurs ?",
+      "prompt": "Dans quels cas le numérique apporte-t-il une réelle valeur ajoutée selon les chercheurs ?",
       "options": [
-        "Lorsqu'il remplace entièrement la prise de notes manuscrite.",
-        "Lorsqu'il adapte le rythme aux besoins spécifiques des élèves ou simule des expériences.",
-        "Lorsqu'il permet aux élèves de consulter leurs notifications en classe."
+        "Lorsqu'il remplace intégralement l'écriture manuscrite dès le primaire.",
+        "Lorsqu'il permet aux élèves d'échanger en direct pendant les cours.",
+        "Lorsqu'il adapte le rythme aux besoins spécifiques, aide les élèves dyslexiques ou simule des expériences."
       ],
-      "answer": 1,
-      "explanation": "Le texte cite l'individualisation du rythme, l'aide aux élèves à besoins particuliers et la simulation d'expériences complexes."
+      "answer": 2,
+      "explanation": "Le texte cite l'individualisation, la synthèse vocale pour les élèves dyslexiques/en situation de handicap et les simulations scientifiques 3D."
     },
     {
       "id": "j3-ce-4",
       "type": "qcm",
       "points": 2,
-      "prompt": "Que reproche le texte à la prise de notes sur écran par rapport à l'écriture manuscrite ?",
+      "prompt": "Pourquoi la prise de notes à la main est-elle jugée plus efficace pour la mémoire ?",
       "options": [
-        "Elle favorise moins la mémorisation et expose à des distractions.",
-        "Elle est trop lente pour les élèves du primaire.",
-        "Elle empêche les enseignants de corriger les copies."
+        "Parce qu'elle permet d'écrire plus vite que sur un clavier d'ordinateur.",
+        "Parce qu'elle contraint le cerveau à reformuler et synthétiser ce qui est entendu.",
+        "Parce qu'elle évite la fatigue visuelle en fin de journée."
+      ],
+      "answer": 1,
+      "explanation": "La prise de notes manuscrite « oblige le cerveau à synthétiser l'information » contrairement à la frappe mécanique."
+    },
+    {
+      "id": "j3-ce-5",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quel défaut présente la lecture longue sur une tablette connectée ?",
+      "options": [
+        "Les notifications risquent de briser la concentration des élèves.",
+        "Les textes numériques sont souvent incomplets.",
+        "Les élèves ne peuvent pas annoter les paragraphes importants."
       ],
       "answer": 0,
-      "explanation": "Le texte souligne que la prise de notes manuscrite favorise la mémorisation, tandis que les notifications fragmentent l'attention."
+      "explanation": "Elle expose en permanence à la tentation des notifications et fragmente la concentration."
+    },
+    {
+      "id": "j3-ce-6",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle priorité est mise en avant dans la conclusion ?",
+      "options": [
+        "Équiper chaque foyer d'une connexion haut débit gratuite.",
+        "Interdire l'usage d'Internet dans les écoles primaires européennes.",
+        "Former les enseignants à choisir le support le plus adapté à chaque activité."
+      ],
+      "answer": 2,
+      "explanation": "L'enjeu est d'investir dans la formation continue des enseignants pour mobiliser chaque outil au bon moment."
     }
   ]
 }

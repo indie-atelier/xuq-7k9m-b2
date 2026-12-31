@@ -2,26 +2,34 @@
   "id": "drill-j20",
   "day": 20,
   "skill": "co",
-  "title": "CO — Débat multi-locuteurs : Plateformes de streaming & cinéma",
+  "title": "CO — Débat multi-locuteurs : Plateformes de streaming & salles de cinéma",
   "durationMinutes": 20,
   "maxListens": 2,
-  "audioFile": "audio/drill-j20-7f0da809883264e1.mp3",
+  "audioFile": "audio/drill-j20-3d86878f19420d3f.mp3",
   "segments": [
     {
       "speaker": "M",
-      "text": "Bienvenue dans notre débat culturel. Les plateformes de streaming menacent-elles les salles de cinéma ? Pour en débattre, nous accueillons Camille Laurent, directrice d'un cinéma indépendant, et Antoine Mercier, producteur."
+      "text": "Bienvenue dans notre débat culturel. Les plateformes de streaming menacent-elles durablement les salles de cinéma ? Pour en débattre, nous accueillons Camille Laurent, directrice d'un cinéma indépendant, et Antoine Mercier, producteur de films et de séries. Camille, votre constat est plutôt inquiet."
     },
     {
       "speaker": "F",
-      "text": "Soyons clairs : le streaming a bouleversé nos habitudes. Beaucoup de spectateurs préfèrent désormais attendre quelques mois pour voir un film sur leur canapé plutôt que de payer une place en salle. Si nous ne défendons pas la sortie exclusive au cinéma, les petites salles de quartier disparaîtront."
+      "text": "Soyons lucides : le streaming a profondément bouleversé les habitudes du public. Pour le prix d'une seule place de cinéma, une famille dispose d'un catalogue illimité pendant un mois sur son canapé. Beaucoup de spectateurs préfèrent désormais attendre quelques mois la mise en ligne plutôt que de se déplacer. Si les pouvoirs publics ne défendent pas la chronologie des médias — c'est-à-dire la période d'exclusivité en salle —, les petits cinémas de quartier et d'art et essai risquent de disparaître."
     },
     {
       "speaker": "M",
-      "text": "Antoine Mercier, partagez-vous ce constat pessimiste ?"
+      "text": "Antoine Mercier, en tant que producteur, partagez-vous ce diagnostic pessimiste ?"
     },
     {
       "speaker": "M",
-      "text": "Je comprends l'inquiétude de Camille, mais le tableau est plus contrasté. Les plateformes financent aussi des séries et des documentaires audacieux qui n'auraient jamais trouvé de distributeur en salle. En outre, les chiffres montrent que les abonnés aux plateformes restent paradoxalement les plus fidèles spectateurs des cinémas, à condition que la salle offre une vraie expérience collective : débats, rencontres ou qualité sonore irréprochable."
+      "text": "Je comprends parfaitement l'inquiétude de Camille, mais la réalité est plus contrastée. En France, les plateformes sont désormais obligées d'investir une part importante de leur chiffre d'affaires dans la création européenne et indépendante. Elles financent ainsi des documentaires et des séries audacieuses qui n'auraient jamais trouvé de distributeur en salle. En outre, les études montrent que les abonnés aux plateformes restent paradoxalement les spectateurs les plus fidèles des cinémas."
+    },
+    {
+      "speaker": "F",
+      "text": "C'est vrai pour les grands films à spectacle, Antoine, mais beaucoup moins pour les films d'auteur à petit budget ! Pour continuer à attirer le public, nous devons désormais faire beaucoup plus que projeter un film : nous organisons des débats avec des réalisateurs, des séances dédiées aux scolaires et des soirées thématiques qui recréent un vrai plaisir collectif qu'aucun écran domestique ne peut remplacer."
+    },
+    {
+      "speaker": "M",
+      "text": "Sur ce point, nous sommes entièrement d'accord : l'avenir de la salle passe par l'expérience collective et la qualité technique irréprochable, en complément du streaming plutôt qu'en guerre ouverte contre lui."
     }
   ],
   "questions": [
@@ -29,40 +37,79 @@
       "id": "j20-co-1",
       "type": "qcm",
       "points": 2,
-      "prompt": "Que redoute Camille Laurent si l'exclusivité des sorties en salle n'est pas protégée ?",
+      "prompt": "Quel argument économique Camille Laurent avance-t-elle pour expliquer le succès du streaming ?",
       "options": [
-        "La fermeture des petits cinémas de proximité.",
-        "La hausse du prix des abonnements de streaming.",
-        "La baisse du nombre de films étrangers produits."
+        "Les cinémas ont doublé leurs tarifs en deux ans.",
+        "Un abonnement mensuel coûte à peu près le prix d'un seul billet de cinéma.",
+        "Les plateformes offrent des places gratuites dans les salles."
       ],
-      "answer": 0,
-      "explanation": "Elle affirme que sans sortie exclusive au cinéma, les petites salles de quartier disparaîtront."
+      "answer": 1,
+      "explanation": "Pour le prix d'une seule place de cinéma, une famille dispose d'un catalogue illimité pendant un mois."
     },
     {
       "id": "j20-co-2",
       "type": "qcm",
       "points": 2,
-      "prompt": "Quel aspect positif des plateformes Antoine Mercier souligne-t-il ?",
+      "prompt": "Que réclame-t-elle pour protéger les cinémas de quartier ?",
       "options": [
-        "Elles reversent la totalité de leurs bénéfices aux cinémas indépendants.",
-        "Elles permettent de financer des œuvres originales qui n'auraient pas eu accès aux salles.",
-        "Elles remplacent avantageusement les festivals internationaux."
+        "La suppression des grands complexes multiplexes.",
+        "L'interdiction des plateformes étrangères en Europe.",
+        "Le maintien d'une période d'exclusivité des films en salle avant leur mise en ligne."
       ],
-      "answer": 1,
-      "explanation": "Il indique qu'elles financent des séries et documentaires audacieux qui n'auraient pas trouvé de distributeur en salle."
+      "answer": 2,
+      "explanation": "Elle demande de défendre la chronologie des médias (période d'exclusivité en salle)."
     },
     {
       "id": "j20-co-3",
       "type": "qcm",
       "points": 2,
-      "prompt": "Selon Antoine Mercier, comment les salles peuvent-elles conserver leur public ?",
+      "prompt": "Quelle obligation légale française Antoine Mercier met-il en avant ?",
       "options": [
-        "En proposant des billets entièrement gratuits le soir.",
-        "En valorisant l'expérience collective, les rencontres et la qualité technique.",
-        "En diffusant les séries des plateformes sur grand écran."
+        "Les plateformes n'ont plus le droit de produire de documentaires.",
+        "Les plateformes doivent reverser 50 % de leurs abonnements aux petits cinémas.",
+        "Les plateformes doivent réinvestir une part de leurs revenus dans la création européenne."
+      ],
+      "answer": 2,
+      "explanation": "Elles sont obligées d'investir une part importante de leur chiffre d'affaires dans la création européenne et indépendante."
+    },
+    {
+      "id": "j20-co-4",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quel fait paradoxal Antoine Mercier souligne-t-il au sujet des abonnés aux plateformes ?",
+      "options": [
+        "Ils se désabonnent majoritairement pendant l'été.",
+        "Ils figurent parmi les spectateurs les plus assidus des salles de cinéma.",
+        "Ils ne regardent presque jamais de films en entier."
       ],
       "answer": 1,
-      "explanation": "Il cite une vraie expérience collective : débats, rencontres et qualité sonore irréprochable."
+      "explanation": "Les études montrent que les abonnés aux plateformes restent les spectateurs les plus fidèles des cinémas."
+    },
+    {
+      "id": "j20-co-5",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Comment Camille Laurent nuance-t-elle cet argument ?",
+      "options": [
+        "Elle précise que cette fidélité profite surtout aux grands films à spectacle, moins aux films d'auteur.",
+        "Elle affirme que les chiffres cités par Antoine sont entièrement faux.",
+        "Elle estime que les séries remplacent définitivement les longs-métrages."
+      ],
+      "answer": 0,
+      "explanation": "Elle répond : « C'est vrai pour les grands films à spectacle, mais beaucoup moins pour les films d'auteur à petit budget »."
+    },
+    {
+      "id": "j20-co-6",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Sur quel point les deux invités se rejoignent-ils en conclusion ?",
+      "options": [
+        "La force des salles repose sur l'expérience collective, les rencontres et la qualité technique.",
+        "Le prix des places de cinéma doit être fixé par l'État.",
+        "Il faut interdire la sortie de films d'auteur sur les plateformes."
+      ],
+      "answer": 0,
+      "explanation": "Ils s'accordent sur l'expérience collective (débats, soirées) et la qualité technique irréprochable en complément du streaming."
     }
   ]
 }

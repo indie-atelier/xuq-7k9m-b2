@@ -46,18 +46,18 @@
       "explanation": "Sonia décrit une coopérative citoyenne dans laquelle les habitants investissent et choisissent l'emplacement."
     },
     {
-      "id": "j23-m-4",
-      "points": 1.5,
-      "prompt": "Cette personne propose d'équiper prioritairement des surfaces déjà artificialisées.",
-      "answer": "B",
-      "explanation": "Marc suggère les panneaux solaires sur les toits des entrepôts et des parkings existants."
-    },
-    {
       "id": "j23-m-5",
       "points": 1.5,
       "prompt": "Cette personne juge contradictoire de vouloir une énergie propre tout en rejetant les infrastructures locales.",
       "answer": "A",
       "explanation": "Claire souligne qu'on ne peut réclamer une électricité décarbonée tout en refusant toute installation près de chez soi."
+    },
+    {
+      "id": "j23-m-4",
+      "points": 1.5,
+      "prompt": "Cette personne propose d'équiper prioritairement des surfaces déjà artificialisées.",
+      "answer": "B",
+      "explanation": "Marc suggère les panneaux solaires sur les toits des entrepôts et des parkings existants."
     },
     {
       "id": "j23-m-6",

@@ -46,18 +46,18 @@
       "explanation": "Nadia habite près d'un parc naturel pris d'assaut chaque été et soutient une régulation stricte."
     },
     {
-      "id": "j9-m-4",
-      "points": 1.5,
-      "prompt": "Cette personne propose de modifier le calendrier des vacances comme solution alternative.",
-      "answer": "B",
-      "explanation": "Thomas suggère de « mieux répartir les congés scolaires » plutôt que d'interdire l'accès."
-    },
-    {
       "id": "j9-m-5",
       "points": 1.5,
       "prompt": "Cette personne souhaite que les résidents ne soient pas soumis aux mêmes restrictions financières.",
       "answer": "C",
       "explanation": "Élise pose comme condition que « les habitants locaux restent libres d'y accéder gratuitement »."
+    },
+    {
+      "id": "j9-m-4",
+      "points": 1.5,
+      "prompt": "Cette personne propose de modifier le calendrier des vacances comme solution alternative.",
+      "answer": "B",
+      "explanation": "Thomas suggère de « mieux répartir les congés scolaires » plutôt que d'interdire l'accès."
     },
     {
       "id": "j9-m-6",

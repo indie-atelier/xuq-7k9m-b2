@@ -5,23 +5,31 @@
   "title": "CO — Opinions & nuances : S'informer sur les réseaux sociaux",
   "durationMinutes": 20,
   "maxListens": 2,
-  "audioFile": "audio/drill-j8-e6c15e99d8ccb641.mp3",
+  "audioFile": "audio/drill-j8-f12dda3389a5d1a5.mp3",
   "segments": [
     {
       "speaker": "M",
-      "text": "Aujourd'hui dans Décryptage Médias, nous recevons Claire Vasseur, journaliste et chercheuse sur les usages numériques. Claire, faut-il s'alarmer de voir les jeunes s'informer majoritairement via des vidéos courtes sur les réseaux sociaux ?"
+      "text": "Aujourd'hui dans Décryptage Médias, nous recevons Claire Vasseur, journaliste et chercheuse sur les usages numériques. Claire, faut-il s'alarmer de voir les jeunes adultes s'informer majoritairement via des vidéos courtes sur les réseaux sociaux ?"
     },
     {
       "speaker": "F",
-      "text": "S'alarmer, non, mais rester lucide, certainement. On entend souvent dire que cette génération ne s'intéresse plus à l'actualité. C'est faux : elle consomme même davantage d'informations qu'il y a vingt ans. Ce qui pose problème, c'est la logique des algorithmes qui privilégient l'émotion et l'indignation plutôt que la mise en contexte."
+      "text": "S'alarmer, non, mais rester très lucide, certainement. On entend sans cesse dire que cette génération ne s'intéresse plus à l'actualité. C'est complètement faux : les enquêtes montrent qu'elle consomme même davantage d'informations qu'il y a vingt ans, notamment sur le climat, les droits sociaux ou l'actualité internationale. Ce qui pose réellement problème, c'est l'architecture des algorithmes de recommandation, qui privilégient l'émotion, la peur et l'indignation — parce que cela retient l'attention — plutôt que la nuance et la mise en contexte."
     },
     {
       "speaker": "M",
-      "text": "Les médias traditionnels ont-ils leur part de responsabilité ?"
+      "text": "Et les médias traditionnels ont-ils une part de responsabilité dans cette évolution ?"
     },
     {
       "speaker": "F",
-      "text": "En partie, oui. Pendant longtemps, ils ont regardé ces plateformes avec condescendance avant de s'y précipiter sans toujours adapter leur rigueur éditoriale. Heureusement, on voit aujourd'hui des rédactions qui parviennent à produire des formats courts à la fois accessibles et rigoureusement vérifiés."
+      "text": "En partie, oui. Pendant de nombreuses années, une grande partie de la presse a regardé ces plateformes avec une certaine condescendance, en les jugeant superficielles. Puis, lorsque l'audience a basculé, certains médias s'y sont précipités dans l'urgence, en adoptant parfois des titres racoleurs sans toujours préserver leur rigueur éditoriale. Heureusement, on observe aujourd'hui un tournant positif : de plus en plus de rédactions parviennent à concevoir des formats courts de deux minutes qui restent à la fois dynamiques, pédagogiques et rigoureusement vérifiés."
+    },
+    {
+      "speaker": "M",
+      "text": "Que recommandez-vous concrètement aux internautes pour ne pas se laisser manipuler ?"
+    },
+    {
+      "speaker": "F",
+      "text": "Trois réflexes simples : vérifier qui finance et produit le compte que l'on suit, croiser une information choquante avec au moins deux sources indépendantes avant de la partager, et diversifier volontairement ses abonnements pour sortir de sa bulle de filtre. L'esprit critique ne consiste pas à douter de tout, mais à savoir sur quelles méthodes s'appuie une information fiable."
     }
   ],
   "questions": [
@@ -29,14 +37,14 @@
       "id": "j8-co-1",
       "type": "qcm",
       "points": 2,
-      "prompt": "Quelle est la position de l'invitée face à l'information sur les réseaux sociaux ?",
+      "prompt": "Quelle est la position globale de Claire Vasseur face à l'information sur les réseaux sociaux ?",
       "options": [
-        "Elle juge la situation catastrophique et réclame leur interdiction.",
         "Elle adopte une attitude nuancée : vigilante face aux algorithmes mais non alarmiste.",
+        "Elle juge la situation catastrophique et réclame leur interdiction.",
         "Elle estime que les réseaux sociaux sont plus fiables que la presse écrite."
       ],
-      "answer": 1,
-      "explanation": "Elle dit « S'alarmer, non, mais rester lucide, certainement » et pointe spécifiquement la logique des algorithmes."
+      "answer": 0,
+      "explanation": "Elle dit « S'alarmer, non, mais rester très lucide, certainement » et pointe spécifiquement les algorithmes."
     },
     {
       "id": "j8-co-2",
@@ -45,37 +53,63 @@
       "prompt": "Que réfute-t-elle au sujet des jeunes générations ?",
       "options": [
         "L'idée qu'elles se désintéressent de l'actualité.",
-        "Le fait qu'elles utilisent des vidéos courtes.",
-        "Leur sensibilité aux contenus émotionnels."
+        "Leur sensibilité aux contenus émotionnels.",
+        "Le fait qu'elles regardent des vidéos courtes."
       ],
       "answer": 0,
-      "explanation": "Elle affirme qu'il est faux de dire que cette génération ne s'intéresse plus à l'actualité."
+      "explanation": "Elle affirme qu'il est faux de dire qu'elles ne s'intéressent plus à l'actualité : elles en consomment même davantage."
     },
     {
       "id": "j8-co-3",
       "type": "qcm",
       "points": 2,
-      "prompt": "Que reproche-t-elle aux médias traditionnels par le passé ?",
+      "prompt": "Pourquoi les algorithmes privilégient-ils l'indignation et l'émotion selon elle ?",
       "options": [
-        "D'avoir investi trop tôt dans les réseaux sociaux.",
-        "D'avoir d'abord méprisé ces plateformes avant d'y aller parfois sans assez de rigueur.",
-        "D'avoir refusé toute forme de vérification des faits."
+        "Parce que les journalistes refusent d'expliquer le contexte.",
+        "Parce que ces contenus retiennent plus longtemps l'attention des utilisateurs.",
+        "Parce que les formats courts interdisent toute nuance."
       ],
       "answer": 1,
-      "explanation": "« Regarder avec condescendance » est reformulé par « mépriser », suivi d'une précipitation sans toujours adapter la rigueur."
+      "explanation": "Les algorithmes privilégient l'émotion, la peur et l'indignation « parce que cela retient l'attention »."
     },
     {
       "id": "j8-co-4",
       "type": "qcm",
       "points": 2,
-      "prompt": "Quelle évolution positive souligne-t-elle en conclusion ?",
+      "prompt": "Que reproche-t-elle aux médias traditionnels par le passé ?",
       "options": [
-        "La disparition progressive des algorithmes sur les grandes plateformes.",
-        "Le retour massif des jeunes vers les journaux imprimés.",
-        "L'apparition de formats courts à la fois clairs et journalistiquement fiables."
+        "D'avoir investi trop tôt dans les réseaux sociaux.",
+        "D'avoir refusé toute forme de vérification des faits.",
+        "D'avoir d'abord méprisé ces plateformes avant d'y aller parfois sans assez de rigueur."
       ],
       "answer": 2,
-      "explanation": "Elle note que des rédactions parviennent aujourd'hui à produire des formats courts accessibles et rigoureusement vérifiés."
+      "explanation": "« Regarder avec condescendance » est reformulé par « mépriser », suivi d'une précipitation avec parfois des titres racoleurs."
+    },
+    {
+      "id": "j8-co-5",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle évolution encourageante constate-t-elle aujourd'hui ?",
+      "options": [
+        "La suppression progressive des algorithmes sur les grandes plateformes.",
+        "L'apparition de vidéos courtes à la fois accessibles et journalistiquement fiables.",
+        "Le retour massif des jeunes vers les journaux télévisés classiques."
+      ],
+      "answer": 1,
+      "explanation": "De plus en plus de rédactions produisent des formats courts dynamiques, pédagogiques et rigoureusement vérifiés."
+    },
+    {
+      "id": "j8-co-6",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Comment définit-elle l'esprit critique en conclusion ?",
+      "options": [
+        "Ne jamais partager d'articles sur les réseaux sociaux.",
+        "Se méfier systématiquement de toutes les informations publiées en ligne.",
+        "Comprendre les méthodes de vérification qui rendent une source crédible."
+      ],
+      "answer": 2,
+      "explanation": "L'esprit critique ne consiste pas à douter de tout, mais à savoir sur quelles méthodes s'appuie une information fiable."
     }
   ]
 }

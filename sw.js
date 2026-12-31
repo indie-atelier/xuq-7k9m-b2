@@ -1,4 +1,4 @@
-const CACHE_NAME = "delphie-v4";
+const CACHE_NAME = "delphie-v5";
 const PRECACHE_URLS = [
   "./",
   "./index.html",

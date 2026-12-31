@@ -14,85 +14,97 @@
           "type": "long",
           "maxListens": 2,
           "points": 9,
-          "audioFile": "audio/co2-ex1-d4303a36ad074cad.mp3",
+          "audioFile": "audio/co2-ex1-a6049ccee7193582.mp3",
           "segments": [
             {
               "speaker": "M",
-              "text": "Bonjour à tous. Aujourd'hui dans Territoires d'avenir, nous recevons Sophie Lambert, coordinatrice d'un tiers-lieu installé dans une ancienne usine textile à Limoges. Sophie, pourquoi ces espaces hybrides séduisent-ils autant les villes moyennes ?"
+              "text": "Bonjour à tous. Aujourd'hui dans Territoires d'avenir, nous recevons Sophie Lambert, coordinatrice d'un tiers-lieu installé dans une ancienne usine textile au cœur de Limoges. Sophie, on recense désormais plus de trois mille tiers-lieux en France. Pourquoi ces espaces hybrides séduisent-ils particulièrement les villes moyennes ?"
             },
             {
               "speaker": "F",
-              "text": "Bonjour. Dans beaucoup de villes moyennes, il existe de vastes bâtiments industriels vides en centre-ville. Les transformer en tiers-lieux qui réunissent à la fois des ateliers d'artisans, un café associatif, un espace de coworking et une salle de concerts permet de redonner vie à tout un quartier sans construire de béton neuf."
+              "text": "Bonjour. Dans beaucoup de villes moyennes, la désindustrialisation a laissé de vastes bâtiments vides en plein centre-ville ou près des gares. Plutôt que de les laisser se dégrader ou de les raser pour construire des immeubles standardisés, les transformer en tiers-lieux qui réunissent à la fois des ateliers d'artisans, un café associatif, un espace de coworking et une salle de concerts permet de redonner vie à tout un quartier sans artificialiser de nouveaux terrains."
             },
             {
               "speaker": "M",
-              "text": "Qui fréquente concrètement votre tiers-lieu au quotidien ? Est-ce réservé à un public jeune et connecté ?"
+              "text": "Qui fréquente concrètement votre tiers-lieu au quotidien ? Certains critiques disent que ces endroits restent réservés à un public jeune, diplômé et très connecté."
             },
             {
               "speaker": "F",
-              "text": "Pas du tout, et c'est même ce dont nous sommes les plus fiers. Bien sûr, nous accueillons des travailleurs indépendants et des étudiants dans l'espace de coworking. Mais le café associatif et les ateliers de réparation attirent aussi beaucoup de retraités et de familles du quartier qui ne se seraient jamais croisés ailleurs."
+              "text": "C'est un reproche que nous prenons très au sérieux, car le risque d'entre-soi existe bel et bien si l'on n'y prend pas garde. Chez nous, c'est justement la mixité des publics qui fait notre plus grande fierté. Bien sûr, nous accueillons des travailleurs indépendants, des graphistes et des étudiants dans la partie coworking. Mais le café associatif à prix libre, la cantine anti-gaspillage et les ateliers hebdomadaires de couture ou de réparation de vélos attirent aussi beaucoup de retraités, d'ouvriers et de familles du quartier qui ne se seraient jamais croisés ailleurs."
             },
             {
               "speaker": "M",
-              "text": "Le modèle économique est-il facile à équilibrer ?"
+              "text": "Sur le plan financier, le modèle économique est-il facile à équilibrer sur la durée ?"
             },
             {
               "speaker": "F",
-              "text": "C'est notre principal défi. Les premières années, le soutien des collectivités est indispensable pour rénover les locaux et les mettre aux normes. Ensuite, nous combinons plusieurs ressources : la location de bureaux, la billetterie et la restauration. Cela nous évite de dépendre d'une seule subvention, même si l'équilibre reste fragile face à la hausse des coûts de l'énergie."
+              "text": "C'est clairement notre principal défi. Les deux ou trois premières années, le soutien des collectivités locales est indispensable pour rénover les locaux, assurer l'isolation thermique et mettre le bâtiment aux normes de sécurité. Ensuite, nous combinons plusieurs sources de revenus : la location de bureaux, la privatisation de salles pour des séminaires, la billetterie culturelle et la restauration. Cette diversification nous évite de dépendre d'une seule subvention publique, même si l'équilibre demeure fragile face à l'inflation et à la hausse des factures d'énergie."
+            },
+            {
+              "speaker": "M",
+              "text": "Et comment gérez-vous les décisions au quotidien avec autant d'acteurs différents sous le même toit ?"
+            },
+            {
+              "speaker": "F",
+              "text": "Nous fonctionnons sous forme de société coopérative : salariés, bénévoles, artisans résidents et représentants de la mairie siègent au conseil d'administration. Cela ralentit parfois certaines décisions par rapport à une entreprise classique, mais c'est ce qui garantit que le projet reste fidèle à sa mission d'intérêt général et ne se transforme pas en simple centre commercial branché."
+            },
+            {
+              "speaker": "M",
+              "text": "Merci beaucoup Sophie Lambert pour ce témoignage concret."
             }
           ],
           "questions": [
             {
               "id": "co2-1-1",
               "type": "qcm",
-              "points": 1.5,
+              "points": 1,
               "prompt": "Quel avantage urbanistique des tiers-lieux Sophie Lambert met-elle en avant ?",
               "options": [
-                "Ils permettent de réutiliser d'anciens bâtiments sans artificialiser de nouveaux terrains.",
-                "Ils remplacent les équipements municipaux dans les quartiers périphériques.",
-                "Ils sont plus rapides à construire que des immeubles classiques."
+                "Ils remplacent les équipements municipaux dans les zones périphériques.",
+                "Ils permettent de réutiliser d'anciens sites industriels sans construire sur de nouveaux terrains.",
+                "Ils sont moins coûteux à chauffer que des immeubles récents."
               ],
-              "answer": 0,
-              "explanation": "Elle explique qu'on réutilise de vastes bâtiments industriels vides « sans construire de béton neuf »."
+              "answer": 1,
+              "explanation": "Elle explique qu'on transforme de vastes bâtiments industriels vides « sans artificialiser de nouveaux terrains »."
             },
             {
               "id": "co2-1-2",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Quelle est la particularité d'un tiers-lieu selon son témoignage ?",
+              "points": 1,
+              "prompt": "Que reconnaît Sophie Lambert face à la critique de l'entre-soi ?",
               "options": [
-                "Il est dédié exclusivement aux métiers de l'artisanat textile.",
-                "Il mélange plusieurs activités professionnelles, culturelles et sociales au même endroit.",
-                "Il accueille uniquement des événements ponctuels le week-end."
+                "Que le risque existe si l'équipe ne veille pas activement à diversifier les publics.",
+                "Que le tiers-lieu cible volontairement en priorité les jeunes diplômés.",
+                "Que ce reproche est totalement infondé dans tous les tiers-lieux."
               ],
-              "answer": 1,
-              "explanation": "Il réunit ateliers d'artisans, café associatif, coworking et salle de concerts."
+              "answer": 0,
+              "explanation": "Elle dit prendre ce reproche au sérieux car « le risque d'entre-soi existe bel et bien si l'on n'y prend pas garde »."
             },
             {
               "id": "co2-1-3",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "De quoi Sophie Lambert se dit-elle particulièrement fière ?",
+              "points": 1,
+              "prompt": "Comment le tiers-lieu attire-t-il des retraités et des familles du quartier ?",
               "options": [
-                "De la mixité des publics et des générations qui fréquentent le lieu.",
-                "Du nombre élevé d'entreprises internationales installées dans le coworking.",
-                "De la gratuité totale de tous les concerts organisés."
+                "Grâce à des conférences numériques réservées aux seniors.",
+                "Grâce à un café à prix libre, une cantine et des ateliers pratiques ouverts à tous.",
+                "Grâce à des réductions offertes par les commerces voisins."
               ],
-              "answer": 0,
-              "explanation": "Elle souligne que travailleurs indépendants, étudiants, retraités et familles se croisent dans le tiers-lieu."
+              "answer": 1,
+              "explanation": "Elle cite le café associatif à prix libre, la cantine anti-gaspillage et les ateliers de couture ou de réparation de vélos."
             },
             {
               "id": "co2-1-4",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "À quoi sert principalement l'aide des collectivités au début du projet ?",
+              "prompt": "À quoi sert principalement l'aide des collectivités au démarrage du projet ?",
               "options": [
-                "À payer les salaires des artisans indépendants.",
-                "À financer la rénovation et la mise aux normes des bâtiments.",
-                "À subventionner les repas servis au café associatif."
+                "À organiser gratuitement les concerts d'inauguration.",
+                "À financer la rénovation, l'isolation et la mise aux normes du bâtiment.",
+                "À payer les loyers des travailleurs indépendants la première année."
               ],
               "answer": 1,
-              "explanation": "Le soutien des collectivités est indispensable les premières années pour rénover les locaux et les mettre aux normes."
+              "explanation": "Le soutien des collectivités est indispensable pour rénover les locaux, assurer l'isolation thermique et les normes de sécurité."
             },
             {
               "id": "co2-1-5",
@@ -100,199 +112,263 @@
               "points": 1.5,
               "prompt": "Pourquoi le tiers-lieu combine-t-il plusieurs sources de revenus ?",
               "options": [
-                "Pour ne pas être vulnérable à la suppression d'une subvention unique.",
-                "Pour dégager d'importants bénéfices distribués aux adhérents.",
-                "Parce que la loi interdit aux associations de recevoir des aides publiques."
+                "Parce que la restauration seule est interdite dans une association.",
+                "Pour verser des dividendes élevés aux membres fondateurs.",
+                "Pour ne pas être vulnérable à la perte d'une subvention unique."
               ],
-              "answer": 0,
-              "explanation": "La diversification des ressources évite de dépendre d'une seule subvention."
+              "answer": 2,
+              "explanation": "La diversification des ressources évite de dépendre d'une seule subvention publique."
             },
             {
               "id": "co2-1-6",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel facteur récent rend encore l'équilibre financier fragile ?",
+              "prompt": "Quel facteur économique pèse actuellement sur l'équilibre du lieu ?",
               "options": [
-                "La baisse de fréquentation des ateliers de réparation.",
-                "L'augmentation des factures énergétiques.",
-                "Le départ des étudiants vers les grandes métropoles."
+                "Le départ des artisans vers d'autres régions.",
+                "La baisse du nombre de séminaires d'entreprises.",
+                "L'inflation et l'augmentation des coûts énergétiques."
+              ],
+              "answer": 2,
+              "explanation": "L'équilibre demeure fragile « face à l'inflation et à la hausse des factures d'énergie »."
+            },
+            {
+              "id": "co2-1-7",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Quel avantage Sophie Lambert attribue-t-elle au statut coopératif malgré sa lenteur ?",
+              "options": [
+                "Il dispense le lieu de respecter les normes de sécurité.",
+                "Il préserve la vocation d'intérêt général face à une dérive purement commerciale.",
+                "Il permet à la mairie de décider seule de la programmation."
               ],
               "answer": 1,
-              "explanation": "Elle précise que l'équilibre reste fragile « face à la hausse des coûts de l'énergie »."
+              "explanation": "La gouvernance coopérative garantit que le projet reste fidèle à sa mission d'intérêt général et ne devient pas un simple centre commercial branché."
             }
           ]
         },
         {
           "id": "co2-ex2",
-          "title": "Exercice 2 (2 écoutes) — L'économie de la réparation",
+          "title": "Exercice 2 (2 écoutes) — L'économie de la réparation : un secteur en pleine mutation",
           "type": "long",
           "maxListens": 2,
           "points": 9,
-          "audioFile": "audio/co2-ex2-013f816402677871.mp3",
+          "audioFile": "audio/co2-ex2-e2f6d420d57c2428.mp3",
           "segments": [
             {
               "speaker": "M",
-              "text": "Chronique Éco. Pendant des décennies, faire réparer un lave-linge ou un aspirateur coûtait presque aussi cher que d'en acheter un neuf, poussant les consommateurs vers le jetable. Depuis quelques années, deux leviers commencent à inverser la tendance : l'affichage obligatoire d'un indice de réparabilité en magasin et la création d'un bonus financier qui réduit directement la facture chez les artisans agréés."
+              "text": "Chronique Économie & Écologie. Pendant plusieurs décennies, faire réparer un lave-linge, un aspirateur ou un téléviseur coûtait presque aussi cher que d'en acheter un neuf, poussant massivement les ménages vers le remplacement systématique. Ce modèle du « tout jetable » génère chaque année des millions de tonnes de déchets électroniques difficiles à recycler."
             },
             {
               "speaker": "M",
-              "text": "Les associations environnementales saluent ces avancées, mais estiment qu'elles restent insuffisantes pour transformer durablement le marché. Selon elles, le bonus est encore trop peu connu du grand public et ne couvre pas assez d'appareils du quotidien. De leur côté, les artisans réparateurs pointent deux obstacles concrets : une pénurie préoccupante de techniciens qualifiés et le prix toujours très élevé de certaines pièces détachées, parfois indisponibles au bout de cinq ans."
+              "text": "Depuis quelques années, les pouvoirs publics tentent d'inverser cette logique grâce à deux leviers complémentaires. Le premier est l'affichage obligatoire en magasin d'un indice de réparabilité, une note sur dix qui informe l'acheteur avant même l'achat sur la facilité de démontage et la disponibilité des composants. Le second est un bonus réparation financé par les fabricants : il réduit directement la facture de quinze à soixante euros chez les artisans labellisés, sans aucune démarche administrative pour le client."
             },
             {
               "speaker": "M",
-              "text": "Pour lever ces blocages, plusieurs lycées professionnels ont ouvert de nouvelles formations dédiées à la maintenance, tandis que des ateliers citoyens gratuits, les « cafés réparation », se multiplient dans les quartiers pour apprendre à diagnostiquer soi-même les pannes simples."
+              "text": "Les associations environnementales saluent ces premières avancées, mais jugent leur impact encore trop timide pour transformer réellement le marché. Selon leurs enquêtes, plus de la moitié des consommateurs ignorent toujours l'existence du bonus, et de nombreux objets du quotidien restent exclus du barème. De plus, l'indice de réparabilité repose en grande partie sur les déclarations des constructeurs eux-mêmes, ce qui suscite des doutes sur la fiabilité de certaines notes."
+            },
+            {
+              "speaker": "M",
+              "text": "Du côté des professionnels, les artisans réparateurs font face à deux obstacles très concrets. D'une part, le secteur souffre d'une pénurie préoccupante de techniciens qualifiés, car les métiers de la maintenance ont longtemps manqué d'attractivité auprès des jeunes. D'autre part, le prix de certaines pièces détachées reste dissuasif et celles-ci deviennent parfois introuvables au bout de cinq ans, obligeant à jeter un appareil pour une simple carte électronique défectueuse."
+            },
+            {
+              "speaker": "M",
+              "text": "Des solutions émergent néanmoins sur le terrain. Plusieurs lycées professionnels ont ouvert de nouvelles filières dédiées au diagnostic et à la micro-électronique, tandis que des entreprises commencent à imprimer en trois dimensions des pièces en plastique qui ne sont plus produites en usine. Parallèlement, les « cafés réparation », ces ateliers citoyens gratuits animés par des bénévoles passionnés, se multiplient dans les quartiers et redonnent aux habitants le goût d'ouvrir leurs appareils plutôt que de les jeter."
             }
           ],
           "questions": [
             {
               "id": "co2-2-1",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Pourquoi les consommateurs préféraient-ils autrefois remplacer leurs appareils ?",
+              "points": 1,
+              "prompt": "Pourquoi les consommateurs choisissaient-ils surtout d'acheter du neuf par le passé ?",
               "options": [
-                "Parce que le coût de la réparation approchait celui d'un produit neuf.",
-                "Parce que les artisans refusaient de réparer l'électroménager.",
-                "Parce que les appareils anciens consommaient trop d'eau."
+                "Parce que les magasins reprenaient gratuitement tous les anciens modèles.",
+                "Parce que le prix de la réparation était proche de celui d'un appareil neuf.",
+                "Parce que les réparations prenaient systématiquement plus de six mois."
               ],
-              "answer": 0,
-              "explanation": "Réparer un appareil coûtait presque aussi cher que d'en acheter un neuf."
+              "answer": 1,
+              "explanation": "Faire réparer un appareil coûtait presque aussi cher que d'en acheter un neuf."
             },
             {
               "id": "co2-2-2",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Comment fonctionne le bonus financier évoqué dans la chronique ?",
+              "points": 1,
+              "prompt": "Comment s'applique le bonus réparation pour le consommateur ?",
               "options": [
-                "Il est remboursé sous forme de crédit d'impôt l'année suivante.",
-                "Il diminue directement le montant payé chez les réparateurs labellisés.",
-                "Il s'applique uniquement à l'achat d'appareils d'occasion."
+                "Il est déduit directement sur la facture chez un artisan agréé, sans dossier à remplir.",
+                "Il concerne uniquement les appareils encore sous garantie.",
+                "Il est versé en fin d'année après envoi des factures aux impôts."
               ],
-              "answer": 1,
-              "explanation": "Il « réduit directement la facture chez les artisans agréés »."
+              "answer": 0,
+              "explanation": "Il réduit directement la facture de 15 à 60 euros chez les artisans labellisés, sans démarche administrative."
             },
             {
               "id": "co2-2-3",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Quelle limite les associations environnementales reprochent-elles au dispositif actuel ?",
+              "points": 1,
+              "prompt": "Quelle réserve les associations émettent-elles concernant l'indice de réparabilité ?",
               "options": [
-                "Un manque de notoriété et une liste d'appareils couverts trop restreinte.",
-                "Des démarches administratives réservées aux entreprises.",
-                "La suppression de l'indice de réparabilité dans les grandes surfaces."
+                "Il s'appuie surtout sur les propres déclarations des fabricants.",
+                "Il pénalise injustement les petits artisans français.",
+                "Il est trop complexe pour être affiché sur Internet."
               ],
               "answer": 0,
-              "explanation": "Le bonus est jugé trop peu connu du grand public et ne couvre pas assez d'appareils du quotidien."
+              "explanation": "Il repose en grande partie sur les déclarations des constructeurs eux-mêmes, d'où des doutes sur la fiabilité des notes."
             },
             {
               "id": "co2-2-4",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel problème rencontrent les réparateurs avec les pièces détachées ?",
+              "prompt": "Pourquoi le secteur manque-t-il aujourd'hui de techniciens qualifiés ?",
               "options": [
-                "Elles sont de mauvaise qualité et tombent vite en panne.",
-                "Elles restent coûteuses et deviennent parfois introuvables après quelques années.",
-                "Elles ne peuvent être commandées que par les clients eux-mêmes."
+                "Parce que les formations ont été supprimées dans les universités.",
+                "Parce que les métiers de la maintenance ont longtemps peu attiré les jeunes.",
+                "Parce que les salaires y sont bloqués par la réglementation."
               ],
               "answer": 1,
-              "explanation": "Le texte cite le prix élevé de certaines pièces, parfois indisponibles au bout de cinq ans."
+              "explanation": "Le texte précise que les métiers de la maintenance ont longtemps manqué d'attractivité auprès des jeunes."
             },
             {
               "id": "co2-2-5",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quelle réponse est apportée au manque de techniciens qualifiés ?",
+              "prompt": "Quel problème concret posent les pièces détachées ?",
               "options": [
-                "L'ouverture de filières spécialisées dans des lycées professionnels.",
-                "L'automatisation complète des ateliers de réparation.",
-                "L'obligation pour les fabricants de prêter leurs ingénieurs."
+                "Leur prix élevé et leur disparition rapide au bout de quelques années.",
+                "L'interdiction d'importer des composants électroniques en Europe.",
+                "Leur incompatibilité avec les outils des artisans indépendants."
               ],
               "answer": 0,
-              "explanation": "Plusieurs lycées professionnels ont ouvert de nouvelles formations dédiées à la maintenance."
+              "explanation": "Le prix reste dissuasif et certaines pièces deviennent introuvables au bout de cinq ans."
             },
             {
               "id": "co2-2-6",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel est le rôle des « cafés réparation » mentionnés à la fin ?",
+              "prompt": "Quelle innovation technique aide à prolonger la vie d'appareils dont les pièces ne sont plus fabriquées ?",
               "options": [
-                "Vendre des pièces détachées à prix coûtant.",
-                "Aider les habitants à identifier et réparer eux-mêmes les petites pannes.",
-                "Former des professionnels certifiés par l'État."
+                "La fabrication de pièces en plastique par impression 3D.",
+                "Le recyclage chimique des cartes électroniques.",
+                "Le remplacement automatique par des moteurs universels."
               ],
-              "answer": 1,
-              "explanation": "Ce sont des ateliers citoyens gratuits pour apprendre à diagnostiquer soi-même les pannes simples."
+              "answer": 0,
+              "explanation": "Des entreprises commencent à imprimer en trois dimensions des pièces en plastique qui ne sont plus produites en usine."
+            },
+            {
+              "id": "co2-2-7",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Quel est le rôle des « cafés réparation » ?",
+              "options": [
+                "Collecter les vieux appareils pour les revendre à l'étranger.",
+                "Proposer des réparations payantes plus rapides que chez les artisans.",
+                "Encourager les habitants à diagnostiquer et réparer eux-mêmes leurs objets avec des bénévoles."
+              ],
+              "answer": 2,
+              "explanation": "Ce sont des ateliers citoyens gratuits animés par des bénévoles qui redonnent le goût d'ouvrir et réparer ses appareils."
             }
           ]
         },
         {
           "id": "co2-ex3",
-          "title": "Exercice 3 (1 écoute) — Micro-trottoir sur les trains de nuit",
+          "title": "Exercice 3 (1 écoute) — 3 témoignages sur les trains de nuit et la mobilité longue distance",
           "type": "short",
           "maxListens": 1,
           "points": 7,
-          "audioFile": "audio/co2-ex3-a59717998a1cd15e.mp3",
+          "audioFile": "audio/co2-ex3-1d0f29eb418444e5.mp3",
           "segments": [
             {
               "speaker": "F",
-              "text": "Témoignage 1 : J'ai repris le train de nuit entre Paris et Nice le mois dernier. Certes, on dort un peu moins bien que dans un hôtel, mais arriver au centre-ville à sept heures du matin sans perdre de temps dans un aéroport, c'est un vrai luxe écologique. En plus, on économise une nuit d'hébergement."
+              "text": "Témoignage 1 : J'ai repris le train de nuit entre Paris et Nice le mois dernier pour un déplacement professionnel. Certes, on dort un peu moins profondément que dans un hôtel quatre étoiles, mais arriver au centre-ville à sept heures du matin sans perdre trois heures dans les contrôles d'aéroport, c'est un vrai luxe écologique et pratique. En plus, mon entreprise économise une nuit d'hébergement."
             },
             {
               "speaker": "M",
-              "text": "Témoignage 2 : L'idée me plaît beaucoup sur le papier, mais quand j'ai voulu réserver pour ma famille cet été, les billets étaient presque deux fois plus chers que l'avion et les trains complets des mois à l'avance. Tant que l'offre ne s'élargira pas, cela restera un mode de transport de niche."
+              "text": "Témoignage 2 : L'idée me plaît beaucoup sur le papier, mais quand j'ai voulu réserver pour ma famille cet été, les billets étaient presque deux fois plus chers que l'avion à bas prix et les couchettes familiales complètes quatre mois à l'avance. Tant que la capacité des trains n'augmentera pas et que la fiscalité favorisera l'aérien, le train de nuit restera un mode de transport de niche."
+            },
+            {
+              "speaker": "F",
+              "text": "Témoignage 3 : En tant que conductrice de trains, je vois bien l'enthousiasme des voyageurs sur les nouvelles liaisons européennes vers Vienne ou Berlin. Le principal point de vigilance, ce sont les travaux nocturnes sur les voies ferrées : comme la maintenance a lieu la nuit, nous devons parfois emprunter des itinéraires détournés, ce qui demande une coordination très fine entre les réseaux ferroviaires de chaque pays."
             }
           ],
           "questions": [
             {
               "id": "co2-3-1",
               "type": "qcm",
-              "points": 1.75,
-              "prompt": "Témoignage 1 — Quel compromis la locutrice reconnaît-elle ?",
+              "points": 1,
+              "prompt": "Témoignage 1 — Quel compromis la voyageuse reconnaît-elle ?",
               "options": [
-                "La qualité du sommeil est légèrement inférieure à celle d'un hôtel.",
-                "Le trajet dure beaucoup plus longtemps que prévu.",
-                "Les gares sont mal desservies tôt le matin."
+                "Un sommeil un peu moins profond que dans un hôtel.",
+                "Un trajet beaucoup plus long que prévu initialement.",
+                "L'absence de prise électrique dans les compartiments."
               ],
               "answer": 0,
-              "explanation": "Elle concède : « Certes, on dort un peu moins bien que dans un hôtel »."
+              "explanation": "Elle concède : « Certes, on dort un peu moins profondément que dans un hôtel quatre étoiles »."
             },
             {
               "id": "co2-3-2",
               "type": "qcm",
-              "points": 1.75,
-              "prompt": "Témoignage 1 — Quel avantage financier mentionne-t-elle en plus de l'écologie ?",
+              "points": 1,
+              "prompt": "Témoignage 1 — Quel avantage financier souligne-t-elle pour son employeur ?",
               "options": [
-                "Le billet est toujours moins cher que le covoiturage.",
                 "Le voyage évite de payer une nuit d'hôtel.",
-                "Les repas à bord sont inclus dans le tarif."
+                "Le billet bénéficie d'une subvention publique de 50 %.",
+                "Le petit-déjeuner et le dîner sont offerts à bord."
               ],
-              "answer": 1,
-              "explanation": "Elle ajoute : « En plus, on économise une nuit d'hébergement »."
+              "answer": 0,
+              "explanation": "Elle précise que son entreprise « économise une nuit d'hébergement »."
             },
             {
               "id": "co2-3-3",
               "type": "qcm",
-              "points": 1.75,
-              "prompt": "Témoignage 2 — Quelles deux difficultés le second intervenant a-t-il rencontrées ?",
+              "points": 1,
+              "prompt": "Témoignage 2 — Quels deux obstacles le père de famille a-t-il rencontrés ?",
               "options": [
-                "Des tarifs élevés et un manque de places disponibles.",
-                "Des retards fréquents et des correspondances compliquées.",
-                "L'absence de couchettes adaptées aux enfants."
+                "L'impossibilité de voyager avec des bagages volumineux.",
+                "Des correspondances complexes et des retards répétés.",
+                "Des tarifs élevés et un manque de places familiales disponibles."
               ],
-              "answer": 0,
-              "explanation": "Les billets étaient presque deux fois plus chers que l'avion et les trains complets des mois à l'avance."
+              "answer": 2,
+              "explanation": "Les billets étaient presque deux fois plus chers que l'avion et les couchettes familiales complètes quatre mois à l'avance."
             },
             {
               "id": "co2-3-4",
               "type": "qcm",
-              "points": 1.75,
-              "prompt": "Témoignage 2 — Que pense-t-il de l'avenir du train de nuit sans changement ?",
+              "points": 1,
+              "prompt": "Témoignage 2 — Que critique-t-il sur le plan des politiques publiques ?",
               "options": [
-                "Il va rapidement remplacer tous les vols intérieurs.",
-                "Il restera réservé à un public limité.",
-                "Il sera supprimé dès l'hiver prochain."
+                "Le manque de publicité sur les destinations estivales.",
+                "L'interdiction des compagnies aériennes à bas prix.",
+                "Une fiscalité qui reste plus avantageuse pour l'avion que pour le rail."
+              ],
+              "answer": 2,
+              "explanation": "Il évoque le fait que « la fiscalité favorisera l'aérien »."
+            },
+            {
+              "id": "co2-3-5",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Témoignage 3 — Quelle contrainte technique complique la circulation des trains de nuit ?",
+              "options": [
+                "Le manque de conducteurs parlant plusieurs langues européennes.",
+                "Les chantiers de maintenance qui s'effectuent sur les voies pendant la nuit.",
+                "Les restrictions de vitesse imposées près des habitations."
               ],
               "answer": 1,
-              "explanation": "« Un mode de transport de niche » signifie qu'il reste réservé à un public limité."
+              "explanation": "La maintenance des voies a lieu la nuit, obligeant parfois à emprunter des itinéraires détournés."
+            },
+            {
+              "id": "co2-3-6",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Témoignage 3 — Qu'exige l'exploitation de liaisons vers Vienne ou Berlin ?",
+              "options": [
+                "La construction de nouvelles gares dédiées aux trains internationaux.",
+                "L'arrêt temporaire des trains de marchandises la nuit.",
+                "Une coordination très précise entre les opérateurs ferroviaires nationaux."
+              ],
+              "answer": 2,
+              "explanation": "Elle souligne la nécessité d'une « coordination très fine entre les réseaux ferroviaires de chaque pays »."
             }
           ]
         }
@@ -308,88 +384,102 @@
           "title": "Exercice 1 — Les « forêts urbaines » suffisent-elles à rafraîchir les villes ?",
           "points": 9,
           "paragraphs": [
-            "Face à la multiplication des épisodes caniculaires, de nombreuses municipalités annoncent la plantation de milliers d'arbres et la création de « micro-forêts » en plein cœur des villes. Les études climatiques confirment que l'ombre du feuillage et l'évapotranspiration des végétaux peuvent abaisser localement la température ressentie de deux à quatre degrés, tout en améliorant la perméabilité des sols lors des orages.",
-            "Cependant, les paysagistes et écologues invitent à dépasser les effets d'annonce. Planter des arbres sans préparer les sols, souvent trop compacts et pollués en milieu urbain, conduit à une mortalité élevée dès les premiers étés secs. De plus, il faut choisir des essences adaptées au climat de 2050 plutôt que de reproduire les alignements d'autrefois, et prévoir un budget d'arrosage et de suivi sur au moins cinq ans.",
-            "Enfin, les spécialistes rappellent que la végétalisation ne peut se substituer à la rénovation thermique des bâtiments ni à la réduction du trafic automobile : elle constitue un maillon indispensable de l'adaptation climatique, mais non une solution miracle isolée."
+            "Face à la multiplication des épisodes caniculaires et des nuits tropicales dans les grandes agglomérations, de nombreuses municipalités annoncent avec enthousiasme la plantation de dizaines de milliers d'arbres et la création de « micro-forêts » en plein cœur des villes. Les études climatiques confirment que l'ombre portée par le feuillage et l'évapotranspiration des végétaux peuvent abaisser localement la température ressentie de deux à quatre degrés, tout en améliorant la perméabilité des sols lors des orages violents et en offrant un refuge précieux à la biodiversité urbaine.",
+            "Cependant, les paysagistes, botanistes et écologues invitent les élus à dépasser les effets d'annonce chiffrés. Planter massivement des arbres sans préparer les sols — souvent très compacts, pauvres en matière organique et encombrés de réseaux souterrains en milieu urbain — conduit à une mortalité élevée dès les deux ou trois premiers étés secs. Un arbre jeune planté dans une fosse trop étroite ne développera jamais un système racinaire suffisant pour survivre à une vague de chaleur prolongée.",
+            "Le choix des essences constitue un deuxième défi majeur. Plutôt que de reproduire automatiquement les alignements traditionnels de platanes ou de marronniers qui souffrent déjà de maladies et de sécheresses répétées, les ingénieurs forestiers recommandent de diversifier les espèces et d'introduire des variétés adaptées au climat prévu pour 2050. À cela s'ajoute une contrainte budgétaire souvent oubliée dans les discours inauguraux : un jeune arbre a besoin d'un arrosage régulier et d'un suivi technique pendant au moins cinq ans avant de devenir autonome.",
+            "Enfin, les urbanistes rappellent que la végétalisation, aussi bénéfique soit-elle, ne peut se substituer ni à la rénovation thermique des logements ni à la réduction du trafic automobile et des surfaces minérales sombres qui emmagasinent la chaleur. Les forêts urbaines représentent donc un maillon indispensable de l'adaptation climatique des villes, mais certainement pas une solution miracle isolée."
           ],
           "questions": [
             {
               "id": "ce2-1-1",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Selon le premier paragraphe, quel double bénéfice apportent les arbres en ville ?",
+              "points": 1,
+              "prompt": "Selon le premier paragraphe, quels effets positifs les arbres apportent-ils en ville ?",
               "options": [
-                "Ils rafraîchissent l'air localement et aident les sols à absorber l'eau de pluie.",
-                "Ils remplacent totalement la climatisation dans les immeubles.",
-                "Ils réduisent de moitié le niveau sonore des avenues."
+                "Ils réduisent de moitié le niveau sonore sur les grands boulevards.",
+                "Ils remplacent entièrement la climatisation dans les immeubles anciens.",
+                "Ils rafraîchissent l'air localement, absorbent mieux la pluie et soutiennent la biodiversité."
               ],
-              "answer": 0,
-              "explanation": "Le texte mentionne une baisse locale de 2 à 4 degrés et une meilleure perméabilité des sols lors des orages."
+              "answer": 2,
+              "explanation": "Le texte cite une baisse locale de 2 à 4 degrés, une meilleure perméabilité des sols et un refuge pour la biodiversité."
             },
             {
               "id": "ce2-1-2",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Que sous-entendent les écologues lorsqu'ils parlent de « dépasser les effets d'annonce » ?",
+              "points": 1,
+              "prompt": "Que reprochent implicitement les écologues aux « effets d'annonce chiffrés » ?",
               "options": [
-                "Les mairies ne communiquent pas assez sur leurs projets verts.",
-                "Il ne suffit pas de promettre des chiffres de plantations sans assurer la survie des arbres.",
-                "Les micro-forêts devraient être plantées uniquement hors des villes."
+                "De privilégier la quantité de plantations annoncée au détriment des conditions de survie des arbres.",
+                "De sous-estimer le nombre réel d'arbres déjà présents en ville.",
+                "De ne pas associer les entreprises privées au financement."
               ],
-              "answer": 1,
-              "explanation": "Ils montrent que planter sans préparer les sols ni assurer le suivi conduit à une forte mortalité."
+              "answer": 0,
+              "explanation": "Planter massivement sans préparer les sols ni assurer le suivi entraîne une forte mortalité."
             },
             {
               "id": "ce2-1-3",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Pourquoi certains arbres plantés en ville survivent-ils difficilement ?",
+              "points": 1,
+              "prompt": "Pourquoi les arbres plantés dans des fosses trop étroites résistent-ils mal aux canicules ?",
               "options": [
-                "À cause du manque de lumière entre les immeubles.",
-                "Parce que les sols urbains sont compacts, pollués et mal préparés.",
-                "Parce qu'ils reçoivent un arrosage excessif en été."
+                "Parce que leurs racines ne peuvent pas se développer correctement.",
+                "Parce que leurs feuilles manquent de lumière solaire.",
+                "Parce qu'ils reçoivent trop d'eau lors des orages d'été."
               ],
-              "answer": 1,
-              "explanation": "Le texte pointe des sols souvent trop compacts et pollués en milieu urbain."
+              "answer": 0,
+              "explanation": "Un jeune arbre dans une fosse trop étroite ne développe pas un système racinaire suffisant."
             },
             {
               "id": "ce2-1-4",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel critère doit guider le choix des espèces d'arbres selon le texte ?",
+              "prompt": "Pourquoi faut-il éviter de replanter systématiquement les mêmes espèces qu'autrefois ?",
               "options": [
-                "Leur capacité à résister aux conditions climatiques futures.",
-                "Leur ressemblance avec les anciens alignements historiques.",
-                "Leur vitesse de croissance la première année."
+                "Parce que les platanes et marronniers coûtent deux fois plus cher.",
+                "Parce que les habitants souhaitent des paysages plus exotiques.",
+                "Parce que certaines essences traditionnelles résistent mal aux maladies et au climat futur."
               ],
-              "answer": 0,
-              "explanation": "Il faut choisir des « essences adaptées au climat de 2050 »."
+              "answer": 2,
+              "explanation": "Platanes et marronniers souffrent déjà de maladies et sécheresses ; il faut choisir des variétés adaptées au climat de 2050."
             },
             {
               "id": "ce2-1-5",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quelle exigence budgétaire est soulignée au deuxième paragraphe ?",
+              "prompt": "Quel aspect financier est souvent négligé lors des inaugurations selon le texte ?",
               "options": [
-                "Financer l'arrosage et l'entretien pendant plusieurs années après la plantation.",
-                "Payer des indemnités aux commerçants pendant les travaux.",
-                "Acheter uniquement des arbres déjà adultes."
+                "Le coût d'achat des terrains en périphérie.",
+                "Le budget d'arrosage et de suivi nécessaire durant les cinq premières années.",
+                "Les indemnités versées aux commerçants pendant les travaux."
               ],
-              "answer": 0,
-              "explanation": "Il faut « prévoir un budget d'arrosage et de suivi sur au moins cinq ans »."
+              "answer": 1,
+              "explanation": "Un jeune arbre nécessite arrosage régulier et suivi technique pendant au moins cinq ans avant d'être autonome."
             },
             {
               "id": "ce2-1-6",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quelle conclusion générale tire l'auteur ?",
+              "prompt": "Avec quelles autres politiques la végétalisation doit-elle être combinée ?",
               "options": [
-                "Il faut abandonner les plantations au profit de la rénovation thermique.",
-                "La végétalisation est essentielle mais doit s'accompagner d'autres politiques urbaines.",
-                "Les micro-forêts suffisent à elles seules contre les canicules."
+                "La rénovation thermique des bâtiments et la baisse du trafic et des surfaces sombres.",
+                "L'installation généralisée de brumisateurs sur toutes les places.",
+                "La construction de parkings souterrains sous chaque parc."
+              ],
+              "answer": 0,
+              "explanation": "Elle ne peut se substituer ni à la rénovation thermique des logements ni à la réduction du trafic et des surfaces minérales sombres."
+            },
+            {
+              "id": "ce2-1-7",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Quelle phrase résume le mieux la position de l'auteur ?",
+              "options": [
+                "Les forêts urbaines sont inutiles face au réchauffement climatique.",
+                "Planter des arbres est nécessaire, mais exige de la méthode et d'autres actions complémentaires.",
+                "Multiplier les micro-forêts suffit à résoudre les problèmes de chaleur en ville."
               ],
               "answer": 1,
-              "explanation": "Elle est « un maillon indispensable, mais non une solution miracle isolée »."
+              "explanation": "L'article conclut qu'elles constituent un maillon indispensable mais non une solution miracle isolée."
             }
           ]
         },
@@ -398,88 +488,102 @@
           "title": "Exercice 2 — Le retour inattendu du livre papier chez les jeunes adultes",
           "points": 9,
           "paragraphs": [
-            "Alors que l'on prédisait il y a quinze ans la disparition rapide du livre imprimé au profit des liseuses, les chiffres récents de l'édition montrent une réalité tout autre. Chez les 18-30 ans, l'achat de livres papier connaît un regain notable, porté notamment par des communautés de lecteurs très actives sur les réseaux sociaux vidéo.",
-            "Comment expliquer ce paradoxe apparent où le numérique nourrit le goût pour l'objet physique ? Selon plusieurs libraires, après des journées passées devant des écrans professionnels ou scolaires, ouvrir un livre papier représente une forme de déconnexion recherchée. L'objet possède aussi une dimension esthétique et sociale : on l'annote, on le prête, on l'expose sur ses étagères, et les éditeurs soignent désormais particulièrement les couvertures.",
-            "Reste que cet engouement profite surtout aux titres déjà très médiatisés en ligne, ce qui oblige les librairies indépendantes à redoubler d'efforts pour faire découvrir des auteurs plus discrets et préserver la diversité éditoriale."
+            "Alors que de nombreux analystes prédisaient il y a quinze ans la disparition rapide du livre imprimé au profit des liseuses et des tablettes, les chiffres récents de l'édition dessinent une réalité tout autre. En France comme dans plusieurs pays européens, l'achat de livres papier connaît un regain notable chez les 18-30 ans, une génération pourtant née avec le numérique. Fait encore plus surprenant, cet essor est largement porté par des communautés de lecteurs très actives sur les réseaux sociaux vidéo.",
+            "Comment expliquer ce paradoxe apparent où les plateformes numériques nourrissent l'attachement à l'objet imprimé ? Selon plusieurs libraires interrogés, après des journées passées devant des écrans professionnels, universitaires ou personnels, ouvrir un livre papier représente une forme de déconnexion recherchée et apaisante. Contrairement à un smartphone qui multiplie les notifications, le livre impose un rythme lent et une attention continue. L'objet possède également une forte dimension esthétique et sociale : on l'annote dans les marges, on le prête à ses proches, on l'expose fièrement sur ses étagères.",
+            "Les maisons d'édition ont rapidement saisi l'ampleur du phénomène. Elles soignent désormais particulièrement la fabrication — papier plus épais, tranches colorées, couvertures illustrées — afin de transformer le livre en objet de collection désirable. Certaines collections de poche ou de romans contemporains voient ainsi leurs ventes exploser en quelques jours dès qu'une vidéo enthousiaste devient virale en ligne.",
+            "Reste que cette dynamique comporte aussi des angles morts qui inquiètent une partie de la profession. Les ventes tendent à se concentrer sur un petit nombre de titres déjà très médiatisés sur les réseaux, au risque d'uniformiser les goûts et de laisser dans l'ombre des textes plus exigeants ou des maisons d'édition modestes. Face à cette polarisation, les librairies indépendantes jouent un rôle plus essentiel que jamais : en conseillant personnellement leurs lecteurs et en organisant des rencontres d'auteurs, elles préservent la diversité éditoriale au-delà des effets de mode passagers."
           ],
           "questions": [
             {
               "id": "ce2-2-1",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Quelle prévision d'il y a quinze ans s'est révélée inexacte ?",
+              "points": 1,
+              "prompt": "Quelle prédiction d'il y a quinze ans est aujourd'hui démentie par les chiffres ?",
               "options": [
-                "La disparition rapide du livre imprimé face aux supports numériques.",
-                "La hausse du prix des livres de poche.",
-                "Le succès des réseaux sociaux auprès des jeunes."
+                "La disparition rapide du livre imprimé face aux liseuses.",
+                "Le développement des réseaux sociaux vidéo.",
+                "L'augmentation du prix des livres reliés."
               ],
               "answer": 0,
-              "explanation": "On prédisait la disparition rapide du livre imprimé au profit des liseuses, mais le papier connaît un regain."
+              "explanation": "On prédisait la disparition rapide du livre imprimé au profit des liseuses, mais le papier connaît un regain chez les 18-30 ans."
             },
             {
               "id": "ce2-2-2",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Quel paradoxe le texte met-il en évidence ?",
+              "points": 1,
+              "prompt": "Quel paradoxe le texte met-il en lumière ?",
               "options": [
-                "Les plateformes numériques stimulent aujourd'hui les ventes de livres imprimés.",
-                "Les jeunes lisent uniquement sur liseuse mais fréquentent les librairies.",
-                "Les librairies indépendantes refusent d'utiliser Internet."
+                "Les jeunes achètent des livres papier mais préfèrent lire sur leur téléphone.",
+                "Les réseaux sociaux numériques stimulent les ventes d'un objet physique traditionnel.",
+                "Les éditeurs refusent désormais de vendre des livres numériques."
               ],
-              "answer": 0,
-              "explanation": "Les communautés sur les réseaux sociaux vidéo nourrissent le goût pour l'objet physique."
+              "answer": 1,
+              "explanation": "Les communautés de lecteurs sur les réseaux sociaux vidéo nourrissent l'attachement au livre imprimé."
             },
             {
               "id": "ce2-2-3",
               "type": "qcm",
-              "points": 1.5,
-              "prompt": "Pourquoi les jeunes adultes apprécient-ils le format papier selon les libraires ?",
+              "points": 1,
+              "prompt": "Que recherchent les jeunes adultes en ouvrant un livre papier après leur journée ?",
               "options": [
-                "Parce qu'il coûte nettement moins cher que le format numérique.",
-                "Parce qu'il offre une pause loin des écrans et une relation concrète à l'objet.",
-                "Parce que les textes y sont plus courts que sur tablette."
+                "Des ouvrages plus courts adaptés aux transports.",
+                "Une pause loin des écrans et une lecture sans interruptions.",
+                "Un support moins cher que les abonnements en ligne."
               ],
               "answer": 1,
-              "explanation": "Il offre une déconnexion après les écrans et une dimension esthétique/sociale."
+              "explanation": "Le livre papier offre une déconnexion apaisante, un rythme lent et une attention continue sans notifications."
             },
             {
               "id": "ce2-2-4",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Comment les maisons d'édition s'adaptent-elles à cette tendance ?",
+              "prompt": "Comment les éditeurs répondent-ils à la dimension esthétique recherchée par ce public ?",
               "options": [
-                "En supprimant les versions numériques de leur catalogue.",
-                "En accordant un soin particulier à l'aspect visuel des couvertures.",
-                "En distribuant gratuitement des exemplaires dans les universités."
+                "En travaillant davantage la qualité matérielle et visuelle des ouvrages.",
+                "En supprimant les formats de poche au profit des grands formats.",
+                "En offrant des accessoires numériques avec chaque livre acheté."
               ],
-              "answer": 1,
-              "explanation": "Le texte précise que « les éditeurs soignent désormais particulièrement les couvertures »."
+              "answer": 0,
+              "explanation": "Ils soignent particulièrement la fabrication (papier plus épais, tranches colorées, couvertures illustrées)."
             },
             {
               "id": "ce2-2-5",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quelle limite de ce phénomène est signalée à la fin de l'article ?",
+              "prompt": "Quel risque professionnel est associé à la viralité sur les réseaux sociaux ?",
               "options": [
-                "La baisse de qualité du papier utilisé par les imprimeurs.",
-                "La concentration des ventes sur des titres déjà très populaires en ligne.",
-                "Le désintérêt des plus de 40 ans pour les librairies."
+                "Une pénurie mondiale de papier d'imprimerie.",
+                "Une concentration des ventes sur quelques titres déjà très exposés, au détriment de la diversité.",
+                "Une baisse globale du nombre de lecteurs chez les moins de 30 ans."
               ],
               "answer": 1,
-              "explanation": "Cet engouement profite surtout aux titres déjà très médiatisés en ligne."
+              "explanation": "Les ventes se concentrent sur un petit nombre de titres médiatisés, laissant dans l'ombre des textes plus exigeants ou des éditeurs modestes."
             },
             {
               "id": "ce2-2-6",
               "type": "qcm",
               "points": 1.5,
-              "prompt": "Quel rôle jouent alors les librairies indépendantes ?",
+              "prompt": "Comment les librairies indépendantes défendent-elles la diversité éditoriale ?",
               "options": [
-                "Elles vendent exclusivement les best-sellers des réseaux sociaux.",
-                "Elles travaillent à mettre en lumière des auteurs moins connus.",
-                "Elles ferment leurs boutiques pour vendre uniquement en ligne."
+                "En refusant de vendre les livres populaires sur les réseaux sociaux.",
+                "En baissant le prix des ouvrages de petits éditeurs.",
+                "Par le conseil personnalisé et l'organisation de rencontres avec des auteurs."
               ],
-              "answer": 1,
-              "explanation": "Elles redoublent d'efforts pour faire découvrir des auteurs plus discrets et préserver la diversité éditoriale."
+              "answer": 2,
+              "explanation": "Elles conseillent personnellement leurs lecteurs et organisent des rencontres d'auteurs."
+            },
+            {
+              "id": "ce2-2-7",
+              "type": "qcm",
+              "points": 1.5,
+              "prompt": "Quel est le point de vue général développé dans cet article ?",
+              "options": [
+                "Les réseaux sociaux nuisent gravement à l'avenir de la lecture.",
+                "Le livre numérique va disparaître d'ici quelques années.",
+                "L'engouement des jeunes pour le papier est positif, mais nécessite de veiller à la variété des œuvres."
+              ],
+              "answer": 2,
+              "explanation": "L'article salue le regain du livre papier tout en soulignant la nécessité de préserver la diversité éditoriale."
             }
           ]
         },
@@ -493,17 +597,17 @@
             {
               "id": "A",
               "name": "Karim (parent d'élève)",
-              "text": "Avec le mercredi libre, nos enfants soufflent vraiment au milieu de la semaine et peuvent faire du sport ou de la musique sans courir le soir. Bien sûr, les journées d'école sont un peu plus longues, mais je préfère ce rythme à des matinées du mercredi où ils arrivaient épuisés."
+              "text": "Avec le mercredi libre, nos enfants soufflent vraiment au milieu de la semaine et peuvent faire du sport ou de la musique sans courir le soir après dix-huit heures. Pour les parents qui travaillent, cela demande certes de s'organiser le mercredi, mais les centres de loisirs de notre commune fonctionnent bien. Bien sûr, les journées d'école sont un peu plus longues, mais je préfère ce rythme à des matinées du mercredi où ils arrivaient épuisés."
             },
             {
               "id": "B",
               "name": "Dr Valérie (chronobiologiste)",
-              "text": "Toutes les études scientifiques montrent qu'un enfant apprend mieux le matin et que des journées trop chargées réduisent la concentration en fin d'après-midi. Concentrer autant d'heures sur quatre jours répond davantage à l'organisation des adultes qu'aux besoins biologiques des élèves."
+              "text": "Toutes les études scientifiques internationales convergent : un enfant apprend nettement mieux le matin et des journées trop chargées réduisent fortement la concentration en fin d'après-midi, surtout chez les plus jeunes. Concentrer autant d'heures de classe sur quatre jours répond davantage à l'organisation logistique des adultes qu'aux besoins biologiques des élèves. Un rythme plus régulier sur cinq matinées reste nettement plus bénéfique pour la mémorisation."
             },
             {
               "id": "C",
               "name": "Lucie (enseignante)",
-              "text": "Sur le papier, la semaine de quatre jours et demi est plus respectueuse du rythme des enfants. En pratique, sans budget pour proposer des activités périscolaires de qualité l'après-midi, les élèves restent simplement plus longtemps en garderie bruyante. Le vrai sujet, c'est le financement, pas seulement le calendrier."
+              "text": "Sur le papier, la semaine de quatre jours et demi est effectivement plus respectueuse du rythme biologique des enfants. En pratique, lorsque nous l'avons testée dans notre commune sans budget suffisant pour proposer des activités périscolaires de qualité l'après-midi, les élèves restaient simplement plus longtemps dans une garderie bruyante et fatigante. Le vrai sujet, ce sont les moyens financiers et humains, pas seulement le calendrier sur le papier."
             }
           ],
           "questions": [
@@ -513,7 +617,7 @@
               "points": 1,
               "prompt": "Cette personne estime que le choix de 4 jours privilégie surtout le confort organisationnel des adultes.",
               "answer": "B",
-              "explanation": "Dr Valérie indique que cela répond « davantage à l'organisation des adultes qu'aux besoins biologiques des élèves »."
+              "explanation": "Dr Valérie indique que cela répond « davantage à l'organisation logistique des adultes qu'aux besoins biologiques des élèves »."
             },
             {
               "id": "ce2-3-2",
@@ -527,15 +631,15 @@
               "id": "ce2-3-3",
               "type": "match3",
               "points": 1,
-              "prompt": "Cette personne juge que les moyens financiers pèsent plus que le nombre de jours de classe.",
+              "prompt": "Cette personne juge que les moyens financiers et humains pèsent plus que le nombre de jours de classe.",
               "answer": "C",
-              "explanation": "Lucie conclut : « Le vrai sujet, c'est le financement, pas seulement le calendrier. »"
+              "explanation": "Lucie conclut que « le vrai sujet, ce sont les moyens financiers et humains, pas seulement le calendrier »."
             },
             {
               "id": "ce2-3-4",
               "type": "match3",
               "points": 1,
-              "prompt": "Cette personne s'appuie sur des recherches concernant l'attention des enfants au cours de la journée.",
+              "prompt": "Cette personne s'appuie sur des recherches scientifiques concernant l'attention des enfants au cours de la journée.",
               "answer": "B",
               "explanation": "Dr Valérie cite les études scientifiques sur l'apprentissage le matin et la baisse de concentration l'après-midi."
             },
@@ -570,6 +674,7 @@
         "Reconnaissez les préoccupations de la direction (cohésion d'équipe) avant d'exposer les avantages du travail hybride.",
         "Proposez une organisation concrète (ex. 2 jours de télétravail fixes + 3 jours communs au bureau)."
       ],
+      "modelSample": "Objet : Proposition d'organisation hybride suite au projet de suppression du télétravail.\n\nMadame la Directrice, Monsieur le Directeur, en ma qualité de représentant du personnel, je me permets de vous écrire afin de vous faire part des vives inquiétudes exprimées par de nombreux collaborateurs à l'annonce d'un retour obligatoire au bureau cinq jours par semaine.\n\nCertes, nous comprenons parfaitement les objectifs qui motivent votre réflexion : renforcer la cohésion d'équipe, faciliter les échanges informels et assurer une meilleure intégration des nouveaux salariés. Ces enjeux sont essentiels au bon fonctionnement de notre entreprise et nous les partageons pleinement.\n\nToutefois, la suppression totale du télétravail risquerait d'entraîner des effets contre-productifs. En effet, depuis trois ans, de nombreux salariés ont réorganisé leur vie familiale autour d'un équilibre hybride, et le gain de temps dans les transports a nettement réduit la fatigue quotidienne ainsi que l'absentéisme. Par ailleurs, bien que certains projets exigent une présence collective, de nombreuses tâches d'analyse ou de rédaction s'effectuent plus efficacement au calme, loin du bruit des bureaux partagés. En outre, dans un marché du travail concurrentiel, revenir en arrière pourrait fragiliser notre attractivité lors des prochains recrutements.\n\nPar conséquent, nous souhaiterions vous proposer un compromis équilibré : maintenir deux jours de télétravail par semaine tout en instaurant trois journées communes de présence au bureau, dédiées aux réunions d'équipe, à la formation et aux temps collectifs. Cette organisation permettrait de concilier efficacité individuelle, esprit d'équipe et qualité de vie au travail.\n\nDans l'attente d'un échange constructif sur cette proposition, je vous prie d'agréer, Madame la Directrice, Monsieur le Directeur, l'expression de mes salutations distinguées.",
       "rubric": [
         {
           "id": "pe-tache",
@@ -603,12 +708,37 @@
       "prepMinutes": 30,
       "examMinutes": 20,
       "maxPoints": 25,
-      "topic": "Faut-il instaurer un quota individuel de vols en avion pour réduire les émissions de carbone ?",
-      "stimulus": "Alors que le trafic aérien mondial continue de croître, plusieurs climatologues proposent de fixer un nombre limité de vols par citoyen et par an, ou d'appliquer une taxe fortement progressive à partir du troisième voyage. Les partisans y voient une mesure équitable ciblant les grands voyageurs ; les opposants craignent une atteinte aux libertés individuelles et un coup dur pour les familles éloignées ou le secteur du tourisme.",
+      "topics": [
+        {
+          "id": "po2-t1",
+          "title": "Faut-il instaurer un quota individuel de vols en avion pour réduire les émissions de carbone ?",
+          "source": "D'après Horizons Climatiques (document calibré B2)",
+          "stimulus": "Alors que le trafic aérien mondial retrouve des niveaux records, plusieurs climatologues et économistes proposent de fixer un nombre limité de vols par citoyen et par an — par exemple quatre allers-retours sur une vie ou une taxe fortement progressive à partir du troisième voyage annuel. Les partisans y voient une mesure à la fois écologique et socialement équitable, car une minorité de grands voyageurs génère la majorité des émissions aériennes. Les opposants craignent en revanche une atteinte aux libertés individuelles, un contrôle administratif intrusif et un coup dur pour les familles dispersées à l'étranger comme pour le secteur touristique.",
+          "relances": [
+            "Une taxe progressive sur les vols fréquents ne pénaliserait-elle pas les personnes dont la famille vit à l'étranger ?",
+            "Pensez-vous que les progrès technologiques (carburants durables, avions électriques) suffiront sans limiter le trafic ?",
+            "Les riches voyageurs ne paieraient-ils pas simplement la taxe sans changer leurs habitudes ?",
+            "Ne vaudrait-il pas mieux investir massivement dans le train européen avant de restreindre l'avion ?"
+          ]
+        },
+        {
+          "id": "po2-t2",
+          "title": "La gratuité totale des transports en commun : bonne idée sociale ou fausse bonne idée financière ?",
+          "source": "D'après Ville & Mobilités (document calibré B2)",
+          "stimulus": "À l'image de Dunkerque, Montpellier ou du Luxembourg, plusieurs agglomérations ont rendu leurs bus et tramways entièrement gratuits pour tous les habitants. Les défenseurs de cette politique soulignent un gain immédiat de pouvoir d'achat pour les ménages modestes, une hausse rapide de la fréquentation et une simplification de l'accès sans contrôle ni fraude. Toutefois, certains experts en urbanisme se montrent sceptiques : privées des recettes de la billetterie, les collectivités risquent de manquer de financements pour créer de nouvelles lignes ou augmenter les fréquences, ce qui reste pourtant le critère numéro un pour convaincre les automobilistes de laisser leur voiture.",
+          "relances": [
+            "Comment financer l'extension du réseau de transports si les tickets deviennent gratuits ?",
+            "Estimez-vous que la gratuité suffit à faire abandonner la voiture aux habitants des banlieues ?",
+            "Ne serait-il pas plus juste de réserver la gratuité aux jeunes, aux seniors et aux faibles revenus ?",
+            "La gratuité risque-t-elle selon vous d'augmenter les dégradations dans les bus et tramways ?"
+          ]
+        }
+      ],
       "instructions": [
+        "Choisissez 1 sujet parmi les 2 proposés (comme le jour de l'examen).",
         "Préparation (30 min) : dégagez le thème, la problématique et bâtissez un plan structuré en deux parties nuancées avec exemples.",
         "Monologue suivi (5 à 7 min) : présentez votre exposé sans lire vos notes mot à mot.",
-        "Débat (10 à 13 min) : préparez vos réponses aux objections (« Et les personnes qui ont de la famille à l'étranger ? », « La technologie des avions verts ne suffira-t-elle pas ? »)."
+        "Débat (10 à 13 min) : ouvrez les questions de relance ci-dessous pour simuler l'entretien avec le jury."
       ],
       "rubric": [
         {

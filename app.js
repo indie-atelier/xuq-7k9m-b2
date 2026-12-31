@@ -386,7 +386,7 @@
       offlineState.total = list.length;
       if (onProgress) onProgress();
 
-      const cache = "caches" in window ? await caches.open("delphie-v4") : null;
+      const cache = "caches" in window ? await caches.open("delphie-v5") : null;
       for (const u of list) {
         const resp = await fetch(u, { cache: "reload" });
         if (resp.ok && cache) {
@@ -929,7 +929,12 @@
           <strong>Votre rédaction</strong>
           <span id="pe-word-badge" class="pill ${wordOk ? "ok" : "warn"}">${words} / ${section.minWords} mots minimum</span>
         </div>
-        <textarea id="pe-essay" class="essay" placeholder="Rédigez votre lettre ouverte ici...">${escapeHtml(state.pe.text)}</textarea>
+        <textarea id="pe-essay" class="essay" placeholder="Rédigez votre texte argumenté ici...">${escapeHtml(state.pe.text)}</textarea>
+        ${
+          section.modelSample
+            ? `<details class="transcript"><summary>Voir un corrigé-modèle (${countWords(section.modelSample)} mots) — à consulter après rédaction</summary><p style="margin:0.6rem 0 0;white-space:pre-line;">${escapeHtml(section.modelSample)}</p></details>`
+            : ""
+        }
       </div>
       <div class="card">
         <h3>Grille d'auto-évaluation PE <span class="pill" id="pe-sum-pill">${peSum} / ${section.maxPoints}</span></h3>
@@ -973,6 +978,18 @@
     if (!panel) return;
     const section = testData.sections.po;
     const poSum = computeRubricSum(state.po.rubric);
+    const topics = Array.isArray(section.topics) && section.topics.length
+      ? section.topics
+      : [{ id: "t1", title: section.topic, source: "", stimulus: section.stimulus, relances: section.relances || [] }];
+    const selIdx = Math.min(topics.length - 1, Math.max(0, Number(state.po.selectedTopicIdx || 0)));
+    const activeTopic = topics[selIdx];
+
+    const topicPickerHtml = topics.length > 1
+      ? `<div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.85rem;align-items:center;">
+          <strong>Tirage au sort (choisissez 1 sujet parmi 2) :</strong>
+          ${topics.map((t, idx) => `<button class="btn ${idx === selIdx ? "btn-primary" : ""}" data-po-topic="${idx}" type="button">Sujet ${idx + 1}</button>`).join("")}
+        </div>`
+      : "";
 
     panel.innerHTML = `
       <div class="card">
@@ -1001,10 +1018,19 @@
             </div>
           </div>
         </div>
-        <h3>Sujet : ${escapeHtml(section.topic)}</h3>
-        <div class="reading-text"><p>${escapeHtml(section.stimulus)}</p></div>
+        ${topicPickerHtml}
+        <h3>Sujet ${topics.length > 1 ? selIdx + 1 + " " : ""}: ${escapeHtml(activeTopic.title)}</h3>
+        <div class="reading-text">
+          ${activeTopic.source ? `<div class="muted" style="font-size:0.82rem;margin-bottom:0.4rem;">${escapeHtml(activeTopic.source)}</div>` : ""}
+          <p>${escapeHtml(activeTopic.stimulus)}</p>
+        </div>
         <ul>${section.instructions.map((i) => `<li class="muted">${escapeHtml(i)}</li>`).join("")}</ul>
-        <p><strong>Brouillon / Plan de l'exposé</strong></p>
+        ${
+          activeTopic.relances?.length
+            ? `<details class="transcript"><summary>Questions de relance de l'examinateur (pour le débat après votre exposé)</summary><ul style="margin:0.5rem 0 0;">${activeTopic.relances.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul></details>`
+            : ""
+        }
+        <p style="margin-top:0.85rem;"><strong>Brouillon / Plan de l'exposé</strong></p>
         <textarea id="po-notes" placeholder="Notez votre problématique, votre plan en deux parties et vos arguments clés...">${escapeHtml(state.po.notes)}</textarea>
       </div>
       <div class="card">
@@ -1012,6 +1038,14 @@
         ${renderRubricHtml(section.rubric, state.po.rubric, "po")}
       </div>
     `;
+
+    panel.querySelectorAll("[data-po-topic]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.po.selectedTopicIdx = Number(btn.dataset.poTopic);
+        saveState();
+        renderPo();
+      });
+    });
 
     setupTimer(
       "po-prep",
@@ -1144,7 +1178,7 @@
             }
             <details class="transcript">
               <summary>Transcription (pour correction / entraînement)</summary>
-              ${activeDrill.segments.map((s) => `<p><strong>${s.speaker === "F" ? "Animatrice" : "Invité"} :</strong> ${escapeHtml(s.text)}</p>`).join("")}
+              ${activeDrill.segments.map((s) => `<p><strong>${s.speaker === "F" ? "Femme" : "Homme"} :</strong> ${escapeHtml(s.text)}</p>`).join("")}
             </details>
           `
           : isMatch3

@@ -5,62 +5,89 @@
   "title": "CE — Vitesse chrono (20 min) : Aliments ultra-transformés & santé publique",
   "durationMinutes": 20,
   "paragraphs": [
-    "Plats préparés, céréales sucrées, boissons aromatisées : les aliments ultra-transformés représentent aujourd'hui plus d'un tiers des calories consommées dans plusieurs pays européens. Contrairement aux produits simplement cuisinés ou conservés par congélation, ces denrées industrielles contiennent souvent des additifs cosmétiques, des émulsifiants et des sucres ajoutés destinés à prolonger leur durée de conservation et à renforcer leur goût.",
-    "De vastes études épidémiologiques établissent désormais un lien solide entre une consommation élevée de ces produits et l'augmentation de maladies chroniques telles que le diabète de type 2 ou les troubles cardiovasculaires. Face à ce constat, des médecins recommandent de renforcer l'étiquetage nutritionnel et de restreindre la publicité ciblant les enfants.",
-    "Pourtant, les sociologues de l'alimentation rappellent que l'information seule ne suffit pas. Lorsque les ménages manquent de temps après de longues journées de travail ou disposent d'un budget serré, les plats industriels restent souvent plus rapides et moins coûteux que les produits frais. Lutter efficacement contre la malbouffe exige donc aussi d'agir sur le prix des fruits et légumes et sur la qualité des cantines scolaires et d'entreprise."
+    "Plats préparés prêts en trois minutes, céréales sucrées du petit-déjeuner, boissons aromatisées ou biscuits industriels : les aliments ultra-transformés représentent aujourd'hui plus d'un tiers des calories consommées dans plusieurs pays européens, et jusqu'à la moitié chez les adolescents. Contrairement aux produits simplement cuisinés, fermentés ou conservés par congélation, ces denrées industrielles subissent des procédés complexes et contiennent fréquemment des additifs cosmétiques, des émulsifiants, des arômes artificiels et des sucres cachés destinés à prolonger leur conservation et à les rendre irrésistibles au goût.",
+    "De vastes études épidémiologiques menées sur plusieurs dizaines de milliers d'adultes établissent désormais un lien robuste entre une consommation élevée de ces produits et l'augmentation de maladies chroniques telles que le diabète de type 2, l'obésité ou certains troubles cardiovasculaires. Face à l'ampleur de ce constat de santé publique, de nombreux médecins et nutritionnistes recommandent de rendre obligatoire un étiquetage nutritionnel clair sur tous les emballages et de restreindre strictement la publicité alimentaire ciblant les enfants aux heures de grande écoute.",
+    "Pourtant, les sociologues de l'alimentation rappellent que l'information et les campagnes de prévention ne suffisent pas à elles seules. Lorsque des parents rentrent tard après de longues journées de travail, qu'ils manquent de temps pour cuisiner ou qu'ils doivent boucler un budget serré en période d'inflation, les plats industriels demeurent souvent plus rapides et moins coûteux par calorie que les produits frais de saison. Culpabiliser individuellement les consommateurs risque donc d'être aussi injuste qu'inefficace.",
+    "Lutter durablement contre la malbouffe exige dès lors une action collective sur l'environnement alimentaire : rendre les fruits, les légumes et les légumineuses plus abordables financièrement, améliorer la qualité nutritionnelle des cantines scolaires et d'entreprise, et inciter les industriels — par la réglementation ou la fiscalité — à simplifier leurs recettes."
   ],
   "questions": [
     {
       "id": "j19-ce-1",
       "type": "qcm",
       "points": 2,
-      "prompt": "Qu'est-ce qui distingue un aliment ultra-transformé d'un produit simplement congelé ?",
+      "prompt": "Qu'est-ce qui distingue un aliment ultra-transformé d'un légume simplement congelé ?",
       "options": [
-        "La présence fréquente d'additifs et d'ingrédients visant à modifier la texture, le goût ou la conservation.",
-        "L'absence totale de calories et de vitamines.",
-        "Le fait qu'il soit vendu uniquement dans les supermarchés."
+        "Le fait qu'il soit vendu exclusivement dans les grandes surfaces.",
+        "L'absence totale de calories et de fibres.",
+        "Des procédés industriels complexes et l'ajout d'additifs pour modifier goût, texture ou conservation."
       ],
-      "answer": 0,
-      "explanation": "Le texte précise qu'ils contiennent des additifs cosmétiques, émulsifiants et sucres ajoutés."
+      "answer": 2,
+      "explanation": "Ils subissent des procédés complexes et contiennent additifs cosmétiques, émulsifiants, arômes artificiels et sucres cachés."
     },
     {
       "id": "j19-ce-2",
       "type": "qcm",
       "points": 2,
-      "prompt": "Quelles mesures les médecins préconisent-ils dans le deuxième paragraphe ?",
+      "prompt": "Quelle catégorie de population est particulièrement exposée selon le premier paragraphe ?",
       "options": [
-        "Interdire totalement la vente de plats préparés aux adultes.",
-        "Améliorer l'étiquetage et encadrer la publicité destinée aux plus jeunes.",
-        "Remplacer tous les supermarchés par des marchés de producteurs."
+        "Uniquement les travailleurs de nuit.",
+        "Les adolescents, chez qui ces produits peuvent atteindre la moitié des apports caloriques.",
+        "Les personnes âgées vivant en milieu rural."
       ],
       "answer": 1,
-      "explanation": "Ils recommandent de renforcer l'étiquetage nutritionnel et de restreindre la publicité ciblant les enfants."
+      "explanation": "Ils représentent plus d'un tiers des calories en moyenne, « et jusqu'à la moitié chez les adolescents »."
     },
     {
       "id": "j19-ce-3",
       "type": "qcm",
       "points": 2,
-      "prompt": "Pourquoi l'information nutritionnelle ne suffit-elle pas selon les sociologues ?",
+      "prompt": "Quelles mesures les médecins et nutritionnistes préconisent-ils ?",
       "options": [
-        "Parce que les consommateurs ne savent pas lire les étiquettes.",
-        "Parce que les contraintes de temps et de budget orientent aussi les achats.",
-        "Parce que les produits frais sont introuvables en ville."
+        "Remplacer tous les supermarchés par des marchés fermiers.",
+        "Rendre l'étiquetage nutritionnel obligatoire et encadrer la publicité destinée aux enfants.",
+        "Interdire totalement la vente de plats préparés aux adultes."
       ],
       "answer": 1,
-      "explanation": "Le manque de temps après le travail et les budgets serrés rendent les plats industriels plus accessibles."
+      "explanation": "Ils recommandent un étiquetage clair obligatoire et la restriction de la publicité alimentaire ciblant les enfants."
     },
     {
       "id": "j19-ce-4",
       "type": "qcm",
       "points": 2,
-      "prompt": "Quel levier complémentaire est proposé en conclusion ?",
+      "prompt": "Pourquoi les sociologues jugent-ils insuffisantes les seules campagnes de prévention ?",
       "options": [
-        "Rendre les produits frais plus abordables et améliorer la restauration collective.",
-        "Obliger les entreprises à réduire la pause déjeuner.",
-        "Supprimer les cours de cuisine dans les lycées."
+        "Parce que les contraintes de temps et de budget orientent fortement les achats des ménages.",
+        "Parce que les produits frais ne sont pas disponibles toute l'année.",
+        "Parce que les consommateurs ne savent pas lire les étiquettes."
       ],
       "answer": 0,
-      "explanation": "Il faut agir sur le prix des fruits et légumes et sur la qualité des cantines scolaires et d'entreprise."
+      "explanation": "Le manque de temps après de longues journées et les budgets serrés rendent les plats industriels plus accessibles."
+    },
+    {
+      "id": "j19-ce-5",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quelle attitude envers les consommateurs le troisième paragraphe déconseille-t-il ?",
+      "options": [
+        "Les culpabiliser individuellement sans tenir compte de leurs contraintes sociales.",
+        "Leur donner des conseils de cuisine simple.",
+        "Les encourager à fréquenter les cantines d'entreprise."
+      ],
+      "answer": 0,
+      "explanation": "« Culpabiliser individuellement les consommateurs risque donc d'être aussi injuste qu'inefficace. »"
+    },
+    {
+      "id": "j19-ce-6",
+      "type": "qcm",
+      "points": 2,
+      "prompt": "Quels trois leviers collectifs sont proposés dans la conclusion ?",
+      "options": [
+        "Supprimer les emballages plastique, former les agriculteurs et fermer les fast-foods.",
+        "Doubler le temps de pause déjeuner, interdire les congélateurs et taxer les restaurants.",
+        "Rendre les produits frais plus abordables, améliorer les cantines et pousser les industriels à simplifier leurs recettes."
+      ],
+      "answer": 2,
+      "explanation": "La conclusion cite le prix des fruits/légumes/légumineuses, la qualité des cantines et la simplification des recettes industrielles."
     }
   ]
 }
