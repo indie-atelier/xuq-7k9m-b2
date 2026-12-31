@@ -1,121 +1,478 @@
 {
-  "title": "Boîte à outils DELF B2",
-  "subtitle": "Connecteurs, actes de parole, formules de lettre formelle et stratégies Jour J",
+  "title": "Référentiel DELF B2",
+  "subtitle": "Mémento de référence : grammaire B2, argumentation, vocabulaire thématique, modèles PE/PO et pièges à éviter",
+  "categories": [
+    { "id": "all", "label": "Tout" },
+    { "id": "grammaire", "label": "Grammaire B2" },
+    { "id": "argumentation", "label": "Argumentation" },
+    { "id": "themes", "label": "Thèmes B2" },
+    { "id": "modeles", "label": "Modèles & Pièges" }
+  ],
   "sections": [
     {
-      "id": "opinion",
-      "title": "1. Opinion, certitude & doute",
+      "id": "gram-subjonctif",
+      "category": "grammaire",
+      "title": "Grammaire 1 — Subjonctif vs Indicatif",
       "groups": [
         {
-          "label": "Donner son avis (nuancé ou affirmé)",
+          "label": "Déclencheurs du subjonctif (volonté, sentiment, but, concession, restriction)",
           "items": [
-            "À mon sens / Selon moi / En ce qui me concerne…",
-            "J'ai le sentiment que / Il me semble que… (+ indicatif)",
-            "Force est de constater que… / On ne peut nier que…",
-            "Il va de soi que… / Il est indéniable que…"
+            {
+              "expr": "Volonté / nécessité : souhaiter que, exiger que, il faut que (+ subjonctif)",
+              "example": "Je souhaite que la municipalité renforce les lignes de bus dès la rentrée."
+            },
+            {
+              "expr": "Sentiment / jugement : il est regrettable que, je crains que (+ subjonctif)",
+              "example": "Il est regrettable que tant de logements restent vacants en centre-ville."
+            },
+            {
+              "expr": "But : pour que, afin que (+ subjonctif)",
+              "example": "Pour que cette réforme porte ses fruits, il faut former les équipes en amont."
+            },
+            {
+              "expr": "Concession : bien que, quoique (+ subjonctif)",
+              "example": "Bien que le télétravail réduise les trajets quotidiens, il peut accentuer l'isolement professionnel."
+            },
+            {
+              "expr": "Restriction / temps : à moins que, avant que, jusqu'à ce que (+ subjonctif)",
+              "example": "À moins que les tarifs ne baissent, le train de nuit restera peu accessible aux familles."
+            }
           ]
         },
         {
-          "label": "Exprimer le doute ou la réserve (+ subjonctif)",
+          "label": "Pièges : déclencheurs de l'indicatif",
           "items": [
-            "Je ne suis pas persuadé(e) que… (+ subjonctif)",
-            "Je doute fort que… (+ subjonctif)",
-            "Il n'est pas certain que… (+ subjonctif)",
-            "Rien ne prouve que… (+ subjonctif)"
+            {
+              "expr": "Espérer que (+ indicatif, souvent futur)",
+              "example": "J'espère que ce projet de médiathèque verra le jour rapidement."
+            },
+            {
+              "expr": "Après que (+ indicatif)",
+              "example": "Après que le rapport a été publié, le débat public s'est intensifié."
+            },
+            {
+              "expr": "Certitude / opinion affirmative : je pense que, il est évident que (+ indicatif)",
+              "example": "Je pense que l'éducation aux médias est devenue indispensable."
+            },
+            {
+              "expr": "Opinion négative ou interrogative : je ne pense pas que (+ subjonctif)",
+              "example": "Je ne pense pas que l'interdiction totale soit la réponse la plus adaptée."
+            }
           ]
         }
       ]
     },
     {
-      "id": "concession",
-      "title": "2. Accord, désaccord nuancé & concession",
+      "id": "gram-conditionnel",
+      "category": "grammaire",
+      "title": "Grammaire 2 — Conditionnel & Hypothèses",
       "groups": [
         {
-          "label": "Concéder avant de nuancer (très valorisé en B2)",
+          "label": "Les 3 systèmes avec « si »",
           "items": [
-            "Certes, … mais / toutefois…",
-            "Bien que / Quoique (+ subjonctif), …",
-            "Malgré / En dépit de (+ nom), …",
-            "Je reconnais que…, cependant…"
+            {
+              "expr": "Hypothèse probable : Si + présent → futur simple",
+              "example": "Si les entreprises développent le travail hybride, les routes seront moins saturées."
+            },
+            {
+              "expr": "Hypothèse irréelle (présent/futur) : Si + imparfait → conditionnel présent",
+              "example": "Si la mairie créait des parkings relais gratuits, le centre-ville serait nettement plus respirable."
+            },
+            {
+              "expr": "Hypothèse irréelle (passé / regret) : Si + plus-que-parfait → conditionnel passé",
+              "example": "Si nous avions investi plus tôt dans le rail, nous aurions réduit nos émissions."
+            }
           ]
         },
         {
-          "label": "Exprimer un désaccord poli à l'oral (Débat PO)",
+          "label": "Autres valeurs clés du conditionnel en B2",
           "items": [
-            "Je comprends votre point de vue, toutefois…",
-            "Je ne partage pas tout à fait cette analyse car…",
-            "Ce n'est pas si simple : il faut aussi tenir compte de…",
-            "Permettez-moi de nuancer ce propos…"
+            {
+              "expr": "Regret ou reproche : il aurait fallu / j'aurais dû (+ infinitif)",
+              "example": "Il aurait fallu consulter les riverains avant de lancer les travaux."
+            },
+            {
+              "expr": "Atténuation & politesse (lettre formelle / débat)",
+              "example": "Je souhaiterais attirer votre attention sur la situation des commerçants du quartier."
+            },
+            {
+              "expr": "Information non confirmée (presse / CO)",
+              "example": "Selon plusieurs sources, le gouvernement envisagerait une nouvelle aide à la rénovation."
+            }
           ]
         }
       ]
     },
     {
-      "id": "connectors",
-      "title": "3. Connecteurs logiques (PE & PO)",
+      "id": "gram-relatifs",
+      "category": "grammaire",
+      "title": "Grammaire 3 — Pronoms relatifs simples & composés",
       "groups": [
         {
-          "label": "Structurer (Intro → Développement → Conclusion)",
+          "label": "Relatifs indispensables en B2",
           "items": [
-            "Dans un premier temps / Tout d'abord / En premier lieu",
-            "Par ailleurs / De plus / En outre / De surcroît",
-            "En revanche / À l'inverse / Toutefois / Néanmoins",
-            "Par conséquent / Dès lors / C'est pourquoi / Ainsi",
-            "En somme / En définitive / Pour conclure"
+            {
+              "expr": "Dont (= de qui / de quoi / duquel)",
+              "example": "C'est un phénomène dont les conséquences économiques se font déjà sentir."
+            },
+            {
+              "expr": "Ce qui (sujet) / Ce que (COD) / Ce dont (avec « de »)",
+              "example": "Ce qui m'inquiète, c'est le manque de moyens ; ce dont nous avons besoin, c'est d'un plan clair."
+            },
+            {
+              "expr": "Où (lieu ou temps)",
+              "example": "Nous vivons à une époque où l'information circule en quelques secondes."
+            }
           ]
         },
         {
-          "label": "Illustrer & poser une hypothèse",
+          "label": "Relatifs composés (après préposition)",
           "items": [
-            "À titre d'exemple / Notamment / Tel est le cas de…",
-            "À condition que (+ subjonctif) / Pourvu que (+ subjonctif)",
-            "Si + imparfait → conditionnel présent (hypothèse B2)"
+            {
+              "expr": "Auquel / à laquelle / auxquels / auxquelles (verbe + à)",
+              "example": "Le secteur auquel je fais référence connaît une forte pénurie de main-d'œuvre."
+            },
+            {
+              "expr": "Grâce auquel / grâce auxquelles / selon lequel",
+              "example": "Les mesures grâce auxquelles la pollution a reculé méritent d'être généralisées."
+            },
+            {
+              "expr": "Dans lequel / sur lequel / avec lequel",
+              "example": "Le quartier dans lequel j'habite manque cruellement d'espaces verts."
+            }
           ]
         }
       ]
     },
     {
-      "id": "pe-genres",
-      "title": "4. Les 4 genres de PE & la lettre formelle",
+      "id": "gram-temps-passif",
+      "category": "grammaire",
+      "title": "Grammaire 4 — Temps du passé, voix passive & discours rapporté",
       "groups": [
         {
-          "label": "Analyser la consigne avant d'écrire",
+          "label": "Articuler les temps du passé",
           "items": [
-            "Qui écrit ? (citoyen, salarié, parent d'élève, lecteur…)",
-            "À qui ? (maire, directeur, rédaction, internautes…)",
-            "Quel format ? (Lettre formelle, Courrier des lecteurs, Forum, Article critique)",
-            "Objectif : au moins 250 mots, 3 paragraphes clairs, registre adapté."
+            {
+              "expr": "Imparfait (contexte/habitude) + Passé composé (événement ponctuel)",
+              "example": "Alors que le trafic augmentait chaque année, la ville a décidé de piétonniser le centre."
+            },
+            {
+              "expr": "Plus-que-parfait (antériorité dans le passé)",
+              "example": "Les habitants ont protesté parce que personne ne les avait prévenus."
+            }
           ]
         },
         {
-          "label": "Formules clés de la lettre formelle",
+          "label": "Voix passive & discours rapporté au passé",
           "items": [
-            "Appel : Madame la Maire, / Monsieur le Directeur,",
-            "Entrée en matière : Je me permets de vous écrire afin d'attirer votre attention sur…",
-            "Proposition : Il serait souhaitable de… / Je vous serais reconnaissant(e) d'envisager…",
-            "Clôture : Je vous prie d'agréer, Madame/Monsieur, l'expression de mes salutations distinguées."
+            {
+              "expr": "Voix passive (être + participe passé accordé)",
+              "example": "De nombreuses écoles ont été équipées de tablettes numériques ces dernières années."
+            },
+            {
+              "expr": "Alternative élégante : se faire + infinitif / on + actif",
+              "example": "Les jeunes auteurs ont parfois du mal à se faire remarquer en dehors des réseaux sociaux."
+            },
+            {
+              "expr": "Concordance au discours indirect (verbe introducteur au passé)",
+              "example": "La ministre a affirmé que la loi entrerait en vigueur l'année suivante (futur → conditionnel présent)."
+            }
           ]
         }
       ]
     },
     {
-      "id": "strategies",
-      "title": "5. Réflexes Jour J (Nouveau format B2)",
+      "id": "arg-opinion",
+      "category": "argumentation",
+      "title": "Argumentation 1 — Opinion, certitude, doute & concession",
       "groups": [
         {
-          "label": "CO & CE (100 % QCM)",
+          "label": "Exprimer une position ou un doute",
           "items": [
-            "La bonne réponse est presque toujours une reformulation (synonyme), rarement le mot exact du texte.",
-            "Méfiez-vous des distracteurs qui exagèrent (« uniquement », « toujours », « refuse »).",
-            "En CO : lisez les questions AVANT l'écoute et notez les chiffres, noms et changements d'avis.",
-            "En CE Exercice 3 (3 avis) : soulignez la position globale de chaque personne (Pour / Contre / Nuancé) avant d'associer."
+            {
+              "expr": "À mon sens / Force est de constater que… / Il va de soi que…",
+              "example": "Force est de constater que les villes manquent encore d'infrastructures cyclables sûres."
+            },
+            {
+              "expr": "Je ne suis pas persuadé(e) que… / Je doute fort que… (+ subjonctif)",
+              "example": "Je ne suis pas persuadé que cette taxe suffise à modifier durablement les comportements."
+            }
           ]
         },
         {
-          "label": "PE & PO",
+          "label": "Concéder & nuancer (clé du niveau B2)",
           "items": [
-            "En PE : gardez 5 minutes à la fin pour relire les accords, les temps et le compteur de mots.",
-            "En PO : dégagez une problématique claire à partir de l'article déclencheur, ne lisez pas vos notes, et anticipez 2 contre-arguments."
+            {
+              "expr": "Certes, … ; toutefois, …",
+              "example": "Certes, cette mesure réduit la pollution ; toutefois, elle pénalise les habitants de la périphérie."
+            },
+            {
+              "expr": "Je reconnais que… ; cependant…",
+              "example": "Je reconnais que l'IA fait gagner du temps ; cependant, elle ne remplace pas l'esprit critique."
+            },
+            {
+              "expr": "Permettez-moi de nuancer ce propos… (débat PO)",
+              "example": "Permettez-moi de nuancer ce propos : tous les métiers ne sont pas touchés de la même manière."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arg-connecteurs",
+      "category": "argumentation",
+      "title": "Argumentation 2 — Connecteurs logiques complets",
+      "groups": [
+        {
+          "label": "Structure, ajout & opposition",
+          "items": [
+            {
+              "expr": "Ordre : Dans un premier temps… / En second lieu… / En définitive…",
+              "example": "Dans un premier temps, j'analyserai les bénéfices de cette réforme ; en second lieu, j'en soulignerai les limites."
+            },
+            {
+              "expr": "Ajout : Par ailleurs, De surcroît, En outre",
+              "example": "Par ailleurs, le développement des tiers-lieux redynamise les commerces de proximité."
+            },
+            {
+              "expr": "Opposition : En revanche, À l'inverse, Néanmoins, Pourtant",
+              "example": "En revanche, sans formation adaptée, les salariés risquent de se sentir dépassés."
+            }
+          ]
+        },
+        {
+          "label": "Cause, conséquence, condition & exemple",
+          "items": [
+            {
+              "expr": "Cause : Étant donné que, Puisque, Faute de (+ nom), En raison de (+ nom)",
+              "example": "Faute de transports fréquents le soir, de nombreux salariés restent dépendants de leur voiture."
+            },
+            {
+              "expr": "Conséquence : Par conséquent, Dès lors, C'est pourquoi, Si bien que",
+              "example": "Par conséquent, une mise en œuvre progressive semble préférable à une interdiction brutale."
+            },
+            {
+              "expr": "Condition & Exemple : À condition que (+ subjonctif), Notamment, À titre d'exemple",
+              "example": "À condition que les transports soient renforcés, les usagers adopteront plus facilement ces mesures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theme-travail",
+      "category": "themes",
+      "title": "Thème B2 — Travail, télétravail & intelligence artificielle",
+      "groups": [
+        {
+          "label": "Organisation du travail & qualité de vie",
+          "items": [
+            {
+              "expr": "La conciliation entre vie professionnelle et vie personnelle",
+              "example": "Le travail hybride favorise une meilleure conciliation entre vie professionnelle et vie personnelle."
+            },
+            {
+              "expr": "Le droit à la déconnexion / la surcharge mentale",
+              "example": "Sans exemplarité des responsables, le droit à la déconnexion reste difficile à appliquer."
+            },
+            {
+              "expr": "La reconversion professionnelle / la pénurie de main-d'œuvre",
+              "example": "Plusieurs secteurs font face à une pénurie de main-d'œuvre qui accélère les reconversions."
+            }
+          ]
+        },
+        {
+          "label": "Mutations technologiques & IA",
+          "items": [
+            {
+              "expr": "L'automatisation des tâches répétitives",
+              "example": "L'automatisation des tâches répétitives libère du temps pour des missions plus créatives."
+            },
+            {
+              "expr": "Les compétences transversales / la formation continue",
+              "example": "La formation continue est essentielle pour accompagner les salariés face à l'essor de l'IA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theme-ecologie",
+      "category": "themes",
+      "title": "Thème B2 — Écologie, climat & transition énergétique",
+      "groups": [
+        {
+          "label": "Enjeux environnementaux",
+          "items": [
+            {
+              "expr": "L'empreinte carbone / le dérèglement climatique",
+              "example": "Réduire l'empreinte carbone des transports constitue l'un des défis majeurs de la décennie."
+            },
+            {
+              "expr": "La sobriété énergétique / les énergies renouvelables",
+              "example": "La sobriété énergétique complète indispensablement le déploiement des énergies renouvelables."
+            },
+            {
+              "expr": "L'artificialisation des sols / les îlots de chaleur urbains",
+              "example": "Limiter l'artificialisation des sols permet de lutter contre les îlots de chaleur urbains."
+            }
+          ]
+        },
+        {
+          "label": "Consommation & solutions",
+          "items": [
+            {
+              "expr": "Les circuits courts / l'économie circulaire",
+              "example": "Les circuits courts soutiennent les producteurs locaux tout en limitant le transport longue distance."
+            },
+            {
+              "expr": "L'obsolescence programmée / l'indice de réparabilité",
+              "example": "L'indice de réparabilité aide les consommateurs à choisir des appareils plus durables."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theme-numerique",
+      "category": "themes",
+      "title": "Thème B2 — Numérique, médias & désinformation",
+      "groups": [
+        {
+          "label": "Information & réseaux sociaux",
+          "items": [
+            {
+              "expr": "La désinformation / les infox / la vérification des faits",
+              "example": "Face à la propagation rapide des infox, la vérification des faits devient une compétence citoyenne."
+            },
+            {
+              "expr": "Les bulles de filtre / les algorithmes de recommandation",
+              "example": "Les algorithmes de recommandation enferment parfois les utilisateurs dans des bulles de filtre."
+            },
+            {
+              "expr": "L'esprit critique / la fiabilité des sources",
+              "example": "L'école joue un rôle clé pour apprendre aux élèves à croiser et vérifier la fiabilité des sources."
+            }
+          ]
+        },
+        {
+          "label": "Vie privée & usages quotidiens",
+          "items": [
+            {
+              "expr": "La protection des données personnelles",
+              "example": "La protection des données personnelles soulève des questions éthiques majeures."
+            },
+            {
+              "expr": "L'hyperconnexion / la fracture numérique",
+              "example": "La dématérialisation des services publics risque d'aggraver la fracture numérique chez les seniors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theme-education-ville-sante",
+      "category": "themes",
+      "title": "Thèmes B2 — Éducation, Ville & Santé",
+      "groups": [
+        {
+          "label": "Éducation & Ville / Mobilité",
+          "items": [
+            {
+              "expr": "L'égalité des chances / le décrochage scolaire",
+              "example": "L'accompagnement personnalisé contribue à prévenir le décrochage scolaire."
+            },
+            {
+              "expr": "Les mobilités douces / les parkings relais / la mixité sociale",
+              "example": "Le développement des mobilités douces doit s'accompagner de parkings relais en périphérie."
+            },
+            {
+              "expr": "La flambée des prix immobiliers / la revitalisation des centres-villes",
+              "example": "Dans les zones touristiques, la flambée des prix immobiliers complique l'accès au logement des locaux."
+            }
+          ]
+        },
+        {
+          "label": "Santé, alimentation & société",
+          "items": [
+            {
+              "expr": "La prévention / la sédentarité / le bien-être mental",
+              "example": "La lutte contre la sédentarité passe autant par l'aménagement urbain que par la prévention."
+            },
+            {
+              "expr": "Le gaspillage alimentaire / le pouvoir d'achat",
+              "example": "Réduire le gaspillage alimentaire répond à la fois à un enjeu écologique et de pouvoir d'achat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modeles-pe",
+      "category": "modeles",
+      "title": "Modèles PE — Les 4 genres officiels (250+ mots)",
+      "groups": [
+        {
+          "label": "1. Lettre formelle & 2. Courrier des lecteurs",
+          "items": [
+            {
+              "expr": "Lettre formelle (Maire, Directeur, Institution — registre soutenu)",
+              "example": "Madame la Maire, je me permets de vous écrire afin d'attirer votre attention sur… Bien que je salue votre initiative, je vous serais reconnaissant(e) d'envisager… Je vous prie d'agréer, Madame la Maire, l'expression de mes salutations distinguées."
+            },
+            {
+              "expr": "Courrier des lecteurs (Rédaction d'un journal — courant à soutenu)",
+              "example": "Madame, Monsieur, lecteur fidèle de votre quotidien, j'ai lu avec grand intérêt votre article consacré à… Si je partage certains constats de l'auteur, je souhaite toutefois nuancer…"
+            }
+          ]
+        },
+        {
+          "label": "3. Contribution à un forum & 4. Article critique / Essai",
+          "items": [
+            {
+              "expr": "Contribution à un forum (Internautes — courant soigné, direct mais argumenté)",
+              "example": "Bonjour à tous, le sujet lancé sur ce forum me touche particulièrement. Contrairement à certains commentaires précédents, je ne suis pas convaincu(e) que… Voici deux pistes concrètes qui mériteraient d'être testées…"
+            },
+            {
+              "expr": "Article critique / Essai (Titre accrocheur + plan en 3 parties)",
+              "example": "Titre : « Télétravail : progrès social ou nouvelle solitude ? » → Introduction (constat + problématique) → Développement (thèse + antithèse nuancée + exemples) → Conclusion (synthèse + ouverture)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modeles-po-pieges",
+      "category": "modeles",
+      "title": "Modèle PO & Pièges classiques à éviter",
+      "groups": [
+        {
+          "label": "Squelette d'exposé oral (PO — 5 à 7 min + débat)",
+          "items": [
+            {
+              "expr": "Intro + Problématique + Annonce du plan",
+              "example": "Cet article, intitulé « … », soulève une question qui divise l'opinion. Dès lors, on peut se demander dans quelle mesure… Je présenterai d'abord les atouts, puis les limites, avant de proposer des pistes équilibrées."
+            },
+            {
+              "expr": "Conclusion + Ouverture vers le débat",
+              "example": "En somme, la réussite de cette mesure dépend d'un accompagnement juste. Il sera intéressant d'observer comment d'autres pays européens relèvent ce défi."
+            }
+          ]
+        },
+        {
+          "label": "Pièges classiques en B2 & Réflexes Jour J",
+          "items": [
+            {
+              "expr": "« Malgré que » ❌ → Bien que + subjonctif / Malgré + nom ✅",
+              "example": "Malgré la pluie (✅) / Bien qu'il pleuve (✅)."
+            },
+            {
+              "expr": "« À cause de » (négatif) vs « Grâce à » (positif)",
+              "example": "Grâce à cet aménagement, le trafic a diminué (✅) ; à cause des travaux, le bus a du retard (✅)."
+            },
+            {
+              "expr": "QCM CO & CE (nouveau format)",
+              "example": "La bonne réponse est presque toujours une reformulation ; méfiez-vous des mots absolus (« toujours », « uniquement », « refuse ») quand le texte nuance."
+            }
           ]
         }
       ]

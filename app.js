@@ -1388,6 +1388,9 @@
     }
   }
 
+  let toolboxCategory = "all";
+  let toolboxQuery = "";
+
   function renderToolbox() {
     const panel = document.getElementById("panel-toolbox");
     if (!panel) return;
@@ -1396,37 +1399,100 @@
       return;
     }
 
-    const sectionsHtml = toolboxData.sections
-      .map(
-        (sec) => `
-          <div class="card">
-            <h3>${escapeHtml(sec.title)}</h3>
-            <div class="grid-2">
-              ${sec.groups
-                .map(
-                  (g) => `
-                    <div class="reading-text" style="margin-bottom:0;">
-                      <strong>${escapeHtml(g.label)}</strong>
-                      <ul style="margin:0.4rem 0 0;padding-left:1.2rem;">
-                        ${g.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
-                      </ul>
-                    </div>
-                  `
-                )
-                .join("")}
-            </div>
-          </div>
-        `
-      )
-      .join("");
+    const categories = toolboxData.categories || [{ id: "all", label: "Tout" }];
+    const q = toolboxQuery.trim().toLowerCase();
+
+    const filteredSections = toolboxData.sections.filter((sec) => {
+      if (toolboxCategory !== "all" && sec.category !== toolboxCategory) return false;
+      if (!q) return true;
+      if (sec.title.toLowerCase().includes(q)) return true;
+      return sec.groups.some(
+        (g) =>
+          g.label.toLowerCase().includes(q) ||
+          g.items.some((it) => {
+            if (it && typeof it === "object") {
+              return (it.expr || "").toLowerCase().includes(q) || (it.example || "").toLowerCase().includes(q);
+            }
+            return String(it).toLowerCase().includes(q);
+          })
+      );
+    });
+
+    const sectionsHtml = filteredSections.length
+      ? filteredSections
+          .map(
+            (sec) => `
+              <div class="card">
+                <h3>${escapeHtml(sec.title)}</h3>
+                <div class="grid-2">
+                  ${sec.groups
+                    .map(
+                      (g) => `
+                        <div class="reading-text" style="margin-bottom:0;">
+                          <strong>${escapeHtml(g.label)}</strong>
+                          <ul style="margin:0.45rem 0 0;padding-left:1.2rem;">
+                            ${g.items
+                              .map((it) => {
+                                if (it && typeof it === "object") {
+                                  return `<li style="margin-bottom:0.5rem;"><strong>${escapeHtml(it.expr)}</strong><br><span class="muted"><em>${escapeHtml(it.example)}</em></span></li>`;
+                                }
+                                return `<li style="margin-bottom:0.35rem;">${escapeHtml(it)}</li>`;
+                              })
+                              .join("")}
+                          </ul>
+                        </div>
+                      `
+                    )
+                    .join("")}
+                </div>
+              </div>
+            `
+          )
+          .join("")
+      : `<div class="card"><p class="muted">Aucune fiche ne correspond à « ${escapeHtml(toolboxQuery)} ».</p></div>`;
 
     panel.innerHTML = `
       <div class="card">
         <h2 style="margin:0;">${escapeHtml(toolboxData.title)}</h2>
-        <p class="muted" style="margin:0.25rem 0 0;">${escapeHtml(toolboxData.subtitle || "")}</p>
+        <p class="muted" style="margin:0.25rem 0 0.75rem;">${escapeHtml(toolboxData.subtitle || "")}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;justify-content:space-between;">
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+            ${categories
+              .map(
+                (cat) => `
+                  <button class="btn ${toolboxCategory === cat.id ? "btn-primary" : ""}" data-tb-cat="${escapeHtml(cat.id)}" type="button">
+                    ${escapeHtml(cat.label)}
+                  </button>
+                `
+              )
+              .join("")}
+          </div>
+          <input id="toolbox-search" type="search" value="${escapeHtml(toolboxQuery)}" placeholder="Rechercher (ex. subjonctif, écologie, dont)..." style="padding:0.45rem 0.7rem;border:1px solid var(--border);border-radius:8px;min-width:240px;font-family:inherit;font-size:0.9rem;">
+        </div>
       </div>
       ${sectionsHtml}
     `;
+
+    panel.querySelectorAll("[data-tb-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        toolboxCategory = btn.dataset.tbCat;
+        renderToolbox();
+      });
+    });
+
+    const searchInput = panel.querySelector("#toolbox-search");
+    if (searchInput) {
+      searchInput.addEventListener("input", (e) => {
+        const pos = e.target.selectionStart;
+        toolboxQuery = e.target.value;
+        renderToolbox();
+        const next = document.getElementById("toolbox-search");
+        if (next) {
+          next.focus();
+          next.setSelectionRange(pos, pos);
+        }
+      });
+    }
   }
 
   function renderErrors() {
